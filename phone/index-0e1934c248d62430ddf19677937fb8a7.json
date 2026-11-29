@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-29T10:00:34+09:00",
- "count": 9,
+ "updated_at": "2026-11-29T10:01:23+09:00",
+ "count": 8,
  "items": [
   {
    "name": "01 🇺🇸 밈",
@@ -145,24 +145,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1127_ILLIT-Moka_comeback-a77616ed976dc9d3/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1127_ILLIT-Moka_comeback-a77616ed976dc9d3/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1127_ILLIT-Moka_comeback-a77616ed976dc9d3/meta.json"
-  },
-  {
-   "name": "09 🇺🇸 밈",
-   "key": "1109_밈_glasses-looks-f-en@en",
-   "job": "1109_밈_glasses-looks-f-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 Idols Whose Glasses Looks Were Legendary",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Who wore glasses best? 👓\n\n1. WENDY (Red Velvet)\n2. REI (IVE)\n3. SUMIN (STAYC)\n4. KIM CHAEWON (LE SSERAFIM)\n5. CHIQUITA (BABYMONSTER)\n\nTag a friend who loves idols in glasses 👇\n\n———\n\nClips: official music show fancams\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#GlassesLook #RedVelvet #IVE #STAYC #LESSERAFIM",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/meta.json"
   }
  ],
  "by_name": {
@@ -309,24 +291,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1127_ILLIT-Moka_comeback-a77616ed976dc9d3/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1127_ILLIT-Moka_comeback-a77616ed976dc9d3/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1127_ILLIT-Moka_comeback-a77616ed976dc9d3/meta.json"
-  },
-  "09 🇺🇸 밈": {
-   "name": "09 🇺🇸 밈",
-   "key": "1109_밈_glasses-looks-f-en@en",
-   "job": "1109_밈_glasses-looks-f-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 Idols Whose Glasses Looks Were Legendary",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Who wore glasses best? 👓\n\n1. WENDY (Red Velvet)\n2. REI (IVE)\n3. SUMIN (STAYC)\n4. KIM CHAEWON (LE SSERAFIM)\n5. CHIQUITA (BABYMONSTER)\n\nTag a friend who loves idols in glasses 👇\n\n———\n\nClips: official music show fancams\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#GlassesLook #RedVelvet #IVE #STAYC #LESSERAFIM",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_glasses-looks-f-en-87650d4a729ec4a6/meta.json"
   }
  }
 }
