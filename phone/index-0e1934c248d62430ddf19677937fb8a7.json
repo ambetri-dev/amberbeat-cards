@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-11-30T12:41:53+09:00",
- "count": 8,
+ "updated_at": "2026-11-30T12:47:48+09:00",
+ "count": 9,
  "items": [
   {
-   "name": "01 🇹🇭 RIIZE 'Lowkey'",
+   "name": "01 🇯🇵 RIIZE 'Lowkey'",
+   "key": "1130_RIIZE_MV_Lowkey@ja",
+   "job": "1130_RIIZE_MV_Lowkey",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "RIIZE 'Lowkey'",
+   "account": "amberbeat.japan",
+   "music": "RIIZE Lowkey",
+   "audio_start": "2:21 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "RIIZEの新曲「Lowkey」のミュージックビデオがYouTubeで公開されました。公開日は2026年11月30日です。\n\n———\n\nSource: SMTOWN official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #RIIZE #Lowkey #KPOP好きな人と繋がりたい #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
+  },
+  {
+   "name": "02 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/meta.json"
   },
   {
-   "name": "02 🇺🇸 밈",
+   "name": "03 🇺🇸 밈",
    "key": "1109_밈_stage-duality-f-en@en",
    "job": "1109_밈_stage-duality-f-en",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_stage-duality-f-en-84b82ee653b631fd/meta.json"
   },
   {
-   "name": "03 🇺🇸 밈",
+   "name": "04 🇺🇸 밈",
    "key": "1109_밈_youth-drama-leads-f-en@en",
    "job": "1109_밈_youth-drama-leads-f-en",
    "lang": "en",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/meta.json"
   },
   {
-   "name": "04 🇺🇸 밈",
+   "name": "05 🇺🇸 밈",
    "key": "1109_밈_youth-drama-leads-m-en@en",
    "job": "1109_밈_youth-drama-leads-m-en",
    "lang": "en",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/meta.json"
   },
   {
-   "name": "05 🇹🇭 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
+   "name": "06 🇹🇭 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
    "key": "1127_ILLIT-Moka_comeback@th",
    "job": "1127_ILLIT-Moka_comeback",
    "lang": "th",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1127_ILLIT-Moka_comeback-f4ce087361ce47ef/meta.json"
   },
   {
-   "name": "06 🇵🇹 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
+   "name": "07 🇵🇹 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
    "key": "1127_ILLIT-Moka_comeback@pt",
    "job": "1127_ILLIT-Moka_comeback",
    "lang": "pt",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1127_ILLIT-Moka_comeback-3eea1780c34a747f/meta.json"
   },
   {
-   "name": "07 🇮🇩 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
+   "name": "08 🇮🇩 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
    "key": "1127_ILLIT-Moka_comeback@id",
    "job": "1127_ILLIT-Moka_comeback",
    "lang": "id",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1127_ILLIT-Moka_comeback-1c06948c2147fae0/meta.json"
   },
   {
-   "name": "08 🇪🇸 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
+   "name": "09 🇪🇸 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
    "key": "1127_ILLIT-Moka_comeback@es",
    "job": "1127_ILLIT-Moka_comeback",
    "lang": "es",
@@ -148,8 +166,26 @@
   }
  ],
  "by_name": {
-  "01 🇹🇭 RIIZE 'Lowkey'": {
-   "name": "01 🇹🇭 RIIZE 'Lowkey'",
+  "01 🇯🇵 RIIZE 'Lowkey'": {
+   "name": "01 🇯🇵 RIIZE 'Lowkey'",
+   "key": "1130_RIIZE_MV_Lowkey@ja",
+   "job": "1130_RIIZE_MV_Lowkey",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "RIIZE 'Lowkey'",
+   "account": "amberbeat.japan",
+   "music": "RIIZE Lowkey",
+   "audio_start": "2:21 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "RIIZEの新曲「Lowkey」のミュージックビデオがYouTubeで公開されました。公開日は2026年11月30日です。\n\n———\n\nSource: SMTOWN official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #RIIZE #Lowkey #KPOP好きな人と繋がりたい #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
+  },
+  "02 🇹🇭 RIIZE 'Lowkey'": {
+   "name": "02 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -166,8 +202,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/meta.json"
   },
-  "02 🇺🇸 밈": {
-   "name": "02 🇺🇸 밈",
+  "03 🇺🇸 밈": {
+   "name": "03 🇺🇸 밈",
    "key": "1109_밈_stage-duality-f-en@en",
    "job": "1109_밈_stage-duality-f-en",
    "lang": "en",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_stage-duality-f-en-84b82ee653b631fd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_stage-duality-f-en-84b82ee653b631fd/meta.json"
   },
-  "03 🇺🇸 밈": {
-   "name": "03 🇺🇸 밈",
+  "04 🇺🇸 밈": {
+   "name": "04 🇺🇸 밈",
    "key": "1109_밈_youth-drama-leads-f-en@en",
    "job": "1109_밈_youth-drama-leads-f-en",
    "lang": "en",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/meta.json"
   },
-  "04 🇺🇸 밈": {
-   "name": "04 🇺🇸 밈",
+  "05 🇺🇸 밈": {
+   "name": "05 🇺🇸 밈",
    "key": "1109_밈_youth-drama-leads-m-en@en",
    "job": "1109_밈_youth-drama-leads-m-en",
    "lang": "en",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/meta.json"
   },
-  "05 🇹🇭 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”": {
-   "name": "05 🇹🇭 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
+  "06 🇹🇭 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”": {
+   "name": "06 🇹🇭 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
    "key": "1127_ILLIT-Moka_comeback@th",
    "job": "1127_ILLIT-Moka_comeback",
    "lang": "th",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1127_ILLIT-Moka_comeback-f4ce087361ce47ef/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1127_ILLIT-Moka_comeback-f4ce087361ce47ef/meta.json"
   },
-  "06 🇵🇹 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”": {
-   "name": "06 🇵🇹 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
+  "07 🇵🇹 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”": {
+   "name": "07 🇵🇹 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
    "key": "1127_ILLIT-Moka_comeback@pt",
    "job": "1127_ILLIT-Moka_comeback",
    "lang": "pt",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1127_ILLIT-Moka_comeback-3eea1780c34a747f/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1127_ILLIT-Moka_comeback-3eea1780c34a747f/meta.json"
   },
-  "07 🇮🇩 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”": {
-   "name": "07 🇮🇩 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
+  "08 🇮🇩 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”": {
+   "name": "08 🇮🇩 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
    "key": "1127_ILLIT-Moka_comeback@id",
    "job": "1127_ILLIT-Moka_comeback",
    "lang": "id",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1127_ILLIT-Moka_comeback-1c06948c2147fae0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1127_ILLIT-Moka_comeback-1c06948c2147fae0/meta.json"
   },
-  "08 🇪🇸 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”": {
-   "name": "08 🇪🇸 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
+  "09 🇪🇸 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”": {
+   "name": "09 🇪🇸 ILLIT — [공식] ‘활동 중단’ 아일릿 모카, 드디어 돌아온다․․․“멤버들과 함께할 것”",
    "key": "1127_ILLIT-Moka_comeback@es",
    "job": "1127_ILLIT-Moka_comeback",
    "lang": "es",
