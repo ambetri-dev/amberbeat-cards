@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-11-30T18:13:08+09:00",
- "count": 6,
+ "updated_at": "2026-11-30T19:05:17+09:00",
+ "count": 5,
  "items": [
   {
    "name": "01 🇹🇭 TAEYEON 'Unspecial'",
@@ -91,24 +91,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/meta.json"
-  },
-  {
-   "name": "06 🇺🇸 밈",
-   "key": "1109_밈_youth-drama-leads-m-en@en",
-   "job": "1109_밈_youth-drama-leads-m-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 Idols Who Look Like Youth Drama Leads",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Who's your drama lead? 🎬\n\n1. ROWOON (SF9)\n2. SUNGCHAN (RIIZE)\n3. TAEHYUN (TXT)\n4. SHINYU (TWS)\n5. CHA EUNWOO (ASTRO)\n\nTag a friend who would watch this drama 👇\n\n———\n\nClips: official music show fancams\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#YouthDrama #SF9 #RIIZE #TXT #TWS",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/meta.json"
   }
  ],
  "by_name": {
@@ -201,24 +183,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-f-en-9de4c08977dc5f01/meta.json"
-  },
-  "06 🇺🇸 밈": {
-   "name": "06 🇺🇸 밈",
-   "key": "1109_밈_youth-drama-leads-m-en@en",
-   "job": "1109_밈_youth-drama-leads-m-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 Idols Who Look Like Youth Drama Leads",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Who's your drama lead? 🎬\n\n1. ROWOON (SF9)\n2. SUNGCHAN (RIIZE)\n3. TAEHYUN (TXT)\n4. SHINYU (TWS)\n5. CHA EUNWOO (ASTRO)\n\nTag a friend who would watch this drama 👇\n\n———\n\nClips: official music show fancams\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#YouthDrama #SF9 #RIIZE #TXT #TWS",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_youth-drama-leads-m-en-04ff7b7079348426/meta.json"
   }
  }
 }
