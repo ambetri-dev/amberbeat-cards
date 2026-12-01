@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-01T10:59:57+09:00",
- "count": 4,
+ "updated_at": "2026-12-01T18:14:21+09:00",
+ "count": 5,
  "items": [
   {
-   "name": "01 🇹🇭 TAEYEON 'Unspecial'",
+   "name": "01 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "key": "1130_STRAY-KIDS_milestone_신선놀음@id",
+   "job": "1130_STRAY-KIDS_milestone_신선놀음",
+   "lang": "id",
+   "flag": "🇮🇩",
+   "title": "STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파...통산 23번째 기록",
+   "account": "amberbeat.indonesia",
+   "music": "STRAY KIDS RUN IT",
+   "audio_start": "2:10 Woah run it everywhere all around the world (추정)",
+   "scheduled_at": "",
+   "caption": "MV '신선놀음 (Bersenang-senang Bagai Dewa)' tembus 100 juta kali ditonton di YouTube pada 30 November.\n\nLagu ini adalah salah satu double title track dari album SKZ IT TAPE DO IT. STRAY KIDS sekarang punya MV dengan 100 juta views terbanyak di antara boy group generasi ke-4.\n\nDouble title track ini memadukan boom bap hip hop dengan melodi dan chant yang kuat. MV-nya terinspirasi dari novel klasik Jeon Woo-chi, menampilkan para member sebagai roh gunung bersama goblin.\n\nAnimasi suibokga dan motif seni rakyat harimau muncul di sepanjang video. STRAY KIDS akan gelar pertunjukan spesial RUN IT SEOUL SPECIAL di Gocheok Sky Dome pada 1-2 Januari.\n\nPertunjukan ini akan menghadirkan kembali panggung dari world tour RUN IT. Member RINO berencana merilis album solo pada 2027.\n\n———\n\nSource: Slist\n\n#KPOP #BeritaKpop #KpopIndonesia #StrayKids #신선놀음",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/meta.json"
+  },
+  {
+   "name": "02 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
   {
-   "name": "02 🇯🇵 RIIZE 'Lowkey'",
+   "name": "03 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
   {
-   "name": "03 🇹🇭 RIIZE 'Lowkey'",
+   "name": "04 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/meta.json"
   },
   {
-   "name": "04 🇺🇸 밈",
+   "name": "05 🇺🇸 밈",
    "key": "1109_밈_stage-duality-f-en@en",
    "job": "1109_밈_stage-duality-f-en",
    "lang": "en",
@@ -76,8 +94,26 @@
   }
  ],
  "by_name": {
-  "01 🇹🇭 TAEYEON 'Unspecial'": {
-   "name": "01 🇹🇭 TAEYEON 'Unspecial'",
+  "01 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "01 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "key": "1130_STRAY-KIDS_milestone_신선놀음@id",
+   "job": "1130_STRAY-KIDS_milestone_신선놀음",
+   "lang": "id",
+   "flag": "🇮🇩",
+   "title": "STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파...통산 23번째 기록",
+   "account": "amberbeat.indonesia",
+   "music": "STRAY KIDS RUN IT",
+   "audio_start": "2:10 Woah run it everywhere all around the world (추정)",
+   "scheduled_at": "",
+   "caption": "MV '신선놀음 (Bersenang-senang Bagai Dewa)' tembus 100 juta kali ditonton di YouTube pada 30 November.\n\nLagu ini adalah salah satu double title track dari album SKZ IT TAPE DO IT. STRAY KIDS sekarang punya MV dengan 100 juta views terbanyak di antara boy group generasi ke-4.\n\nDouble title track ini memadukan boom bap hip hop dengan melodi dan chant yang kuat. MV-nya terinspirasi dari novel klasik Jeon Woo-chi, menampilkan para member sebagai roh gunung bersama goblin.\n\nAnimasi suibokga dan motif seni rakyat harimau muncul di sepanjang video. STRAY KIDS akan gelar pertunjukan spesial RUN IT SEOUL SPECIAL di Gocheok Sky Dome pada 1-2 Januari.\n\nPertunjukan ini akan menghadirkan kembali panggung dari world tour RUN IT. Member RINO berencana merilis album solo pada 2027.\n\n———\n\nSource: Slist\n\n#KPOP #BeritaKpop #KpopIndonesia #StrayKids #신선놀음",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/meta.json"
+  },
+  "02 🇹🇭 TAEYEON 'Unspecial'": {
+   "name": "02 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -94,8 +130,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
-  "02 🇯🇵 RIIZE 'Lowkey'": {
-   "name": "02 🇯🇵 RIIZE 'Lowkey'",
+  "03 🇯🇵 RIIZE 'Lowkey'": {
+   "name": "03 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -112,8 +148,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
-  "03 🇹🇭 RIIZE 'Lowkey'": {
-   "name": "03 🇹🇭 RIIZE 'Lowkey'",
+  "04 🇹🇭 RIIZE 'Lowkey'": {
+   "name": "04 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -130,8 +166,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/meta.json"
   },
-  "04 🇺🇸 밈": {
-   "name": "04 🇺🇸 밈",
+  "05 🇺🇸 밈": {
+   "name": "05 🇺🇸 밈",
    "key": "1109_밈_stage-duality-f-en@en",
    "job": "1109_밈_stage-duality-f-en",
    "lang": "en",
