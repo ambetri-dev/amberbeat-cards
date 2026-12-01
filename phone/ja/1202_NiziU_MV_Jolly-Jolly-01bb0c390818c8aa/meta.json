@@ -1,0 +1,17 @@
+{
+ "name": "🇯🇵 NiziU 'Jolly Jolly'",
+ "job": "1202_NiziU_MV_Jolly-Jolly",
+ "lang": "ja",
+ "flag": "🇯🇵",
+ "title": "NiziU 'Jolly Jolly'",
+ "account": "amberbeat.japan",
+ "music": "NiziU Jolly Jolly",
+ "audio_start": "2:59 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+ "scheduled_at": "",
+ "urls": {
+  "reel.mp4": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_NiziU_MV_Jolly-Jolly-01bb0c390818c8aa/reel.mp4",
+  "cover.jpg": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_NiziU_MV_Jolly-Jolly-01bb0c390818c8aa/cover.jpg",
+  "caption.txt": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_NiziU_MV_Jolly-Jolly-01bb0c390818c8aa/caption.txt",
+  "comment.txt": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_NiziU_MV_Jolly-Jolly-01bb0c390818c8aa/comment.txt"
+ }
+}
