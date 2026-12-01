@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-01T10:29:09+09:00",
- "count": 9,
+ "updated_at": "2026-12-01T10:30:02+09:00",
+ "count": 10,
  "items": [
   {
-   "name": "01 🇮🇩 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+   "name": "01 🇵🇹 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+   "key": "1201_JENNIE_chart_드라큘라@pt",
+   "job": "1201_JENNIE_chart_드라큘라",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위...랭글리 30주째 1위",
+   "account": "amberbeat.portugal",
+   "music": "JENNIE FALLEN ANGEL",
+   "audio_start": "2:06 Find a place (추정)",
+   "scheduled_at": "",
+   "caption": "'Dracula' manteve-se no n.º 1 da tabela Hot Rock & Alternative Songs há 28 semanas e liderou a Radio Songs durante 11 semanas. 'Dracula' recebeu nomeações para Record of the Year e Best Pop Duo/Group Performance nos 69th Grammy Awards.\n\nA colaboração de JENNIE com os Tame Impala, 'Dracula', ocupou o n.º 8 na Billboard Hot 100 de 5 de dezembro.\nO tema tinha atingido o n.º 3 na semana anterior.\n\nCanções de Natal de Mariah Carey, Wham!, Bobby Helms e Brenda Lee ocuparam grande parte do top 10 essa semana.\n'Dracula' também liderou a tabela Radio Songs durante 11 semanas, com 55,6 milhões de audições registadas essa semana.\n\n'Dracula' é um remix oficial que junta a voz de JENNIE ao tema original dos Tame Impala.\nJENNIE é membro das BLACKPINK.\n\n———\n\nSource: Newsis\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Notícias de K-pop todos os dias, sempre com a fonte.\nSegue-nos em @amberbeat.portugal\n\n#KPOP #NoticiasKpop #KpopPortugal #JENNIE #BLACKPINK",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/meta.json"
+  },
+  {
+   "name": "02 🇮🇩 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
    "key": "1201_JENNIE_chart_드라큘라@id",
    "job": "1201_JENNIE_chart_드라큘라",
    "lang": "id",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_JENNIE_chart_-1ac4ec91d2136dc0/meta.json"
   },
   {
-   "name": "02 🇪🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+   "name": "03 🇪🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
    "key": "1201_JENNIE_chart_드라큘라@es",
    "job": "1201_JENNIE_chart_드라큘라",
    "lang": "es",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1201_JENNIE_chart_-024481ac41c91d22/meta.json"
   },
   {
-   "name": "03 🇯🇵 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+   "name": "04 🇯🇵 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
    "key": "1201_JENNIE_chart_드라큘라@ja",
    "job": "1201_JENNIE_chart_드라큘라",
    "lang": "ja",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_JENNIE_chart_-07af1e4fc6503857/meta.json"
   },
   {
-   "name": "04 🇺🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+   "name": "05 🇺🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
    "key": "1201_JENNIE_chart_드라큘라@en",
    "job": "1201_JENNIE_chart_드라큘라",
    "lang": "en",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_JENNIE_chart_-73811d3059cd890a/meta.json"
   },
   {
-   "name": "05 🇺🇸 밈",
+   "name": "06 🇺🇸 밈",
    "key": "1109_밈_stage-duality-m-en@en",
    "job": "1109_밈_stage-duality-m-en",
    "lang": "en",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_stage-duality-m-en-36225231efee6ad7/meta.json"
   },
   {
-   "name": "06 🇹🇭 TAEYEON 'Unspecial'",
+   "name": "07 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
   {
-   "name": "07 🇯🇵 RIIZE 'Lowkey'",
+   "name": "08 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
   {
-   "name": "08 🇹🇭 RIIZE 'Lowkey'",
+   "name": "09 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/meta.json"
   },
   {
-   "name": "09 🇺🇸 밈",
+   "name": "10 🇺🇸 밈",
    "key": "1109_밈_stage-duality-f-en@en",
    "job": "1109_밈_stage-duality-f-en",
    "lang": "en",
@@ -166,8 +184,26 @@
   }
  ],
  "by_name": {
-  "01 🇮🇩 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
-   "name": "01 🇮🇩 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+  "01 🇵🇹 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
+   "name": "01 🇵🇹 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+   "key": "1201_JENNIE_chart_드라큘라@pt",
+   "job": "1201_JENNIE_chart_드라큘라",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위...랭글리 30주째 1위",
+   "account": "amberbeat.portugal",
+   "music": "JENNIE FALLEN ANGEL",
+   "audio_start": "2:06 Find a place (추정)",
+   "scheduled_at": "",
+   "caption": "'Dracula' manteve-se no n.º 1 da tabela Hot Rock & Alternative Songs há 28 semanas e liderou a Radio Songs durante 11 semanas. 'Dracula' recebeu nomeações para Record of the Year e Best Pop Duo/Group Performance nos 69th Grammy Awards.\n\nA colaboração de JENNIE com os Tame Impala, 'Dracula', ocupou o n.º 8 na Billboard Hot 100 de 5 de dezembro.\nO tema tinha atingido o n.º 3 na semana anterior.\n\nCanções de Natal de Mariah Carey, Wham!, Bobby Helms e Brenda Lee ocuparam grande parte do top 10 essa semana.\n'Dracula' também liderou a tabela Radio Songs durante 11 semanas, com 55,6 milhões de audições registadas essa semana.\n\n'Dracula' é um remix oficial que junta a voz de JENNIE ao tema original dos Tame Impala.\nJENNIE é membro das BLACKPINK.\n\n———\n\nSource: Newsis\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Notícias de K-pop todos os dias, sempre com a fonte.\nSegue-nos em @amberbeat.portugal\n\n#KPOP #NoticiasKpop #KpopPortugal #JENNIE #BLACKPINK",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_JENNIE_chart_-6baaf9824ac539c6/meta.json"
+  },
+  "02 🇮🇩 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
+   "name": "02 🇮🇩 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
    "key": "1201_JENNIE_chart_드라큘라@id",
    "job": "1201_JENNIE_chart_드라큘라",
    "lang": "id",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_JENNIE_chart_-1ac4ec91d2136dc0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_JENNIE_chart_-1ac4ec91d2136dc0/meta.json"
   },
-  "02 🇪🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
-   "name": "02 🇪🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+  "03 🇪🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
+   "name": "03 🇪🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
    "key": "1201_JENNIE_chart_드라큘라@es",
    "job": "1201_JENNIE_chart_드라큘라",
    "lang": "es",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1201_JENNIE_chart_-024481ac41c91d22/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1201_JENNIE_chart_-024481ac41c91d22/meta.json"
   },
-  "03 🇯🇵 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
-   "name": "03 🇯🇵 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+  "04 🇯🇵 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
+   "name": "04 🇯🇵 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
    "key": "1201_JENNIE_chart_드라큘라@ja",
    "job": "1201_JENNIE_chart_드라큘라",
    "lang": "ja",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_JENNIE_chart_-07af1e4fc6503857/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_JENNIE_chart_-07af1e4fc6503857/meta.json"
   },
-  "04 🇺🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
-   "name": "04 🇺🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
+  "05 🇺🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위": {
+   "name": "05 🇺🇸 JENNIE — 제니 '드라큘라', 캐럴 공습 속 빌보드 '핫 100' 7위․․․랭글리 30주째 1위",
    "key": "1201_JENNIE_chart_드라큘라@en",
    "job": "1201_JENNIE_chart_드라큘라",
    "lang": "en",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_JENNIE_chart_-73811d3059cd890a/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_JENNIE_chart_-73811d3059cd890a/meta.json"
   },
-  "05 🇺🇸 밈": {
-   "name": "05 🇺🇸 밈",
+  "06 🇺🇸 밈": {
+   "name": "06 🇺🇸 밈",
    "key": "1109_밈_stage-duality-m-en@en",
    "job": "1109_밈_stage-duality-m-en",
    "lang": "en",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_stage-duality-m-en-36225231efee6ad7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_stage-duality-m-en-36225231efee6ad7/meta.json"
   },
-  "06 🇹🇭 TAEYEON 'Unspecial'": {
-   "name": "06 🇹🇭 TAEYEON 'Unspecial'",
+  "07 🇹🇭 TAEYEON 'Unspecial'": {
+   "name": "07 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
-  "07 🇯🇵 RIIZE 'Lowkey'": {
-   "name": "07 🇯🇵 RIIZE 'Lowkey'",
+  "08 🇯🇵 RIIZE 'Lowkey'": {
+   "name": "08 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
-  "08 🇹🇭 RIIZE 'Lowkey'": {
-   "name": "08 🇹🇭 RIIZE 'Lowkey'",
+  "09 🇹🇭 RIIZE 'Lowkey'": {
+   "name": "09 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/meta.json"
   },
-  "09 🇺🇸 밈": {
-   "name": "09 🇺🇸 밈",
+  "10 🇺🇸 밈": {
+   "name": "10 🇺🇸 밈",
    "key": "1109_밈_stage-duality-f-en@en",
    "job": "1109_밈_stage-duality-f-en",
    "lang": "en",
