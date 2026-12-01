@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-01T18:14:57+09:00",
- "count": 6,
+ "updated_at": "2026-12-01T18:15:33+09:00",
+ "count": 7,
  "items": [
   {
-   "name": "01 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "01 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "key": "1130_STRAY-KIDS_milestone_신선놀음@ja",
+   "job": "1130_STRAY-KIDS_milestone_신선놀음",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파...통산 23번째 기록",
+   "account": "amberbeat.japan",
+   "music": "STRAY KIDS This & That",
+   "audio_start": "1:20 I do this and that, this and that (추정)",
+   "scheduled_at": "",
+   "caption": "「신선놀음 (仙人の遊び)」のMVは11月30日、YouTubeで再生回数1億回を突破しました。\n\nこの曲はアルバム「SKZ IT TAPE DO IT」のダブルタイトル曲の1つです。\nこれによりSTRAY KIDSは、4世代ボーイズグループの中で1億回再生MVを最も多く持つグループになりました。\n\nこのダブルタイトル曲は、ブームバップヒップホップにメロディーと掛け声を組み合わせた楽曲です。\nMVは古典小説「雲英伝」を思わせる韓国の伝奇物語を題材にしており、メンバーがトッケビとともに仙人として登場します。\n\n水墨画風のアニメーションや虎の民画のモチーフが映像全体に登場します。\nSTRAY KIDSは1月1日から2日まで、ソウルの高尺スカイドームでスペシャル公演「RUN IT SEOUL SPECIAL」を開催します。\n\n公演ではワールドツアー「RUN IT」のステージが再び披露される予定です。\nメンバーのRINOは2027年にソロアルバムをリリースする計画です。\n\n———\n\nSource: Slist\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #StrayKids #스트레이키즈 #KPOP好きな人と繋がりたい #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@en",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "en",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/meta.json"
   },
   {
-   "name": "02 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "03 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@id",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "id",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/meta.json"
   },
   {
-   "name": "03 🇹🇭 TAEYEON 'Unspecial'",
+   "name": "04 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
   {
-   "name": "04 🇯🇵 RIIZE 'Lowkey'",
+   "name": "05 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
   {
-   "name": "05 🇹🇭 RIIZE 'Lowkey'",
+   "name": "06 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/meta.json"
   },
   {
-   "name": "06 🇺🇸 밈",
+   "name": "07 🇺🇸 밈",
    "key": "1109_밈_stage-duality-f-en@en",
    "job": "1109_밈_stage-duality-f-en",
    "lang": "en",
@@ -112,8 +130,26 @@
   }
  ],
  "by_name": {
-  "01 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "01 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "01 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "01 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "key": "1130_STRAY-KIDS_milestone_신선놀음@ja",
+   "job": "1130_STRAY-KIDS_milestone_신선놀음",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파...통산 23번째 기록",
+   "account": "amberbeat.japan",
+   "music": "STRAY KIDS This & That",
+   "audio_start": "1:20 I do this and that, this and that (추정)",
+   "scheduled_at": "",
+   "caption": "「신선놀음 (仙人の遊び)」のMVは11月30日、YouTubeで再生回数1億回を突破しました。\n\nこの曲はアルバム「SKZ IT TAPE DO IT」のダブルタイトル曲の1つです。\nこれによりSTRAY KIDSは、4世代ボーイズグループの中で1億回再生MVを最も多く持つグループになりました。\n\nこのダブルタイトル曲は、ブームバップヒップホップにメロディーと掛け声を組み合わせた楽曲です。\nMVは古典小説「雲英伝」を思わせる韓国の伝奇物語を題材にしており、メンバーがトッケビとともに仙人として登場します。\n\n水墨画風のアニメーションや虎の民画のモチーフが映像全体に登場します。\nSTRAY KIDSは1月1日から2日まで、ソウルの高尺スカイドームでスペシャル公演「RUN IT SEOUL SPECIAL」を開催します。\n\n公演ではワールドツアー「RUN IT」のステージが再び披露される予定です。\nメンバーのRINOは2027年にソロアルバムをリリースする計画です。\n\n———\n\nSource: Slist\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #StrayKids #스트레이키즈 #KPOP好きな人と繋がりたい #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/meta.json"
+  },
+  "02 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "02 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@en",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "en",
@@ -130,8 +166,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/meta.json"
   },
-  "02 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "02 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "03 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "03 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@id",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "id",
@@ -148,8 +184,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/meta.json"
   },
-  "03 🇹🇭 TAEYEON 'Unspecial'": {
-   "name": "03 🇹🇭 TAEYEON 'Unspecial'",
+  "04 🇹🇭 TAEYEON 'Unspecial'": {
+   "name": "04 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -166,8 +202,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
-  "04 🇯🇵 RIIZE 'Lowkey'": {
-   "name": "04 🇯🇵 RIIZE 'Lowkey'",
+  "05 🇯🇵 RIIZE 'Lowkey'": {
+   "name": "05 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
-  "05 🇹🇭 RIIZE 'Lowkey'": {
-   "name": "05 🇹🇭 RIIZE 'Lowkey'",
+  "06 🇹🇭 RIIZE 'Lowkey'": {
+   "name": "06 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_RIIZE_MV_Lowkey-8c4748ce58ab411e/meta.json"
   },
-  "06 🇺🇸 밈": {
-   "name": "06 🇺🇸 밈",
+  "07 🇺🇸 밈": {
+   "name": "07 🇺🇸 밈",
    "key": "1109_밈_stage-duality-f-en@en",
    "job": "1109_밈_stage-duality-f-en",
    "lang": "en",
