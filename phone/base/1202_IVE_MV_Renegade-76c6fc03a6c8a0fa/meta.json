@@ -1,0 +1,17 @@
+{
+ "name": "🇺🇸 IVE 'Renegade'",
+ "job": "1202_IVE_MV_Renegade",
+ "lang": "",
+ "flag": "🇺🇸",
+ "title": "IVE 'Renegade'",
+ "account": "amberbeat.official",
+ "music": "IVE Renegade",
+ "audio_start": "0:31 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+ "scheduled_at": "",
+ "urls": {
+  "reel.mp4": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/reel.mp4",
+  "cover.jpg": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/cover.jpg",
+  "caption.txt": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/caption.txt",
+  "comment.txt": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/comment.txt"
+ }
+}
