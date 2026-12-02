@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-02T10:19:16+09:00",
- "count": 12,
+ "updated_at": "2026-12-02T10:21:12+09:00",
+ "count": 13,
  "items": [
   {
-   "name": "01 🇮🇩 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+   "name": "01 🇹🇭 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+   "key": "1202_BTS_award_더-시티@th",
+   "job": "1202_BTS_award_더-시티",
+   "lang": "th",
+   "flag": "🇹🇭",
+   "title": "BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+   "account": "amberbeat.thailand",
+   "music": "BTS Yet To Come",
+   "audio_start": "0:56 너의 마음속 깊은 어딘가 여전한 소년이 있어 (추정)",
+   "scheduled_at": "",
+   "caption": "โปรเจกต์นี้เริ่มต้นที่โซลพร้อมกับอัลบั้มเต็มชุดที่ 5 ARIRANG ของ BTS จากนั้นเดินทางไปลาสเวกัส ปูซาน ลอนดอน และนิวยอร์ก BTS จะจัดงาน THE CITY ที่สิงคโปร์ตั้งแต่วันที่ 1 ถึง 31 ธ.ค. โดยจัดขึ้นที่ Jewel Changi เกาะเซ็นโตซา และ Mandai Wildlife Reserve\n\nBTS THE CITY ARIRANG คว้ารางวัลแกรนด์ปรีซ์สาขาดีไซน์จากงาน 2026 Korea Advertising Awards โปรเจกต์นี้ยังได้รับรางวัลโกลด์ไพรซ์สาขา OOH และสาขา Brand Experience & Activation นอกจากนี้ยังได้รับรางวัลพิเศษ City Media Innovation Special Award รวมเป็น 4 รางวัล\nTHE CITY ARIRANG นำเพลงและเรื่องราวของ BTS ไปผสานกับแลนด์มาร์กและสื่อต่างๆ ในเมืองสำคัญทั่วโลก BTS จะจัดงาน 'THE CITY' ที่สิงคโปร์ตั้งแต่วันที่ 1 ถึง 31 ธ.ค. งานที่สิงคโปร์จัดร่วมกับการท่องเที่ยวสิงคโปร์ที่ Jewel Changi\n\n———\n\nSource: Sports Kyunghyang\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · ข่าว K-pop ทุกวัน พร้อมแหล่งที่มาทุกครั้ง\nติดตามได้ที่ @amberbeat.thailand\n\n#BTS #THECITY #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/meta.json"
+  },
+  {
+   "name": "02 🇮🇩 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
    "key": "1202_BTS_award_더-시티@id",
    "job": "1202_BTS_award_더-시티",
    "lang": "id",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_BTS_award_-7ca0202cc9e434d4/meta.json"
   },
   {
-   "name": "02 🇺🇸 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+   "name": "03 🇺🇸 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
    "key": "1202_BTS_award_더-시티@en",
    "job": "1202_BTS_award_더-시티",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1202_BTS_award_-b4fd38fd0b0243c0/meta.json"
   },
   {
-   "name": "03 🇮🇩 NiziU 'Jolly Jolly'",
+   "name": "04 🇮🇩 NiziU 'Jolly Jolly'",
    "key": "1202_NiziU_MV_Jolly-Jolly@id",
    "job": "1202_NiziU_MV_Jolly-Jolly",
    "lang": "id",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_NiziU_MV_Jolly-Jolly-26b02596d2e125d4/meta.json"
   },
   {
-   "name": "04 🇯🇵 NiziU 'Jolly Jolly'",
+   "name": "05 🇯🇵 NiziU 'Jolly Jolly'",
    "key": "1202_NiziU_MV_Jolly-Jolly@ja",
    "job": "1202_NiziU_MV_Jolly-Jolly",
    "lang": "ja",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_NiziU_MV_Jolly-Jolly-01bb0c390818c8aa/meta.json"
   },
   {
-   "name": "05 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "06 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@pt",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "pt",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1130_STRAY-KIDS_milestone_-0c0a67aac7927ee1/meta.json"
   },
   {
-   "name": "06 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "07 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@th",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "th",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_STRAY-KIDS_milestone_-3d9cb7d84b567a72/meta.json"
   },
   {
-   "name": "07 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "08 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@ja",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "ja",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/meta.json"
   },
   {
-   "name": "08 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "09 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@en",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "en",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/meta.json"
   },
   {
-   "name": "09 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "10 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@id",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "id",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/meta.json"
   },
   {
-   "name": "10 🇹🇭 TAEYEON 'Unspecial'",
+   "name": "11 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
   {
-   "name": "11 🇯🇵 RIIZE 'Lowkey'",
+   "name": "12 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
   {
-   "name": "12 🇹🇭 RIIZE 'Lowkey'",
+   "name": "13 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -220,8 +238,26 @@
   }
  ],
  "by_name": {
-  "01 🇮🇩 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
-   "name": "01 🇮🇩 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+  "01 🇹🇭 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
+   "name": "01 🇹🇭 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+   "key": "1202_BTS_award_더-시티@th",
+   "job": "1202_BTS_award_더-시티",
+   "lang": "th",
+   "flag": "🇹🇭",
+   "title": "BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+   "account": "amberbeat.thailand",
+   "music": "BTS Yet To Come",
+   "audio_start": "0:56 너의 마음속 깊은 어딘가 여전한 소년이 있어 (추정)",
+   "scheduled_at": "",
+   "caption": "โปรเจกต์นี้เริ่มต้นที่โซลพร้อมกับอัลบั้มเต็มชุดที่ 5 ARIRANG ของ BTS จากนั้นเดินทางไปลาสเวกัส ปูซาน ลอนดอน และนิวยอร์ก BTS จะจัดงาน THE CITY ที่สิงคโปร์ตั้งแต่วันที่ 1 ถึง 31 ธ.ค. โดยจัดขึ้นที่ Jewel Changi เกาะเซ็นโตซา และ Mandai Wildlife Reserve\n\nBTS THE CITY ARIRANG คว้ารางวัลแกรนด์ปรีซ์สาขาดีไซน์จากงาน 2026 Korea Advertising Awards โปรเจกต์นี้ยังได้รับรางวัลโกลด์ไพรซ์สาขา OOH และสาขา Brand Experience & Activation นอกจากนี้ยังได้รับรางวัลพิเศษ City Media Innovation Special Award รวมเป็น 4 รางวัล\nTHE CITY ARIRANG นำเพลงและเรื่องราวของ BTS ไปผสานกับแลนด์มาร์กและสื่อต่างๆ ในเมืองสำคัญทั่วโลก BTS จะจัดงาน 'THE CITY' ที่สิงคโปร์ตั้งแต่วันที่ 1 ถึง 31 ธ.ค. งานที่สิงคโปร์จัดร่วมกับการท่องเที่ยวสิงคโปร์ที่ Jewel Changi\n\n———\n\nSource: Sports Kyunghyang\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · ข่าว K-pop ทุกวัน พร้อมแหล่งที่มาทุกครั้ง\nติดตามได้ที่ @amberbeat.thailand\n\n#BTS #THECITY #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_BTS_award_-94882c51f03028cd/meta.json"
+  },
+  "02 🇮🇩 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
+   "name": "02 🇮🇩 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
    "key": "1202_BTS_award_더-시티@id",
    "job": "1202_BTS_award_더-시티",
    "lang": "id",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_BTS_award_-7ca0202cc9e434d4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_BTS_award_-7ca0202cc9e434d4/meta.json"
   },
-  "02 🇺🇸 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
-   "name": "02 🇺🇸 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+  "03 🇺🇸 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
+   "name": "03 🇺🇸 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
    "key": "1202_BTS_award_더-시티@en",
    "job": "1202_BTS_award_더-시티",
    "lang": "en",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1202_BTS_award_-b4fd38fd0b0243c0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1202_BTS_award_-b4fd38fd0b0243c0/meta.json"
   },
-  "03 🇮🇩 NiziU 'Jolly Jolly'": {
-   "name": "03 🇮🇩 NiziU 'Jolly Jolly'",
+  "04 🇮🇩 NiziU 'Jolly Jolly'": {
+   "name": "04 🇮🇩 NiziU 'Jolly Jolly'",
    "key": "1202_NiziU_MV_Jolly-Jolly@id",
    "job": "1202_NiziU_MV_Jolly-Jolly",
    "lang": "id",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_NiziU_MV_Jolly-Jolly-26b02596d2e125d4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_NiziU_MV_Jolly-Jolly-26b02596d2e125d4/meta.json"
   },
-  "04 🇯🇵 NiziU 'Jolly Jolly'": {
-   "name": "04 🇯🇵 NiziU 'Jolly Jolly'",
+  "05 🇯🇵 NiziU 'Jolly Jolly'": {
+   "name": "05 🇯🇵 NiziU 'Jolly Jolly'",
    "key": "1202_NiziU_MV_Jolly-Jolly@ja",
    "job": "1202_NiziU_MV_Jolly-Jolly",
    "lang": "ja",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_NiziU_MV_Jolly-Jolly-01bb0c390818c8aa/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_NiziU_MV_Jolly-Jolly-01bb0c390818c8aa/meta.json"
   },
-  "05 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "05 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "06 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "06 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@pt",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "pt",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1130_STRAY-KIDS_milestone_-0c0a67aac7927ee1/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1130_STRAY-KIDS_milestone_-0c0a67aac7927ee1/meta.json"
   },
-  "06 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "06 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "07 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "07 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@th",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "th",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_STRAY-KIDS_milestone_-3d9cb7d84b567a72/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_STRAY-KIDS_milestone_-3d9cb7d84b567a72/meta.json"
   },
-  "07 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "07 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "08 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "08 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@ja",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "ja",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/meta.json"
   },
-  "08 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "08 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "09 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "09 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@en",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "en",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/meta.json"
   },
-  "09 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "09 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "10 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "10 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@id",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "id",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/meta.json"
   },
-  "10 🇹🇭 TAEYEON 'Unspecial'": {
-   "name": "10 🇹🇭 TAEYEON 'Unspecial'",
+  "11 🇹🇭 TAEYEON 'Unspecial'": {
+   "name": "11 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
-  "11 🇯🇵 RIIZE 'Lowkey'": {
-   "name": "11 🇯🇵 RIIZE 'Lowkey'",
+  "12 🇯🇵 RIIZE 'Lowkey'": {
+   "name": "12 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
-  "12 🇹🇭 RIIZE 'Lowkey'": {
-   "name": "12 🇹🇭 RIIZE 'Lowkey'",
+  "13 🇹🇭 RIIZE 'Lowkey'": {
+   "name": "13 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
