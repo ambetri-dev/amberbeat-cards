@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-02T10:30:44+09:00",
- "count": 10,
+ "updated_at": "2026-12-02T10:33:02+09:00",
+ "count": 11,
  "items": [
   {
-   "name": "01 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+   "name": "01 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "key": "1201_STRAY-KIDS_chart@en",
+   "job": "1201_STRAY-KIDS_chart",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "account": "amberbeat.official",
+   "music": "STRAY KIDS RUN IT",
+   "audio_start": "2:10 Woah run it everywhere all around the world (추정)",
+   "scheduled_at": "",
+   "caption": "STRAY KIDS topped Billboard's year-end Top Album Sales Artists and World Albums Artists charts for 2026.\n\nThe group also led World Albums Artists for 4 consecutive years since 2023. STRAY KIDS were named in 6 artist categories.\n\nOn the World Albums annual chart, ‘DO IT’ ranked No. 1, ‘THIS & THAT’ No. 2, and ‘KARMA’ No. 7. On the Top Album Sales annual chart, ‘THIS & THAT’ ranked No. 3, ‘DO IT’ No. 4, and ‘KARMA’ No. 24.\n\nBang Chan holds 246 registered copyrighted songs, the most among K-pop idols. STRAY KIDS will hold the special performance ‘RUN IT SEOUL SPECIAL’ on Jan 1-2 at Gocheok Sky Dome in Seoul.\n\n———\n\nSource: Slist\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KPOP #StrayKids #KpopNews #Billboard",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/meta.json"
+  },
+  {
+   "name": "02 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
    "key": "1202_BTS_award_더-시티@ja",
    "job": "1202_BTS_award_더-시티",
    "lang": "ja",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BTS_award_-46f42b5c88d04511/meta.json"
   },
   {
-   "name": "02 🇮🇩 NiziU 'Jolly Jolly'",
+   "name": "03 🇮🇩 NiziU 'Jolly Jolly'",
    "key": "1202_NiziU_MV_Jolly-Jolly@id",
    "job": "1202_NiziU_MV_Jolly-Jolly",
    "lang": "id",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_NiziU_MV_Jolly-Jolly-26b02596d2e125d4/meta.json"
   },
   {
-   "name": "03 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "04 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@pt",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "pt",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1130_STRAY-KIDS_milestone_-0c0a67aac7927ee1/meta.json"
   },
   {
-   "name": "04 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "05 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@th",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "th",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_STRAY-KIDS_milestone_-3d9cb7d84b567a72/meta.json"
   },
   {
-   "name": "05 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "06 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@ja",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "ja",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/meta.json"
   },
   {
-   "name": "06 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "07 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@en",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/meta.json"
   },
   {
-   "name": "07 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+   "name": "08 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@id",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "id",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/meta.json"
   },
   {
-   "name": "08 🇹🇭 TAEYEON 'Unspecial'",
+   "name": "09 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
   {
-   "name": "09 🇯🇵 RIIZE 'Lowkey'",
+   "name": "10 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
   {
-   "name": "10 🇹🇭 RIIZE 'Lowkey'",
+   "name": "11 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
@@ -184,8 +202,26 @@
   }
  ],
  "by_name": {
-  "01 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
-   "name": "01 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+  "01 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
+   "name": "01 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "key": "1201_STRAY-KIDS_chart@en",
+   "job": "1201_STRAY-KIDS_chart",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "account": "amberbeat.official",
+   "music": "STRAY KIDS RUN IT",
+   "audio_start": "2:10 Woah run it everywhere all around the world (추정)",
+   "scheduled_at": "",
+   "caption": "STRAY KIDS topped Billboard's year-end Top Album Sales Artists and World Albums Artists charts for 2026.\n\nThe group also led World Albums Artists for 4 consecutive years since 2023. STRAY KIDS were named in 6 artist categories.\n\nOn the World Albums annual chart, ‘DO IT’ ranked No. 1, ‘THIS & THAT’ No. 2, and ‘KARMA’ No. 7. On the Top Album Sales annual chart, ‘THIS & THAT’ ranked No. 3, ‘DO IT’ No. 4, and ‘KARMA’ No. 24.\n\nBang Chan holds 246 registered copyrighted songs, the most among K-pop idols. STRAY KIDS will hold the special performance ‘RUN IT SEOUL SPECIAL’ on Jan 1-2 at Gocheok Sky Dome in Seoul.\n\n———\n\nSource: Slist\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KPOP #StrayKids #KpopNews #Billboard",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/meta.json"
+  },
+  "02 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
+   "name": "02 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
    "key": "1202_BTS_award_더-시티@ja",
    "job": "1202_BTS_award_더-시티",
    "lang": "ja",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BTS_award_-46f42b5c88d04511/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BTS_award_-46f42b5c88d04511/meta.json"
   },
-  "02 🇮🇩 NiziU 'Jolly Jolly'": {
-   "name": "02 🇮🇩 NiziU 'Jolly Jolly'",
+  "03 🇮🇩 NiziU 'Jolly Jolly'": {
+   "name": "03 🇮🇩 NiziU 'Jolly Jolly'",
    "key": "1202_NiziU_MV_Jolly-Jolly@id",
    "job": "1202_NiziU_MV_Jolly-Jolly",
    "lang": "id",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_NiziU_MV_Jolly-Jolly-26b02596d2e125d4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_NiziU_MV_Jolly-Jolly-26b02596d2e125d4/meta.json"
   },
-  "03 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "03 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "04 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "04 🇵🇹 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@pt",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "pt",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1130_STRAY-KIDS_milestone_-0c0a67aac7927ee1/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1130_STRAY-KIDS_milestone_-0c0a67aac7927ee1/meta.json"
   },
-  "04 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "04 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "05 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "05 🇹🇭 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@th",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "th",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_STRAY-KIDS_milestone_-3d9cb7d84b567a72/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_STRAY-KIDS_milestone_-3d9cb7d84b567a72/meta.json"
   },
-  "05 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "05 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "06 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "06 🇯🇵 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@ja",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "ja",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_STRAY-KIDS_milestone_-b01b66bbe0564721/meta.json"
   },
-  "06 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "06 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "07 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "07 🇺🇸 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@en",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "en",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1130_STRAY-KIDS_milestone_-29f7dc990e1fcda4/meta.json"
   },
-  "07 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
-   "name": "07 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
+  "08 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록": {
+   "name": "08 🇮🇩 STRAY KIDS — 스트레이 키즈 '신선놀음' MV 1억 뷰 돌파․․․통산 23번째 기록",
    "key": "1130_STRAY-KIDS_milestone_신선놀음@id",
    "job": "1130_STRAY-KIDS_milestone_신선놀음",
    "lang": "id",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1130_STRAY-KIDS_milestone_-ed9c85c081699919/meta.json"
   },
-  "08 🇹🇭 TAEYEON 'Unspecial'": {
-   "name": "08 🇹🇭 TAEYEON 'Unspecial'",
+  "09 🇹🇭 TAEYEON 'Unspecial'": {
+   "name": "09 🇹🇭 TAEYEON 'Unspecial'",
    "key": "1130_TAEYEON_MV_Unspecial@th",
    "job": "1130_TAEYEON_MV_Unspecial",
    "lang": "th",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1130_TAEYEON_MV_Unspecial-53ffb907902c64dd/meta.json"
   },
-  "09 🇯🇵 RIIZE 'Lowkey'": {
-   "name": "09 🇯🇵 RIIZE 'Lowkey'",
+  "10 🇯🇵 RIIZE 'Lowkey'": {
+   "name": "10 🇯🇵 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@ja",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "ja",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1130_RIIZE_MV_Lowkey-c50d63d9bc1f8428/meta.json"
   },
-  "10 🇹🇭 RIIZE 'Lowkey'": {
-   "name": "10 🇹🇭 RIIZE 'Lowkey'",
+  "11 🇹🇭 RIIZE 'Lowkey'": {
+   "name": "11 🇹🇭 RIIZE 'Lowkey'",
    "key": "1130_RIIZE_MV_Lowkey@th",
    "job": "1130_RIIZE_MV_Lowkey",
    "lang": "th",
