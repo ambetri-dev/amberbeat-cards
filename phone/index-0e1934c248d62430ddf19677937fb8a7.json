@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-03T18:36:31+09:00",
- "count": 18,
+ "updated_at": "2026-12-03T18:37:08+09:00",
+ "count": 19,
  "items": [
   {
-   "name": "01 🇮🇩 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
+   "name": "01 🇵🇹 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
+   "key": "1202_BIGBANG_award@pt",
+   "job": "1202_BIGBANG_award",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력...머무르 5관왕·정승환 '눈사람' 역주행",
+   "account": "amberbeat.portugal",
+   "music": "BIGBANG BiiiG",
+   "audio_start": "1:26 Fan zone \"뱅봉\" 빛날 희 (추정)",
+   "scheduled_at": "",
+   "caption": "Os BIGBANG subiram para o n.º 4 na tabela semanal, depois de estarem no 15.º lugar na semana anterior.\n\nO grupo somou 2 257 pontos, mais 953,1 pontos do que na semana anterior.\nG-Dragon e Taeyang trabalharam no novo tema 'Giii RIP', lançado em formato de single digital.\n\nA atuação de 'Giii RIP' foi apresentada pela primeira vez nos 2026 MAMA AWARDS, em Osaka.\nOs BIGBANG também interpretaram BiiiG, Spring Summer Fall Winter e Lie durante o espetáculo.\n\nOs BIGBANG são compostos por G-Dragon, Taeyang e Daesung, assinalando 20 anos desde a estreia.\n\n———\n\nSource: Topstar News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Notícias de K-pop todos os dias, sempre com a fonte.\nSegue-nos em @amberbeat.portugal\n\n#KPOP #NoticiasKpop #KpopPortugal #BIGBANG #GiiiRIP",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/meta.json"
+  },
+  {
+   "name": "02 🇮🇩 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
    "key": "1202_BIGBANG_award@id",
    "job": "1202_BIGBANG_award",
    "lang": "id",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_BIGBANG_award-8b03a8cb7da37728/meta.json"
   },
   {
-   "name": "02 🇪🇸 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
+   "name": "03 🇪🇸 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
    "key": "1202_BIGBANG_award@es",
    "job": "1202_BIGBANG_award",
    "lang": "es",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1202_BIGBANG_award-c3daa9c7c8328247/meta.json"
   },
   {
-   "name": "03 🇯🇵 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
+   "name": "04 🇯🇵 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
    "key": "1202_BIGBANG_award@ja",
    "job": "1202_BIGBANG_award",
    "lang": "ja",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BIGBANG_award-5938fc64b3fda7ec/meta.json"
   },
   {
-   "name": "04 🇮🇩 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
+   "name": "05 🇮🇩 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
    "key": "1201_aespa-KARINA_milestone_r1@id",
    "job": "1201_aespa-KARINA_milestone_r1",
    "lang": "id",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_aespa-KARINA_milestone_r1-5b8b6d7ee3530ab1/meta.json"
   },
   {
-   "name": "05 🇵🇹 SANTOS BRAVOS 'ORIGAMI'",
+   "name": "06 🇵🇹 SANTOS BRAVOS 'ORIGAMI'",
    "key": "1203_SANTOS-BRAVOS_MV_ORIGAMI@pt",
    "job": "1203_SANTOS-BRAVOS_MV_ORIGAMI",
    "lang": "pt",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1203_SANTOS-BRAVOS_MV_ORIGAMI-d8f8d9a6679435dc/meta.json"
   },
   {
-   "name": "06 🇪🇸 SANTOS BRAVOS 'ORIGAMI'",
+   "name": "07 🇪🇸 SANTOS BRAVOS 'ORIGAMI'",
    "key": "1203_SANTOS-BRAVOS_MV_ORIGAMI@es",
    "job": "1203_SANTOS-BRAVOS_MV_ORIGAMI",
    "lang": "es",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1203_SANTOS-BRAVOS_MV_ORIGAMI-96a6fadbef8ad204/meta.json"
   },
   {
-   "name": "07 🇵🇹 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
+   "name": "08 🇵🇹 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
    "key": "1201_aespa-KARINA_milestone_r1@pt",
    "job": "1201_aespa-KARINA_milestone_r1",
    "lang": "pt",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_aespa-KARINA_milestone_r1-b4165161e288b521/meta.json"
   },
   {
-   "name": "08 🇯🇵 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
+   "name": "09 🇯🇵 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
    "key": "1201_aespa-KARINA_milestone_r1@ja",
    "job": "1201_aespa-KARINA_milestone_r1",
    "lang": "ja",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_aespa-KARINA_milestone_r1-252ec50518569a67/meta.json"
   },
   {
-   "name": "09 🇪🇸 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
+   "name": "10 🇪🇸 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
    "key": "1201_aespa-KARINA_milestone_r1@es",
    "job": "1201_aespa-KARINA_milestone_r1",
    "lang": "es",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1201_aespa-KARINA_milestone_r1-c6a9f42ff7bbab68/meta.json"
   },
   {
-   "name": "10 🇺🇸 IVE 'Renegade'",
+   "name": "11 🇺🇸 IVE 'Renegade'",
    "key": "1202_IVE_MV_Renegade",
    "job": "1202_IVE_MV_Renegade",
    "lang": "",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/meta.json"
   },
   {
-   "name": "11 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)",
+   "name": "12 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)",
    "key": "1202_ITZY_comeback_ALL-IN@th",
    "job": "1202_ITZY_comeback_ALL-IN",
    "lang": "th",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/meta.json"
   },
   {
-   "name": "12 🇹🇭 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "name": "13 🇹🇭 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@th",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "th",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1201_STRAY-KIDS_chart-e806e3775d7be083/meta.json"
   },
   {
-   "name": "13 🇵🇹 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "name": "14 🇵🇹 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@pt",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "pt",
@@ -237,7 +255,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_STRAY-KIDS_chart-20623c8551b8d310/meta.json"
   },
   {
-   "name": "14 🇯🇵 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "name": "15 🇯🇵 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@ja",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "ja",
@@ -255,7 +273,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_STRAY-KIDS_chart-e824b8de10658cdc/meta.json"
   },
   {
-   "name": "15 🇮🇩 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "name": "16 🇮🇩 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@id",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "id",
@@ -273,7 +291,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_STRAY-KIDS_chart-3ea1c16c291431c3/meta.json"
   },
   {
-   "name": "16 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+   "name": "17 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@en",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "en",
@@ -291,7 +309,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/meta.json"
   },
   {
-   "name": "17 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+   "name": "18 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
    "key": "1202_BTS_award_더-시티@ja",
    "job": "1202_BTS_award_더-시티",
    "lang": "ja",
@@ -309,7 +327,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BTS_award_-46f42b5c88d04511/meta.json"
   },
   {
-   "name": "18 🇮🇩 NiziU 'Jolly Jolly'",
+   "name": "19 🇮🇩 NiziU 'Jolly Jolly'",
    "key": "1202_NiziU_MV_Jolly-Jolly@id",
    "job": "1202_NiziU_MV_Jolly-Jolly",
    "lang": "id",
@@ -328,8 +346,26 @@
   }
  ],
  "by_name": {
-  "01 🇮🇩 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행": {
-   "name": "01 🇮🇩 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
+  "01 🇵🇹 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행": {
+   "name": "01 🇵🇹 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
+   "key": "1202_BIGBANG_award@pt",
+   "job": "1202_BIGBANG_award",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력...머무르 5관왕·정승환 '눈사람' 역주행",
+   "account": "amberbeat.portugal",
+   "music": "BIGBANG BiiiG",
+   "audio_start": "1:26 Fan zone \"뱅봉\" 빛날 희 (추정)",
+   "scheduled_at": "",
+   "caption": "Os BIGBANG subiram para o n.º 4 na tabela semanal, depois de estarem no 15.º lugar na semana anterior.\n\nO grupo somou 2 257 pontos, mais 953,1 pontos do que na semana anterior.\nG-Dragon e Taeyang trabalharam no novo tema 'Giii RIP', lançado em formato de single digital.\n\nA atuação de 'Giii RIP' foi apresentada pela primeira vez nos 2026 MAMA AWARDS, em Osaka.\nOs BIGBANG também interpretaram BiiiG, Spring Summer Fall Winter e Lie durante o espetáculo.\n\nOs BIGBANG são compostos por G-Dragon, Taeyang e Daesung, assinalando 20 anos desde a estreia.\n\n———\n\nSource: Topstar News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Notícias de K-pop todos os dias, sempre com a fonte.\nSegue-nos em @amberbeat.portugal\n\n#KPOP #NoticiasKpop #KpopPortugal #BIGBANG #GiiiRIP",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1202_BIGBANG_award-ad5e970888e215f9/meta.json"
+  },
+  "02 🇮🇩 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행": {
+   "name": "02 🇮🇩 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
    "key": "1202_BIGBANG_award@id",
    "job": "1202_BIGBANG_award",
    "lang": "id",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_BIGBANG_award-8b03a8cb7da37728/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1202_BIGBANG_award-8b03a8cb7da37728/meta.json"
   },
-  "02 🇪🇸 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행": {
-   "name": "02 🇪🇸 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
+  "03 🇪🇸 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행": {
+   "name": "03 🇪🇸 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
    "key": "1202_BIGBANG_award@es",
    "job": "1202_BIGBANG_award",
    "lang": "es",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1202_BIGBANG_award-c3daa9c7c8328247/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1202_BIGBANG_award-c3daa9c7c8328247/meta.json"
   },
-  "03 🇯🇵 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행": {
-   "name": "03 🇯🇵 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
+  "04 🇯🇵 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행": {
+   "name": "04 🇯🇵 BIGBANG — [뮤지션100주간] 빅뱅, 20주년의 저력․․․머무르 5관왕·정승환 '눈사람' 역주행",
    "key": "1202_BIGBANG_award@ja",
    "job": "1202_BIGBANG_award",
    "lang": "ja",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BIGBANG_award-5938fc64b3fda7ec/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BIGBANG_award-5938fc64b3fda7ec/meta.json"
   },
-  "04 🇮🇩 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파": {
-   "name": "04 🇮🇩 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
+  "05 🇮🇩 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파": {
+   "name": "05 🇮🇩 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
    "key": "1201_aespa-KARINA_milestone_r1@id",
    "job": "1201_aespa-KARINA_milestone_r1",
    "lang": "id",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_aespa-KARINA_milestone_r1-5b8b6d7ee3530ab1/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_aespa-KARINA_milestone_r1-5b8b6d7ee3530ab1/meta.json"
   },
-  "05 🇵🇹 SANTOS BRAVOS 'ORIGAMI'": {
-   "name": "05 🇵🇹 SANTOS BRAVOS 'ORIGAMI'",
+  "06 🇵🇹 SANTOS BRAVOS 'ORIGAMI'": {
+   "name": "06 🇵🇹 SANTOS BRAVOS 'ORIGAMI'",
    "key": "1203_SANTOS-BRAVOS_MV_ORIGAMI@pt",
    "job": "1203_SANTOS-BRAVOS_MV_ORIGAMI",
    "lang": "pt",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1203_SANTOS-BRAVOS_MV_ORIGAMI-d8f8d9a6679435dc/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1203_SANTOS-BRAVOS_MV_ORIGAMI-d8f8d9a6679435dc/meta.json"
   },
-  "06 🇪🇸 SANTOS BRAVOS 'ORIGAMI'": {
-   "name": "06 🇪🇸 SANTOS BRAVOS 'ORIGAMI'",
+  "07 🇪🇸 SANTOS BRAVOS 'ORIGAMI'": {
+   "name": "07 🇪🇸 SANTOS BRAVOS 'ORIGAMI'",
    "key": "1203_SANTOS-BRAVOS_MV_ORIGAMI@es",
    "job": "1203_SANTOS-BRAVOS_MV_ORIGAMI",
    "lang": "es",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1203_SANTOS-BRAVOS_MV_ORIGAMI-96a6fadbef8ad204/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1203_SANTOS-BRAVOS_MV_ORIGAMI-96a6fadbef8ad204/meta.json"
   },
-  "07 🇵🇹 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파": {
-   "name": "07 🇵🇹 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
+  "08 🇵🇹 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파": {
+   "name": "08 🇵🇹 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
    "key": "1201_aespa-KARINA_milestone_r1@pt",
    "job": "1201_aespa-KARINA_milestone_r1",
    "lang": "pt",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_aespa-KARINA_milestone_r1-b4165161e288b521/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_aespa-KARINA_milestone_r1-b4165161e288b521/meta.json"
   },
-  "08 🇯🇵 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파": {
-   "name": "08 🇯🇵 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
+  "09 🇯🇵 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파": {
+   "name": "09 🇯🇵 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
    "key": "1201_aespa-KARINA_milestone_r1@ja",
    "job": "1201_aespa-KARINA_milestone_r1",
    "lang": "ja",
@@ -472,8 +508,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_aespa-KARINA_milestone_r1-252ec50518569a67/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_aespa-KARINA_milestone_r1-252ec50518569a67/meta.json"
   },
-  "09 🇪🇸 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파": {
-   "name": "09 🇪🇸 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
+  "10 🇪🇸 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파": {
+   "name": "10 🇪🇸 aespa — 에스파 카리나 무대 영상․․․SNS 조회수 950만회 돌파",
    "key": "1201_aespa-KARINA_milestone_r1@es",
    "job": "1201_aespa-KARINA_milestone_r1",
    "lang": "es",
@@ -490,8 +526,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1201_aespa-KARINA_milestone_r1-c6a9f42ff7bbab68/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1201_aespa-KARINA_milestone_r1-c6a9f42ff7bbab68/meta.json"
   },
-  "10 🇺🇸 IVE 'Renegade'": {
-   "name": "10 🇺🇸 IVE 'Renegade'",
+  "11 🇺🇸 IVE 'Renegade'": {
+   "name": "11 🇺🇸 IVE 'Renegade'",
    "key": "1202_IVE_MV_Renegade",
    "job": "1202_IVE_MV_Renegade",
    "lang": "",
@@ -508,8 +544,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/meta.json"
   },
-  "11 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)": {
-   "name": "11 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)",
+  "12 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)": {
+   "name": "12 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)",
    "key": "1202_ITZY_comeback_ALL-IN@th",
    "job": "1202_ITZY_comeback_ALL-IN",
    "lang": "th",
@@ -526,8 +562,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/meta.json"
   },
-  "12 🇹🇭 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
-   "name": "12 🇹🇭 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+  "13 🇹🇭 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
+   "name": "13 🇹🇭 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@th",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "th",
@@ -544,8 +580,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1201_STRAY-KIDS_chart-e806e3775d7be083/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1201_STRAY-KIDS_chart-e806e3775d7be083/meta.json"
   },
-  "13 🇵🇹 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
-   "name": "13 🇵🇹 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+  "14 🇵🇹 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
+   "name": "14 🇵🇹 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@pt",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "pt",
@@ -562,8 +598,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_STRAY-KIDS_chart-20623c8551b8d310/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1201_STRAY-KIDS_chart-20623c8551b8d310/meta.json"
   },
-  "14 🇯🇵 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
-   "name": "14 🇯🇵 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+  "15 🇯🇵 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
+   "name": "15 🇯🇵 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@ja",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "ja",
@@ -580,8 +616,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_STRAY-KIDS_chart-e824b8de10658cdc/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1201_STRAY-KIDS_chart-e824b8de10658cdc/meta.json"
   },
-  "15 🇮🇩 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
-   "name": "15 🇮🇩 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+  "16 🇮🇩 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
+   "name": "16 🇮🇩 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@id",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "id",
@@ -598,8 +634,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_STRAY-KIDS_chart-3ea1c16c291431c3/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_STRAY-KIDS_chart-3ea1c16c291431c3/meta.json"
   },
-  "16 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
-   "name": "16 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
+  "17 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위": {
+   "name": "17 🇺🇸 STRAY KIDS — 스트레이 키즈, K팝 최초 美 빌보드 '톱 앨범 세일즈 아티스트' 1위",
    "key": "1201_STRAY-KIDS_chart@en",
    "job": "1201_STRAY-KIDS_chart",
    "lang": "en",
@@ -616,8 +652,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1201_STRAY-KIDS_chart-f48a2047bb687321/meta.json"
   },
-  "17 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
-   "name": "17 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
+  "18 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕": {
+   "name": "18 🇯🇵 BTS — 노래 대신 도시로 받은 상···방탄소년단 ‘더 시티’ 4관왕",
    "key": "1202_BTS_award_더-시티@ja",
    "job": "1202_BTS_award_더-시티",
    "lang": "ja",
@@ -634,8 +670,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BTS_award_-46f42b5c88d04511/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1202_BTS_award_-46f42b5c88d04511/meta.json"
   },
-  "18 🇮🇩 NiziU 'Jolly Jolly'": {
-   "name": "18 🇮🇩 NiziU 'Jolly Jolly'",
+  "19 🇮🇩 NiziU 'Jolly Jolly'": {
+   "name": "19 🇮🇩 NiziU 'Jolly Jolly'",
    "key": "1202_NiziU_MV_Jolly-Jolly@id",
    "job": "1202_NiziU_MV_Jolly-Jolly",
    "lang": "id",
