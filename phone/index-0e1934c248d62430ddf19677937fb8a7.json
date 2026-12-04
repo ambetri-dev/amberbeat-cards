@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-04T11:57:38+09:00",
- "count": 19,
+ "updated_at": "2026-12-04T18:12:13+09:00",
+ "count": 18,
  "items": [
   {
    "name": "01 🇺🇸 IVE — ‘빌보드 200’ 첫 입성→9연속 밀리언셀러․․․아이브, 기록으로 채운 5주년",
@@ -325,24 +325,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/meta.json"
-  },
-  {
-   "name": "19 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)",
-   "key": "1202_ITZY_comeback_ALL-IN@th",
-   "job": "1202_ITZY_comeback_ALL-IN",
-   "lang": "th",
-   "flag": "🇹🇭",
-   "title": "ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)",
-   "account": "amberbeat.thailand",
-   "music": "ITZY TUNNEL VISION",
-   "audio_start": "1:44 I know what the hell I want, don't need permission (추정)",
-   "scheduled_at": "",
-   "caption": "อัลบั้มนี้จะมีเพลงทั้งหมด 6 เพลง รวบรวมเพลงไตเติ้ลจาก 5 ผลงานที่ญี่ปุ่นของวง ได้แก่ 'Voltage', 'Blah Blah Blah', 'RINGO', 'Algorhythm' และ 'Collector' การปล่อยอัลบั้มนี้เป็นการฉลองครบรอบ 5 ปีการเดบิวต์ที่ญี่ปุ่นของวง\n\nการปล่อยอัลบั้มนี้เป็นการฉลองครบรอบ 5 ปีการเดบิวต์ที่ญี่ปุ่นของวง\nอัลบั้ม 'ALL IN' จะมีเพลงทั้งหมด 6 เพลง\n\nรวมเพลงไตเติ้ลจากซิงเกิลและอัลบั้มที่ญี่ปุ่น 5 ชุด\nครอบคลุมตั้งแต่ช่วงเดบิวต์ที่ญี่ปุ่นจนถึงผลงานล่าสุด\n\nสมาชิก YUNA และ CHAERYEONG ต่างปล่อยผลงานเดี่ยวในปีเดียวกับข่าวนี้\nITZY เดบิวต์เป็นวงตั้งแต่เดือน ก.พ. 2019\n\nITZY จะปล่อยดิจิทัลเบสต์อัลบั้มชื่อ 'ALL IN' ที่ญี่ปุ่น ในวันที่ 22 ธ.ค. 2026\nก่อนหน้านี้ ITZY เคยปล่อยเพลง 'Lovesick' ซึ่ง MV มียอดวิวอยู่ที่ 11,787,009 ครั้ง นับถึงวันที่ 2 ธ.ค. 2026\n\n———\n\nSource: Joy News 24\n\n#ITZY #ALLIN #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/meta.json"
   }
  ],
  "by_name": {
@@ -669,24 +651,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1202_IVE_MV_Renegade-76c6fc03a6c8a0fa/meta.json"
-  },
-  "19 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)": {
-   "name": "19 🇹🇭 ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)",
-   "key": "1202_ITZY_comeback_ALL-IN@th",
-   "job": "1202_ITZY_comeback_ALL-IN",
-   "lang": "th",
-   "flag": "🇹🇭",
-   "title": "ITZY — ITZY, 22일 日 데뷔 5주년 기념 베스트 앨범 'ALL IN' 발매(공식)",
-   "account": "amberbeat.thailand",
-   "music": "ITZY TUNNEL VISION",
-   "audio_start": "1:44 I know what the hell I want, don't need permission (추정)",
-   "scheduled_at": "",
-   "caption": "อัลบั้มนี้จะมีเพลงทั้งหมด 6 เพลง รวบรวมเพลงไตเติ้ลจาก 5 ผลงานที่ญี่ปุ่นของวง ได้แก่ 'Voltage', 'Blah Blah Blah', 'RINGO', 'Algorhythm' และ 'Collector' การปล่อยอัลบั้มนี้เป็นการฉลองครบรอบ 5 ปีการเดบิวต์ที่ญี่ปุ่นของวง\n\nการปล่อยอัลบั้มนี้เป็นการฉลองครบรอบ 5 ปีการเดบิวต์ที่ญี่ปุ่นของวง\nอัลบั้ม 'ALL IN' จะมีเพลงทั้งหมด 6 เพลง\n\nรวมเพลงไตเติ้ลจากซิงเกิลและอัลบั้มที่ญี่ปุ่น 5 ชุด\nครอบคลุมตั้งแต่ช่วงเดบิวต์ที่ญี่ปุ่นจนถึงผลงานล่าสุด\n\nสมาชิก YUNA และ CHAERYEONG ต่างปล่อยผลงานเดี่ยวในปีเดียวกับข่าวนี้\nITZY เดบิวต์เป็นวงตั้งแต่เดือน ก.พ. 2019\n\nITZY จะปล่อยดิจิทัลเบสต์อัลบั้มชื่อ 'ALL IN' ที่ญี่ปุ่น ในวันที่ 22 ธ.ค. 2026\nก่อนหน้านี้ ITZY เคยปล่อยเพลง 'Lovesick' ซึ่ง MV มียอดวิวอยู่ที่ 11,787,009 ครั้ง นับถึงวันที่ 2 ธ.ค. 2026\n\n———\n\nSource: Joy News 24\n\n#ITZY #ALLIN #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1202_ITZY_comeback_ALL-IN-27686f747cd38bf9/meta.json"
   }
  }
 }
