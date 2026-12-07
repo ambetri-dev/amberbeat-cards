@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-07T23:00:46+09:00",
- "count": 7,
+ "updated_at": "2026-12-07T23:05:09+09:00",
+ "count": 8,
  "items": [
   {
-   "name": "01 🇮🇩 ENHYPEN 'I Want You'",
+   "name": "01 🇹🇭 ENHYPEN 'I Want You'",
+   "key": "1207_ENHYPEN_MV_I-Want-You@th",
+   "job": "1207_ENHYPEN_MV_I-Want-You",
+   "lang": "th",
+   "flag": "🇹🇭",
+   "title": "ENHYPEN 'I Want You'",
+   "account": "amberbeat.thailand",
+   "music": "ENHYPEN I Want You",
+   "audio_start": "2:46 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "ENHYPEN ปล่อย M/V เพลง 'I Want You' อย่างเป็นทางการทาง YouTube เมื่อวันที่ 7 ธ.ค. 2026\n\n———\n\nSource: ENHYPEN official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · ข่าว K-pop ทุกวัน พร้อมแหล่งที่มาทุกครั้ง\nติดตามได้ที่ @amberbeat.thailand\n\n#ENHYPEN #IWantYou #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
+  },
+  {
+   "name": "02 🇮🇩 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@id",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "id",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   },
   {
-   "name": "02 🇵🇹 ENHYPEN 'I Want You'",
+   "name": "03 🇵🇹 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@pt",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "pt",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/meta.json"
   },
   {
-   "name": "03 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "04 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@es",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "es",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/meta.json"
   },
   {
-   "name": "04 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "05 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@en",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "en",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/meta.json"
   },
   {
-   "name": "05 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "06 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@pt",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "pt",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/meta.json"
   },
   {
-   "name": "06 🇺🇸 밈",
+   "name": "07 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/meta.json"
   },
   {
-   "name": "07 🇺🇸 밈",
+   "name": "08 🇺🇸 밈",
    "key": "1109_밈_idol-color-picks-en@en",
    "job": "1109_밈_idol-color-picks-en",
    "lang": "en",
@@ -130,8 +148,26 @@
   }
  ],
  "by_name": {
-  "01 🇮🇩 ENHYPEN 'I Want You'": {
-   "name": "01 🇮🇩 ENHYPEN 'I Want You'",
+  "01 🇹🇭 ENHYPEN 'I Want You'": {
+   "name": "01 🇹🇭 ENHYPEN 'I Want You'",
+   "key": "1207_ENHYPEN_MV_I-Want-You@th",
+   "job": "1207_ENHYPEN_MV_I-Want-You",
+   "lang": "th",
+   "flag": "🇹🇭",
+   "title": "ENHYPEN 'I Want You'",
+   "account": "amberbeat.thailand",
+   "music": "ENHYPEN I Want You",
+   "audio_start": "2:46 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "ENHYPEN ปล่อย M/V เพลง 'I Want You' อย่างเป็นทางการทาง YouTube เมื่อวันที่ 7 ธ.ค. 2026\n\n———\n\nSource: ENHYPEN official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · ข่าว K-pop ทุกวัน พร้อมแหล่งที่มาทุกครั้ง\nติดตามได้ที่ @amberbeat.thailand\n\n#ENHYPEN #IWantYou #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
+  },
+  "02 🇮🇩 ENHYPEN 'I Want You'": {
+   "name": "02 🇮🇩 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@id",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "id",
@@ -148,8 +184,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   },
-  "02 🇵🇹 ENHYPEN 'I Want You'": {
-   "name": "02 🇵🇹 ENHYPEN 'I Want You'",
+  "03 🇵🇹 ENHYPEN 'I Want You'": {
+   "name": "03 🇵🇹 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@pt",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "pt",
@@ -166,8 +202,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/meta.json"
   },
-  "03 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "03 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "04 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "04 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@es",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "es",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/meta.json"
   },
-  "04 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "04 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "05 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "05 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@en",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "en",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/meta.json"
   },
-  "05 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "05 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "06 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "06 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@pt",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "pt",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/meta.json"
   },
-  "06 🇺🇸 밈": {
-   "name": "06 🇺🇸 밈",
+  "07 🇺🇸 밈": {
+   "name": "07 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/meta.json"
   },
-  "07 🇺🇸 밈": {
-   "name": "07 🇺🇸 밈",
+  "08 🇺🇸 밈": {
+   "name": "08 🇺🇸 밈",
    "key": "1109_밈_idol-color-picks-en@en",
    "job": "1109_밈_idol-color-picks-en",
    "lang": "en",
