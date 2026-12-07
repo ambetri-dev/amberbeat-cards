@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-07T17:27:20+09:00",
- "count": 3,
+ "updated_at": "2026-12-07T17:27:56+09:00",
+ "count": 4,
  "items": [
   {
-   "name": "01 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "01 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "key": "1205_TWICE-DAHYUN_award@en",
+   "job": "1205_TWICE-DAHYUN_award",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝..신인상까지 2관왕 [AAA 2026]",
+   "account": "amberbeat.official",
+   "music": "TWICE BABY ANGEL",
+   "audio_start": "1:56 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "TWICE's DaHyun won the AAA Rookie of the Year award in the actor category at the 2026 Asia Artist Awards on December 5.\n\nShe had already received the AAA Grand Presence of K-pop award earlier at the same ceremony, making her a two-time winner on the night. Dahyun thanked the viewers of Love Me along with the actors and staff who worked alongside her.\n\nThe ceremony was held on December 5 at the National Stadium in Kaohsiung. She also expressed gratitude to her fans, calling them her pride and driving force.\n\n———\n\nSource: Star News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KPOP #KpopNews #TWICE #DAHYUN #AAA2026",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/meta.json"
+  },
+  {
+   "name": "02 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@pt",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "pt",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/meta.json"
   },
   {
-   "name": "02 🇺🇸 밈",
+   "name": "03 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/meta.json"
   },
   {
-   "name": "03 🇺🇸 밈",
+   "name": "04 🇺🇸 밈",
    "key": "1109_밈_idol-color-picks-en@en",
    "job": "1109_밈_idol-color-picks-en",
    "lang": "en",
@@ -58,8 +76,26 @@
   }
  ],
  "by_name": {
-  "01 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "01 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "01 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "01 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "key": "1205_TWICE-DAHYUN_award@en",
+   "job": "1205_TWICE-DAHYUN_award",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝..신인상까지 2관왕 [AAA 2026]",
+   "account": "amberbeat.official",
+   "music": "TWICE BABY ANGEL",
+   "audio_start": "1:56 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "TWICE's DaHyun won the AAA Rookie of the Year award in the actor category at the 2026 Asia Artist Awards on December 5.\n\nShe had already received the AAA Grand Presence of K-pop award earlier at the same ceremony, making her a two-time winner on the night. Dahyun thanked the viewers of Love Me along with the actors and staff who worked alongside her.\n\nThe ceremony was held on December 5 at the National Stadium in Kaohsiung. She also expressed gratitude to her fans, calling them her pride and driving force.\n\n———\n\nSource: Star News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KPOP #KpopNews #TWICE #DAHYUN #AAA2026",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/meta.json"
+  },
+  "02 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "02 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@pt",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "pt",
@@ -76,8 +112,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/meta.json"
   },
-  "02 🇺🇸 밈": {
-   "name": "02 🇺🇸 밈",
+  "03 🇺🇸 밈": {
+   "name": "03 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
@@ -94,8 +130,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/meta.json"
   },
-  "03 🇺🇸 밈": {
-   "name": "03 🇺🇸 밈",
+  "04 🇺🇸 밈": {
+   "name": "04 🇺🇸 밈",
    "key": "1109_밈_idol-color-picks-en@en",
    "job": "1109_밈_idol-color-picks-en",
    "lang": "en",
