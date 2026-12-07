@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-07T12:41:15+09:00",
- "count": 6,
+ "updated_at": "2026-12-07T12:41:51+09:00",
+ "count": 7,
  "items": [
   {
-   "name": "01 🇵🇹 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+   "name": "01 🇹🇭 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+   "key": "1207_JENNIE_chart_GTA-6@th",
+   "job": "1207_JENNIE_chart_GTA-6",
+   "lang": "th",
+   "flag": "🇹🇭",
+   "title": "JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+   "account": "amberbeat.thailand",
+   "music": "JENNIE Less than a Lover",
+   "audio_start": "2:12 Need a little bit less than a lover (all I need) (추정)",
+   "scheduled_at": "",
+   "caption": "ซาวด์แทร็ก Grand Theft Auto VI: The Album ที่มี JENNIE จาก BLACKPINK ร่วมทำเพลง ครองอันดับ 1 บน Billboard 200 ต่อเนื่องเป็นสัปดาห์ที่ 2 ข้อมูล ณ วันที่ 7 ธ.ค. 2026\n\nศิลปินคนอื่นที่ร่วมทำเพลงในซาวด์แทร็กนี้ ได้แก่ Lana Del Rey, Dua Lipa, Future, Travis Scott, SZA และ Morgan Wallen\nซาวด์แทร็ก Grand Theft Auto VI: The Album ที่ JENNIE ร่วมทำเพลง\n\nบิลบอร์ดประกาศผลชาร์ตเมื่อ 7 ธ.ค. 2026 เป็นชาร์ตประจำวันที่ 12 ธ.ค.\nJENNIE ร่วมทำเพลง ‘Power Trip’ ในซาวด์แทร็กนี้\n\nเธอเป็นศิลปินเกาหลีเพียงคนเดียวที่มีชื่อร่วมในอัลบั้มนี้\n\n———\n\nSource: Newsis\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · ข่าว K-pop ทุกวัน พร้อมแหล่งที่มาทุกครั้ง\nติดตามได้ที่ @amberbeat.thailand\n\n#JENNIE #BLACKPINK #GTA6 #KPOP #ข่าวเคป๊อป",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/meta.json"
+  },
+  {
+   "name": "02 🇵🇹 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
    "key": "1207_JENNIE_chart_GTA-6@pt",
    "job": "1207_JENNIE_chart_GTA-6",
    "lang": "pt",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_JENNIE_chart_GTA-6-72ebe36ee8512710/meta.json"
   },
   {
-   "name": "02 🇮🇩 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+   "name": "03 🇮🇩 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
    "key": "1207_JENNIE_chart_GTA-6@id",
    "job": "1207_JENNIE_chart_GTA-6",
    "lang": "id",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_JENNIE_chart_GTA-6-a9f94976e71efdc7/meta.json"
   },
   {
-   "name": "03 🇯🇵 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+   "name": "04 🇯🇵 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
    "key": "1207_JENNIE_chart_GTA-6@ja",
    "job": "1207_JENNIE_chart_GTA-6",
    "lang": "ja",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1207_JENNIE_chart_GTA-6-b9ebf427baf513b1/meta.json"
   },
   {
-   "name": "04 🇺🇸 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+   "name": "05 🇺🇸 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
    "key": "1207_JENNIE_chart_GTA-6@en",
    "job": "1207_JENNIE_chart_GTA-6",
    "lang": "en",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_JENNIE_chart_GTA-6-956d2d8c9d5759f0/meta.json"
   },
   {
-   "name": "05 🇺🇸 밈",
+   "name": "06 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/meta.json"
   },
   {
-   "name": "06 🇺🇸 밈",
+   "name": "07 🇺🇸 밈",
    "key": "1109_밈_idol-color-picks-en@en",
    "job": "1109_밈_idol-color-picks-en",
    "lang": "en",
@@ -112,8 +130,26 @@
   }
  ],
  "by_name": {
-  "01 🇵🇹 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
-   "name": "01 🇵🇹 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+  "01 🇹🇭 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
+   "name": "01 🇹🇭 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+   "key": "1207_JENNIE_chart_GTA-6@th",
+   "job": "1207_JENNIE_chart_GTA-6",
+   "lang": "th",
+   "flag": "🇹🇭",
+   "title": "JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+   "account": "amberbeat.thailand",
+   "music": "JENNIE Less than a Lover",
+   "audio_start": "2:12 Need a little bit less than a lover (all I need) (추정)",
+   "scheduled_at": "",
+   "caption": "ซาวด์แทร็ก Grand Theft Auto VI: The Album ที่มี JENNIE จาก BLACKPINK ร่วมทำเพลง ครองอันดับ 1 บน Billboard 200 ต่อเนื่องเป็นสัปดาห์ที่ 2 ข้อมูล ณ วันที่ 7 ธ.ค. 2026\n\nศิลปินคนอื่นที่ร่วมทำเพลงในซาวด์แทร็กนี้ ได้แก่ Lana Del Rey, Dua Lipa, Future, Travis Scott, SZA และ Morgan Wallen\nซาวด์แทร็ก Grand Theft Auto VI: The Album ที่ JENNIE ร่วมทำเพลง\n\nบิลบอร์ดประกาศผลชาร์ตเมื่อ 7 ธ.ค. 2026 เป็นชาร์ตประจำวันที่ 12 ธ.ค.\nJENNIE ร่วมทำเพลง ‘Power Trip’ ในซาวด์แทร็กนี้\n\nเธอเป็นศิลปินเกาหลีเพียงคนเดียวที่มีชื่อร่วมในอัลบั้มนี้\n\n———\n\nSource: Newsis\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · ข่าว K-pop ทุกวัน พร้อมแหล่งที่มาทุกครั้ง\nติดตามได้ที่ @amberbeat.thailand\n\n#JENNIE #BLACKPINK #GTA6 #KPOP #ข่าวเคป๊อป",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_JENNIE_chart_GTA-6-5127b8326da22b85/meta.json"
+  },
+  "02 🇵🇹 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
+   "name": "02 🇵🇹 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
    "key": "1207_JENNIE_chart_GTA-6@pt",
    "job": "1207_JENNIE_chart_GTA-6",
    "lang": "pt",
@@ -130,8 +166,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_JENNIE_chart_GTA-6-72ebe36ee8512710/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_JENNIE_chart_GTA-6-72ebe36ee8512710/meta.json"
   },
-  "02 🇮🇩 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
-   "name": "02 🇮🇩 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+  "03 🇮🇩 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
+   "name": "03 🇮🇩 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
    "key": "1207_JENNIE_chart_GTA-6@id",
    "job": "1207_JENNIE_chart_GTA-6",
    "lang": "id",
@@ -148,8 +184,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_JENNIE_chart_GTA-6-a9f94976e71efdc7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_JENNIE_chart_GTA-6-a9f94976e71efdc7/meta.json"
   },
-  "03 🇯🇵 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
-   "name": "03 🇯🇵 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+  "04 🇯🇵 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
+   "name": "04 🇯🇵 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
    "key": "1207_JENNIE_chart_GTA-6@ja",
    "job": "1207_JENNIE_chart_GTA-6",
    "lang": "ja",
@@ -166,8 +202,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1207_JENNIE_chart_GTA-6-b9ebf427baf513b1/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1207_JENNIE_chart_GTA-6-b9ebf427baf513b1/meta.json"
   },
-  "04 🇺🇸 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
-   "name": "04 🇺🇸 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
+  "05 🇺🇸 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위": {
+   "name": "05 🇺🇸 JENNIE — 제니 참여 'GTA 6' 사운드트랙, '빌보드 200' 2주 연속 1위",
    "key": "1207_JENNIE_chart_GTA-6@en",
    "job": "1207_JENNIE_chart_GTA-6",
    "lang": "en",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_JENNIE_chart_GTA-6-956d2d8c9d5759f0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_JENNIE_chart_GTA-6-956d2d8c9d5759f0/meta.json"
   },
-  "05 🇺🇸 밈": {
-   "name": "05 🇺🇸 밈",
+  "06 🇺🇸 밈": {
+   "name": "06 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1109_-_idol-skincare-picks-en-25e4ef28a792bd43/meta.json"
   },
-  "06 🇺🇸 밈": {
-   "name": "06 🇺🇸 밈",
+  "07 🇺🇸 밈": {
+   "name": "07 🇺🇸 밈",
    "key": "1109_밈_idol-color-picks-en@en",
    "job": "1109_밈_idol-color-picks-en",
    "lang": "en",
