@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-08T10:05:56+09:00",
- "count": 9,
+ "updated_at": "2026-12-08T10:06:47+09:00",
+ "count": 10,
  "items": [
   {
-   "name": "01 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "01 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "key": "1205_BTS-Jimin_comeback@es",
+   "job": "1205_BTS-Jimin_comeback",
+   "lang": "es",
+   "flag": "🇪🇸",
+   "title": "BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "account": "amberbeat.spain",
+   "music": "BTS Yet To Come",
+   "audio_start": "0:20 그날을 향해, 숨이 벅차게 (추정)",
+   "scheduled_at": "",
+   "caption": "El Jimin de BTS apareció con el pelo naranja en el soundcheck de la parada de la gira de BTS en Bangkok.\n\nSu pelo cambió por completo entre su aparición en el aeropuerto y el soundcheck sobre el escenario. Jimin lucía pelo rubio en el aeropuerto justo el día antes del soundcheck.\n\nBTS continuará sus conciertos en Tailandia el 5 y 6 de diciembre cerca del estadio nacional Rajamangala.\n\n———\n\nSource: Topstar News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Noticias de K-pop cada día, siempre con la fuente.\nSíguenos en @amberbeat.spain\n\n#KPOP #BTS #Jimin #NoticiasKpop #KpopEnEspañol",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@en",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "en",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
   },
   {
-   "name": "02 🇺🇸 밈",
+   "name": "03 🇺🇸 밈",
    "key": "1110_밈_dyed-hair-idols-m-en@en",
    "job": "1110_밈_dyed-hair-idols-m-en",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_dyed-hair-idols-m-en-473363fb1272c4e2/meta.json"
   },
   {
-   "name": "03 🇹🇭 ENHYPEN 'I Want You'",
+   "name": "04 🇹🇭 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@th",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "th",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
   },
   {
-   "name": "04 🇮🇩 ENHYPEN 'I Want You'",
+   "name": "05 🇮🇩 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@id",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "id",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   },
   {
-   "name": "05 🇵🇹 ENHYPEN 'I Want You'",
+   "name": "06 🇵🇹 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@pt",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "pt",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/meta.json"
   },
   {
-   "name": "06 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "07 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@es",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "es",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/meta.json"
   },
   {
-   "name": "07 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "08 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@en",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "en",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/meta.json"
   },
   {
-   "name": "08 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "09 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@pt",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "pt",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/meta.json"
   },
   {
-   "name": "09 🇺🇸 밈",
+   "name": "10 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
@@ -166,8 +184,26 @@
   }
  ],
  "by_name": {
-  "01 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "01 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "01 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "01 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "key": "1205_BTS-Jimin_comeback@es",
+   "job": "1205_BTS-Jimin_comeback",
+   "lang": "es",
+   "flag": "🇪🇸",
+   "title": "BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "account": "amberbeat.spain",
+   "music": "BTS Yet To Come",
+   "audio_start": "0:20 그날을 향해, 숨이 벅차게 (추정)",
+   "scheduled_at": "",
+   "caption": "El Jimin de BTS apareció con el pelo naranja en el soundcheck de la parada de la gira de BTS en Bangkok.\n\nSu pelo cambió por completo entre su aparición en el aeropuerto y el soundcheck sobre el escenario. Jimin lucía pelo rubio en el aeropuerto justo el día antes del soundcheck.\n\nBTS continuará sus conciertos en Tailandia el 5 y 6 de diciembre cerca del estadio nacional Rajamangala.\n\n———\n\nSource: Topstar News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Noticias de K-pop cada día, siempre con la fuente.\nSíguenos en @amberbeat.spain\n\n#KPOP #BTS #Jimin #NoticiasKpop #KpopEnEspañol",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/meta.json"
+  },
+  "02 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "02 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@en",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "en",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
   },
-  "02 🇺🇸 밈": {
-   "name": "02 🇺🇸 밈",
+  "03 🇺🇸 밈": {
+   "name": "03 🇺🇸 밈",
    "key": "1110_밈_dyed-hair-idols-m-en@en",
    "job": "1110_밈_dyed-hair-idols-m-en",
    "lang": "en",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_dyed-hair-idols-m-en-473363fb1272c4e2/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_dyed-hair-idols-m-en-473363fb1272c4e2/meta.json"
   },
-  "03 🇹🇭 ENHYPEN 'I Want You'": {
-   "name": "03 🇹🇭 ENHYPEN 'I Want You'",
+  "04 🇹🇭 ENHYPEN 'I Want You'": {
+   "name": "04 🇹🇭 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@th",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "th",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
   },
-  "04 🇮🇩 ENHYPEN 'I Want You'": {
-   "name": "04 🇮🇩 ENHYPEN 'I Want You'",
+  "05 🇮🇩 ENHYPEN 'I Want You'": {
+   "name": "05 🇮🇩 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@id",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "id",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   },
-  "05 🇵🇹 ENHYPEN 'I Want You'": {
-   "name": "05 🇵🇹 ENHYPEN 'I Want You'",
+  "06 🇵🇹 ENHYPEN 'I Want You'": {
+   "name": "06 🇵🇹 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@pt",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "pt",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/meta.json"
   },
-  "06 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "06 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "07 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "07 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@es",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "es",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/meta.json"
   },
-  "07 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "07 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "08 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "08 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@en",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "en",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/meta.json"
   },
-  "08 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "08 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "09 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "09 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@pt",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "pt",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/meta.json"
   },
-  "09 🇺🇸 밈": {
-   "name": "09 🇺🇸 밈",
+  "10 🇺🇸 밈": {
+   "name": "10 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
