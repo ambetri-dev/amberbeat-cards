@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-08T10:14:38+09:00",
- "count": 13,
+ "updated_at": "2026-12-08T10:16:12+09:00",
+ "count": 14,
  "items": [
   {
-   "name": "01 🇪🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+   "name": "01 🇮🇩 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+   "key": "1208_ENHYPEN_release_I-Want-You@id",
+   "job": "1208_ENHYPEN_release_I-Want-You",
+   "lang": "id",
+   "flag": "🇮🇩",
+   "title": "ENHYPEN — 엔하이픈, 'I Want You' MV 공개...팬덤 향한 세레나데",
+   "account": "amberbeat.indonesia",
+   "music": "ENHYPEN I Want You | Mnet 261120 방송",
+   "audio_start": "1:30 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "ENHYPEN merilis MV 'I Want You (for ENGENE)' pada 7 Desember 2026 pukul 22.00 KST.\n\nVideo berdurasi 3 menit 30 detik ini sudah ditonton 320 rb kali per 8 Desember pukul 09.41 KST.\nVideo spin-off ini berasal dari single 'THE SIN : PARALLEL WORLD'.\n\nAdegan baru menampilkan Jungwon, Jay, Jake, Sunghoon, Sunoo dan Ni-ki dalam momen yang belum pernah ditampilkan di MV aslinya.\nDi bagian akhir, para member membagikan pesan tulisan tangan untuk fandom ENGENE.\n\nENHYPEN akan tampil di SBS 'Gayo Daejeon' pada 24 Desember.\nMereka akan melanjutkan world tour 'BLOOD SAGA' dengan konser di Jepang pada 26-27 Desember di Vantelin Dome Nagoya.\n\n———\n\nSource: ENHYPEN ‘I Want You’ official MV\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Berita K-pop setiap hari, selalu dengan sumbernya.\nIkuti @amberbeat.indonesia\n\n#KPOP #BeritaKpop #KpopIndonesia #ENHYPEN #IWantYou",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/meta.json"
+  },
+  {
+   "name": "02 🇪🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@es",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "es",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_ENHYPEN_release_I-Want-You-443db3c6efb607b2/meta.json"
   },
   {
-   "name": "02 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+   "name": "03 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@en",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_ENHYPEN_release_I-Want-You-33a337e06801c77f/meta.json"
   },
   {
-   "name": "03 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "04 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@ja",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "ja",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1205_BTS-Jimin_comeback-4c7398b15280c42c/meta.json"
   },
   {
-   "name": "04 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "05 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@th",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "th",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1205_BTS-Jimin_comeback-0af5abbe4d835e14/meta.json"
   },
   {
-   "name": "05 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "06 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@es",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "es",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/meta.json"
   },
   {
-   "name": "06 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "07 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@en",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
   },
   {
-   "name": "07 🇹🇭 ENHYPEN 'I Want You'",
+   "name": "08 🇹🇭 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@th",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "th",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
   },
   {
-   "name": "08 🇮🇩 ENHYPEN 'I Want You'",
+   "name": "09 🇮🇩 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@id",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "id",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   },
   {
-   "name": "09 🇵🇹 ENHYPEN 'I Want You'",
+   "name": "10 🇵🇹 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@pt",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "pt",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/meta.json"
   },
   {
-   "name": "10 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "11 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@es",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "es",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/meta.json"
   },
   {
-   "name": "11 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "12 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@en",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "en",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/meta.json"
   },
   {
-   "name": "12 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+   "name": "13 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@pt",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "pt",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/meta.json"
   },
   {
-   "name": "13 🇺🇸 밈",
+   "name": "14 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
@@ -238,8 +256,26 @@
   }
  ],
  "by_name": {
-  "01 🇪🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
-   "name": "01 🇪🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+  "01 🇮🇩 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
+   "name": "01 🇮🇩 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+   "key": "1208_ENHYPEN_release_I-Want-You@id",
+   "job": "1208_ENHYPEN_release_I-Want-You",
+   "lang": "id",
+   "flag": "🇮🇩",
+   "title": "ENHYPEN — 엔하이픈, 'I Want You' MV 공개...팬덤 향한 세레나데",
+   "account": "amberbeat.indonesia",
+   "music": "ENHYPEN I Want You | Mnet 261120 방송",
+   "audio_start": "1:30 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "ENHYPEN merilis MV 'I Want You (for ENGENE)' pada 7 Desember 2026 pukul 22.00 KST.\n\nVideo berdurasi 3 menit 30 detik ini sudah ditonton 320 rb kali per 8 Desember pukul 09.41 KST.\nVideo spin-off ini berasal dari single 'THE SIN : PARALLEL WORLD'.\n\nAdegan baru menampilkan Jungwon, Jay, Jake, Sunghoon, Sunoo dan Ni-ki dalam momen yang belum pernah ditampilkan di MV aslinya.\nDi bagian akhir, para member membagikan pesan tulisan tangan untuk fandom ENGENE.\n\nENHYPEN akan tampil di SBS 'Gayo Daejeon' pada 24 Desember.\nMereka akan melanjutkan world tour 'BLOOD SAGA' dengan konser di Jepang pada 26-27 Desember di Vantelin Dome Nagoya.\n\n———\n\nSource: ENHYPEN ‘I Want You’ official MV\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Berita K-pop setiap hari, selalu dengan sumbernya.\nIkuti @amberbeat.indonesia\n\n#KPOP #BeritaKpop #KpopIndonesia #ENHYPEN #IWantYou",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_ENHYPEN_release_I-Want-You-fcd6d7405778f372/meta.json"
+  },
+  "02 🇪🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
+   "name": "02 🇪🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@es",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "es",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_ENHYPEN_release_I-Want-You-443db3c6efb607b2/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_ENHYPEN_release_I-Want-You-443db3c6efb607b2/meta.json"
   },
-  "02 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
-   "name": "02 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+  "03 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
+   "name": "03 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@en",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "en",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_ENHYPEN_release_I-Want-You-33a337e06801c77f/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_ENHYPEN_release_I-Want-You-33a337e06801c77f/meta.json"
   },
-  "03 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "03 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "04 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "04 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@ja",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "ja",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1205_BTS-Jimin_comeback-4c7398b15280c42c/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1205_BTS-Jimin_comeback-4c7398b15280c42c/meta.json"
   },
-  "04 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "04 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "05 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "05 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@th",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "th",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1205_BTS-Jimin_comeback-0af5abbe4d835e14/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1205_BTS-Jimin_comeback-0af5abbe4d835e14/meta.json"
   },
-  "05 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "05 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "06 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "06 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@es",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "es",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/meta.json"
   },
-  "06 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "06 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "07 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "07 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@en",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "en",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
   },
-  "07 🇹🇭 ENHYPEN 'I Want You'": {
-   "name": "07 🇹🇭 ENHYPEN 'I Want You'",
+  "08 🇹🇭 ENHYPEN 'I Want You'": {
+   "name": "08 🇹🇭 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@th",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "th",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
   },
-  "08 🇮🇩 ENHYPEN 'I Want You'": {
-   "name": "08 🇮🇩 ENHYPEN 'I Want You'",
+  "09 🇮🇩 ENHYPEN 'I Want You'": {
+   "name": "09 🇮🇩 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@id",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "id",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   },
-  "09 🇵🇹 ENHYPEN 'I Want You'": {
-   "name": "09 🇵🇹 ENHYPEN 'I Want You'",
+  "10 🇵🇹 ENHYPEN 'I Want You'": {
+   "name": "10 🇵🇹 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@pt",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "pt",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1207_ENHYPEN_MV_I-Want-You-673dfcc6d364f657/meta.json"
   },
-  "10 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "10 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "11 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "11 🇪🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@es",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "es",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_TWICE-DAHYUN_award-0b5244265827fb6d/meta.json"
   },
-  "11 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "11 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "12 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "12 🇺🇸 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@en",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "en",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_TWICE-DAHYUN_award-d0af0b413a14ba16/meta.json"
   },
-  "12 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
-   "name": "12 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
+  "13 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]": {
+   "name": "13 🇵🇹 TWICE — 트와이스 다현, 가수 넘어 배우로도 우뚝․․신인상까지 2관왕 [AAA 2026]",
    "key": "1205_TWICE-DAHYUN_award@pt",
    "job": "1205_TWICE-DAHYUN_award",
    "lang": "pt",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1205_TWICE-DAHYUN_award-f8a6740e653af2fc/meta.json"
   },
-  "13 🇺🇸 밈": {
-   "name": "13 🇺🇸 밈",
+  "14 🇺🇸 밈": {
+   "name": "14 🇺🇸 밈",
    "key": "1109_밈_idol-skincare-picks-en@en",
    "job": "1109_밈_idol-skincare-picks-en",
    "lang": "en",
