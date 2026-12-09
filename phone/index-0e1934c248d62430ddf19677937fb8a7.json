@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T22:52:48+09:00",
- "count": 18,
+ "updated_at": "2026-12-09T23:00:59+09:00",
+ "count": 17,
  "items": [
   {
    "name": "01 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
@@ -307,24 +307,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
-  },
-  {
-   "name": "18 🇮🇩 ENHYPEN 'I Want You'",
-   "key": "1207_ENHYPEN_MV_I-Want-You@id",
-   "job": "1207_ENHYPEN_MV_I-Want-You",
-   "lang": "id",
-   "flag": "🇮🇩",
-   "title": "ENHYPEN 'I Want You'",
-   "account": "amberbeat.indonesia",
-   "music": "ENHYPEN I Want You",
-   "audio_start": "2:04 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
-   "scheduled_at": "",
-   "caption": "ENHYPEN resmi merilis MV 'I Want You' di YouTube pada 7 Desember 2026.\n\n———\n\nSource: ENHYPEN official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Berita K-pop setiap hari, selalu dengan sumbernya.\nIkuti @amberbeat.indonesia\n\n#KPOP #BeritaKpop #KpopIndonesia #ENHYPEN",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   }
  ],
  "by_name": {
@@ -633,24 +615,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
-  },
-  "18 🇮🇩 ENHYPEN 'I Want You'": {
-   "name": "18 🇮🇩 ENHYPEN 'I Want You'",
-   "key": "1207_ENHYPEN_MV_I-Want-You@id",
-   "job": "1207_ENHYPEN_MV_I-Want-You",
-   "lang": "id",
-   "flag": "🇮🇩",
-   "title": "ENHYPEN 'I Want You'",
-   "account": "amberbeat.indonesia",
-   "music": "ENHYPEN I Want You",
-   "audio_start": "2:04 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
-   "scheduled_at": "",
-   "caption": "ENHYPEN resmi merilis MV 'I Want You' di YouTube pada 7 Desember 2026.\n\n———\n\nSource: ENHYPEN official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Berita K-pop setiap hari, selalu dengan sumbernya.\nIkuti @amberbeat.indonesia\n\n#KPOP #BeritaKpop #KpopIndonesia #ENHYPEN",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   }
  }
 }
