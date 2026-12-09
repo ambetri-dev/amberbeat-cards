@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-09T17:58:43+09:00",
- "count": 14,
+ "updated_at": "2026-12-09T17:59:04+09:00",
+ "count": 15,
  "items": [
   {
-   "name": "01 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "01 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "key": "1209_LE-SSERAFIM_tour_r1@ja",
+   "job": "1209_LE-SSERAFIM_tour_r1",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "account": "amberbeat.japan",
+   "music": "LE SSERAFIM Made My Night",
+   "audio_start": "1:56 Made my, made my (you just made my night) (추정)",
+   "scheduled_at": "",
+   "caption": "LE SSERAFIMが12月19日と20日、京セラドームで初の単独コンサートを開催します。\n\nLE SSERAFIMは2022年にデビューしました。\nLE SSERAFIMは2026年9月に「Made My Night」のミュージックビデオを公開しました。\n\n———\n\nSource: BNT News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #LESSERAFIM #르세라핌 #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@en",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "en",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/meta.json"
   },
   {
-   "name": "02 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
+   "name": "03 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
    "key": "1208_BTS_chart_아리랑@en",
    "job": "1208_BTS_chart_아리랑",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_BTS_chart_-9f5aa6c4143c820a/meta.json"
   },
   {
-   "name": "03 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+   "name": "04 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@th",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "th",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_ENHYPEN_release_I-Want-You-a957778c45b3d743/meta.json"
   },
   {
-   "name": "04 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
+   "name": "05 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
    "key": "1207_Hearts2Hearts_award_AAA@es",
    "job": "1207_Hearts2Hearts_award_AAA",
    "lang": "es",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1207_Hearts2Hearts_award_AAA-181f8ff1b2050bc6/meta.json"
   },
   {
-   "name": "05 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
+   "name": "06 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
    "key": "1207_Hearts2Hearts_award_AAA@en",
    "job": "1207_Hearts2Hearts_award_AAA",
    "lang": "en",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_Hearts2Hearts_award_AAA-ec2c3727f1b47967/meta.json"
   },
   {
-   "name": "06 🇮🇩 EXO 'Waking Up The City'",
+   "name": "07 🇮🇩 EXO 'Waking Up The City'",
    "key": "1201_EXO_MV_Waking-Up-The-City@id",
    "job": "1201_EXO_MV_Waking-Up-The-City",
    "lang": "id",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_EXO_MV_Waking-Up-The-City-3fe3bbb35a21c3fa/meta.json"
   },
   {
-   "name": "07 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+   "name": "08 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@en",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "en",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_ENHYPEN_release_I-Want-You-33a337e06801c77f/meta.json"
   },
   {
-   "name": "08 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "09 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@ja",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "ja",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1205_BTS-Jimin_comeback-4c7398b15280c42c/meta.json"
   },
   {
-   "name": "09 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "10 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@th",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "th",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1205_BTS-Jimin_comeback-0af5abbe4d835e14/meta.json"
   },
   {
-   "name": "10 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "11 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@es",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "es",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/meta.json"
   },
   {
-   "name": "11 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+   "name": "12 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@en",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "en",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
   },
   {
-   "name": "12 🇹🇭 ENHYPEN 'I Want You'",
+   "name": "13 🇹🇭 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@th",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "th",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
   },
   {
-   "name": "13 🇮🇩 ENHYPEN 'I Want You'",
+   "name": "14 🇮🇩 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@id",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "id",
@@ -237,7 +255,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   },
   {
-   "name": "14 🇵🇹 ENHYPEN 'I Want You'",
+   "name": "15 🇵🇹 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@pt",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "pt",
@@ -256,8 +274,26 @@
   }
  ],
  "by_name": {
-  "01 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "01 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "01 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "01 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "key": "1209_LE-SSERAFIM_tour_r1@ja",
+   "job": "1209_LE-SSERAFIM_tour_r1",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "account": "amberbeat.japan",
+   "music": "LE SSERAFIM Made My Night",
+   "audio_start": "1:56 Made my, made my (you just made my night) (추정)",
+   "scheduled_at": "",
+   "caption": "LE SSERAFIMが12月19日と20日、京セラドームで初の単独コンサートを開催します。\n\nLE SSERAFIMは2022年にデビューしました。\nLE SSERAFIMは2026年9月に「Made My Night」のミュージックビデオを公開しました。\n\n———\n\nSource: BNT News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #LESSERAFIM #르세라핌 #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/meta.json"
+  },
+  "02 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "02 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@en",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "en",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/meta.json"
   },
-  "02 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입": {
-   "name": "02 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
+  "03 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입": {
+   "name": "03 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
    "key": "1208_BTS_chart_아리랑@en",
    "job": "1208_BTS_chart_아리랑",
    "lang": "en",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_BTS_chart_-9f5aa6c4143c820a/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_BTS_chart_-9f5aa6c4143c820a/meta.json"
   },
-  "03 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
-   "name": "03 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+  "04 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
+   "name": "04 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@th",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "th",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_ENHYPEN_release_I-Want-You-a957778c45b3d743/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_ENHYPEN_release_I-Want-You-a957778c45b3d743/meta.json"
   },
-  "04 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"": {
-   "name": "04 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
+  "05 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"": {
+   "name": "05 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
    "key": "1207_Hearts2Hearts_award_AAA@es",
    "job": "1207_Hearts2Hearts_award_AAA",
    "lang": "es",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1207_Hearts2Hearts_award_AAA-181f8ff1b2050bc6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1207_Hearts2Hearts_award_AAA-181f8ff1b2050bc6/meta.json"
   },
-  "05 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"": {
-   "name": "05 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
+  "06 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"": {
+   "name": "06 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
    "key": "1207_Hearts2Hearts_award_AAA@en",
    "job": "1207_Hearts2Hearts_award_AAA",
    "lang": "en",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_Hearts2Hearts_award_AAA-ec2c3727f1b47967/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_Hearts2Hearts_award_AAA-ec2c3727f1b47967/meta.json"
   },
-  "06 🇮🇩 EXO 'Waking Up The City'": {
-   "name": "06 🇮🇩 EXO 'Waking Up The City'",
+  "07 🇮🇩 EXO 'Waking Up The City'": {
+   "name": "07 🇮🇩 EXO 'Waking Up The City'",
    "key": "1201_EXO_MV_Waking-Up-The-City@id",
    "job": "1201_EXO_MV_Waking-Up-The-City",
    "lang": "id",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_EXO_MV_Waking-Up-The-City-3fe3bbb35a21c3fa/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1201_EXO_MV_Waking-Up-The-City-3fe3bbb35a21c3fa/meta.json"
   },
-  "07 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
-   "name": "07 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+  "08 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
+   "name": "08 🇺🇸 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@en",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "en",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_ENHYPEN_release_I-Want-You-33a337e06801c77f/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_ENHYPEN_release_I-Want-You-33a337e06801c77f/meta.json"
   },
-  "08 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "08 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "09 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "09 🇯🇵 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@ja",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "ja",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1205_BTS-Jimin_comeback-4c7398b15280c42c/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1205_BTS-Jimin_comeback-4c7398b15280c42c/meta.json"
   },
-  "09 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "09 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "10 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "10 🇹🇭 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@th",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "th",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1205_BTS-Jimin_comeback-0af5abbe4d835e14/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1205_BTS-Jimin_comeback-0af5abbe4d835e14/meta.json"
   },
-  "10 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "10 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "11 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "11 🇪🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@es",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "es",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/meta.json"
   },
-  "11 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "11 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
+  "12 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
+   "name": "12 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
    "key": "1205_BTS-Jimin_comeback@en",
    "job": "1205_BTS-Jimin_comeback",
    "lang": "en",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
   },
-  "12 🇹🇭 ENHYPEN 'I Want You'": {
-   "name": "12 🇹🇭 ENHYPEN 'I Want You'",
+  "13 🇹🇭 ENHYPEN 'I Want You'": {
+   "name": "13 🇹🇭 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@th",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "th",
@@ -472,8 +508,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
   },
-  "13 🇮🇩 ENHYPEN 'I Want You'": {
-   "name": "13 🇮🇩 ENHYPEN 'I Want You'",
+  "14 🇮🇩 ENHYPEN 'I Want You'": {
+   "name": "14 🇮🇩 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@id",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "id",
@@ -490,8 +526,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1207_ENHYPEN_MV_I-Want-You-455c6156d0fef806/meta.json"
   },
-  "14 🇵🇹 ENHYPEN 'I Want You'": {
-   "name": "14 🇵🇹 ENHYPEN 'I Want You'",
+  "15 🇵🇹 ENHYPEN 'I Want You'": {
+   "name": "15 🇵🇹 ENHYPEN 'I Want You'",
    "key": "1207_ENHYPEN_MV_I-Want-You@pt",
    "job": "1207_ENHYPEN_MV_I-Want-You",
    "lang": "pt",
