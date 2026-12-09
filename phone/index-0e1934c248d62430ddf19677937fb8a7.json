@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-09T23:00:59+09:00",
- "count": 17,
+ "updated_at": "2026-12-09T23:05:15+09:00",
+ "count": 16,
  "items": [
   {
    "name": "01 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
@@ -289,24 +289,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
-  },
-  {
-   "name": "17 🇹🇭 ENHYPEN 'I Want You'",
-   "key": "1207_ENHYPEN_MV_I-Want-You@th",
-   "job": "1207_ENHYPEN_MV_I-Want-You",
-   "lang": "th",
-   "flag": "🇹🇭",
-   "title": "ENHYPEN 'I Want You'",
-   "account": "amberbeat.thailand",
-   "music": "ENHYPEN I Want You",
-   "audio_start": "2:46 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
-   "scheduled_at": "",
-   "caption": "ENHYPEN ปล่อย M/V เพลง 'I Want You' อย่างเป็นทางการทาง YouTube เมื่อวันที่ 7 ธ.ค. 2026\n\n———\n\nSource: ENHYPEN official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · ข่าว K-pop ทุกวัน พร้อมแหล่งที่มาทุกครั้ง\nติดตามได้ที่ @amberbeat.thailand\n\n#ENHYPEN #IWantYou #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
   }
  ],
  "by_name": {
@@ -597,24 +579,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
-  },
-  "17 🇹🇭 ENHYPEN 'I Want You'": {
-   "name": "17 🇹🇭 ENHYPEN 'I Want You'",
-   "key": "1207_ENHYPEN_MV_I-Want-You@th",
-   "job": "1207_ENHYPEN_MV_I-Want-You",
-   "lang": "th",
-   "flag": "🇹🇭",
-   "title": "ENHYPEN 'I Want You'",
-   "account": "amberbeat.thailand",
-   "music": "ENHYPEN I Want You",
-   "audio_start": "2:46 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
-   "scheduled_at": "",
-   "caption": "ENHYPEN ปล่อย M/V เพลง 'I Want You' อย่างเป็นทางการทาง YouTube เมื่อวันที่ 7 ธ.ค. 2026\n\n———\n\nSource: ENHYPEN official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · ข่าว K-pop ทุกวัน พร้อมแหล่งที่มาทุกครั้ง\nติดตามได้ที่ @amberbeat.thailand\n\n#ENHYPEN #IWantYou #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1207_ENHYPEN_MV_I-Want-You-950f53e573786eb9/meta.json"
   }
  }
 }
