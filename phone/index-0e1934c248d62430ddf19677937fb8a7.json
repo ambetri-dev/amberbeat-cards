@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T10:00:53+09:00",
- "count": 17,
+ "updated_at": "2026-12-10T10:06:01+09:00",
+ "count": 16,
  "items": [
   {
    "name": "01 🇺🇸 밈",
@@ -289,24 +289,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/meta.json"
-  },
-  {
-   "name": "17 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
-   "key": "1205_BTS-Jimin_comeback@en",
-   "job": "1205_BTS-Jimin_comeback",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
-   "account": "amberbeat.official",
-   "music": "BTS NORMAL",
-   "audio_start": "0:27 Run away out of sight, don't know what I want (추정)",
-   "scheduled_at": "",
-   "caption": "BTS's Jimin showed up with orange hair at the soundcheck for BTS's Bangkok tour stop.\n\nHis hair changed completely between the airport appearance and the stage soundcheck. He had gold hair at the airport just the day before the soundcheck.\n\nBTS will continue their Thailand shows on Dec 5 and 6 near Rajamangala National Stadium.\n\n———\n\nSource: Topstar News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#BTS #Jimin #KPOP #KpopNews #NowPlaying",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
   }
  ],
  "by_name": {
@@ -597,24 +579,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1205_BTS-Jimin_comeback-0fe203a6613557f0/meta.json"
-  },
-  "17 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백": {
-   "name": "17 🇺🇸 BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
-   "key": "1205_BTS-Jimin_comeback@en",
-   "job": "1205_BTS-Jimin_comeback",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "BTS — 방탄소년단 지민, 방콕서 주황머리 컴백",
-   "account": "amberbeat.official",
-   "music": "BTS NORMAL",
-   "audio_start": "0:27 Run away out of sight, don't know what I want (추정)",
-   "scheduled_at": "",
-   "caption": "BTS's Jimin showed up with orange hair at the soundcheck for BTS's Bangkok tour stop.\n\nHis hair changed completely between the airport appearance and the stage soundcheck. He had gold hair at the airport just the day before the soundcheck.\n\nBTS will continue their Thailand shows on Dec 5 and 6 near Rajamangala National Stadium.\n\n———\n\nSource: Topstar News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#BTS #Jimin #KPOP #KpopNews #NowPlaying",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1205_BTS-Jimin_comeback-1490dca858425ad4/meta.json"
   }
  }
 }
