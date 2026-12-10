@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-10T18:07:50+09:00",
- "count": 21,
+ "updated_at": "2026-12-10T18:08:51+09:00",
+ "count": 22,
  "items": [
   {
-   "name": "01 🇯🇵 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+   "name": "01 🇮🇩 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+   "key": "1210_BTS-V_milestone@id",
+   "job": "1210_BTS-V_milestone",
+   "lang": "id",
+   "flag": "🇮🇩",
+   "title": "BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만...K팝 유일 톱5",
+   "account": "amberbeat.indonesia",
+   "music": "BTS NORMAL (Korean Ver.)",
+   "audio_start": "0:07 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "Video TikTok pertama BTS V menduduki posisi ke-5 di list tahunan TikTok, 'Moments That United Us 2026'.\n\nSebelumnya V juga pernah ada di posisi pertama di ranking 'Global TikTok Top 1000 Influencers' milik TikTok.\nVideo ini sudah ditonton 117,9 jt kali dan nunjukin V lagi dance bareng member BTS diiringi lagu Bxndz, 'Bunny Girl Hoodtrap'. Akun ini juga satu-satunya akun pribadi yang masuk list itu, beda sama akun resmi lain yang ada di jajarannya. V buka akun TikTok-nya tanggal 13 Maret dan followers-nya tembus 1 juta cuma dalam hitungan jam.\n\n———\n\nSource: Sports Donga\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Berita K-pop setiap hari, selalu dengan sumbernya.\nIkuti @amberbeat.indonesia\n\n#KPOP #BeritaKpop #KpopIndonesia #BTS #V",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/meta.json"
+  },
+  {
+   "name": "02 🇯🇵 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@ja",
    "job": "1210_BTS-V_milestone",
    "lang": "ja",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_BTS-V_milestone-29e18ca9c51a00ea/meta.json"
   },
   {
-   "name": "02 🇪🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+   "name": "03 🇪🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@es",
    "job": "1210_BTS-V_milestone",
    "lang": "es",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1210_BTS-V_milestone-4e22b27fe2680be9/meta.json"
   },
   {
-   "name": "03 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+   "name": "04 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@en",
    "job": "1210_BTS-V_milestone",
    "lang": "en",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_BTS-V_milestone-86dfb5eecfa756d8/meta.json"
   },
   {
-   "name": "04 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+   "name": "05 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@ja",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "ja",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_SEVENTEEN-JEONGHAN_comeback-56da32f9590b3228/meta.json"
   },
   {
-   "name": "05 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+   "name": "06 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@th",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "th",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_SEVENTEEN-JEONGHAN_comeback-3980072fd52f7c08/meta.json"
   },
   {
-   "name": "06 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+   "name": "07 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@en",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_SEVENTEEN-JEONGHAN_comeback-5a45612d211b6972/meta.json"
   },
   {
-   "name": "07 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "08 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@ja",
    "job": "1208_TWICE_agency",
    "lang": "ja",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_TWICE_agency-839bff595c05381e/meta.json"
   },
   {
-   "name": "08 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "09 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@id",
    "job": "1208_TWICE_agency",
    "lang": "id",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_TWICE_agency-f16ad4b01a15d0df/meta.json"
   },
   {
-   "name": "09 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "10 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@es",
    "job": "1208_TWICE_agency",
    "lang": "es",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_TWICE_agency-ad68ed31fc65347c/meta.json"
   },
   {
-   "name": "10 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "11 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@th",
    "job": "1208_TWICE_agency",
    "lang": "th",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_TWICE_agency-ee68020909be46c1/meta.json"
   },
   {
-   "name": "11 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "12 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@pt",
    "job": "1208_TWICE_agency",
    "lang": "pt",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1208_TWICE_agency-3886e47021e2cccb/meta.json"
   },
   {
-   "name": "12 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "13 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@en",
    "job": "1208_TWICE_agency",
    "lang": "en",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_TWICE_agency-86328601a3f7ee19/meta.json"
   },
   {
-   "name": "13 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
+   "name": "14 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
    "key": "1208_NewJeans_comeback_끝@en",
    "job": "1208_NewJeans_comeback_끝",
    "lang": "en",
@@ -237,7 +255,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_NewJeans_comeback_-809b8e63256fc148/meta.json"
   },
   {
-   "name": "14 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
+   "name": "15 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
    "key": "1208_NewJeans_comeback_끝@ja",
    "job": "1208_NewJeans_comeback_끝",
    "lang": "ja",
@@ -255,7 +273,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/meta.json"
   },
   {
-   "name": "15 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "16 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@pt",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "pt",
@@ -273,7 +291,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/meta.json"
   },
   {
-   "name": "16 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "17 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@es",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "es",
@@ -291,7 +309,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/meta.json"
   },
   {
-   "name": "17 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "18 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@id",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "id",
@@ -309,7 +327,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/meta.json"
   },
   {
-   "name": "18 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "19 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@th",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "th",
@@ -327,7 +345,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/meta.json"
   },
   {
-   "name": "19 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "20 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@ja",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "ja",
@@ -345,7 +363,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/meta.json"
   },
   {
-   "name": "20 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "21 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@en",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "en",
@@ -363,7 +381,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/meta.json"
   },
   {
-   "name": "21 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
+   "name": "22 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
    "key": "1208_BTS_chart_아리랑@en",
    "job": "1208_BTS_chart_아리랑",
    "lang": "en",
@@ -382,8 +400,26 @@
   }
  ],
  "by_name": {
-  "01 🇯🇵 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
-   "name": "01 🇯🇵 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+  "01 🇮🇩 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
+   "name": "01 🇮🇩 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+   "key": "1210_BTS-V_milestone@id",
+   "job": "1210_BTS-V_milestone",
+   "lang": "id",
+   "flag": "🇮🇩",
+   "title": "BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만...K팝 유일 톱5",
+   "account": "amberbeat.indonesia",
+   "music": "BTS NORMAL (Korean Ver.)",
+   "audio_start": "0:07 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "Video TikTok pertama BTS V menduduki posisi ke-5 di list tahunan TikTok, 'Moments That United Us 2026'.\n\nSebelumnya V juga pernah ada di posisi pertama di ranking 'Global TikTok Top 1000 Influencers' milik TikTok.\nVideo ini sudah ditonton 117,9 jt kali dan nunjukin V lagi dance bareng member BTS diiringi lagu Bxndz, 'Bunny Girl Hoodtrap'. Akun ini juga satu-satunya akun pribadi yang masuk list itu, beda sama akun resmi lain yang ada di jajarannya. V buka akun TikTok-nya tanggal 13 Maret dan followers-nya tembus 1 juta cuma dalam hitungan jam.\n\n———\n\nSource: Sports Donga\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Berita K-pop setiap hari, selalu dengan sumbernya.\nIkuti @amberbeat.indonesia\n\n#KPOP #BeritaKpop #KpopIndonesia #BTS #V",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1210_BTS-V_milestone-d22da1162a2e986b/meta.json"
+  },
+  "02 🇯🇵 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
+   "name": "02 🇯🇵 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@ja",
    "job": "1210_BTS-V_milestone",
    "lang": "ja",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_BTS-V_milestone-29e18ca9c51a00ea/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_BTS-V_milestone-29e18ca9c51a00ea/meta.json"
   },
-  "02 🇪🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
-   "name": "02 🇪🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+  "03 🇪🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
+   "name": "03 🇪🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@es",
    "job": "1210_BTS-V_milestone",
    "lang": "es",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1210_BTS-V_milestone-4e22b27fe2680be9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1210_BTS-V_milestone-4e22b27fe2680be9/meta.json"
   },
-  "03 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
-   "name": "03 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+  "04 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
+   "name": "04 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@en",
    "job": "1210_BTS-V_milestone",
    "lang": "en",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_BTS-V_milestone-86dfb5eecfa756d8/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_BTS-V_milestone-86dfb5eecfa756d8/meta.json"
   },
-  "04 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
-   "name": "04 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+  "05 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
+   "name": "05 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@ja",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "ja",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_SEVENTEEN-JEONGHAN_comeback-56da32f9590b3228/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_SEVENTEEN-JEONGHAN_comeback-56da32f9590b3228/meta.json"
   },
-  "05 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
-   "name": "05 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+  "06 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
+   "name": "06 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@th",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "th",
@@ -472,8 +508,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_SEVENTEEN-JEONGHAN_comeback-3980072fd52f7c08/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_SEVENTEEN-JEONGHAN_comeback-3980072fd52f7c08/meta.json"
   },
-  "06 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
-   "name": "06 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+  "07 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
+   "name": "07 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@en",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "en",
@@ -490,8 +526,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_SEVENTEEN-JEONGHAN_comeback-5a45612d211b6972/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_SEVENTEEN-JEONGHAN_comeback-5a45612d211b6972/meta.json"
   },
-  "07 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "07 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "08 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "08 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@ja",
    "job": "1208_TWICE_agency",
    "lang": "ja",
@@ -508,8 +544,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_TWICE_agency-839bff595c05381e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_TWICE_agency-839bff595c05381e/meta.json"
   },
-  "08 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "08 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "09 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "09 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@id",
    "job": "1208_TWICE_agency",
    "lang": "id",
@@ -526,8 +562,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_TWICE_agency-f16ad4b01a15d0df/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_TWICE_agency-f16ad4b01a15d0df/meta.json"
   },
-  "09 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "09 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "10 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "10 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@es",
    "job": "1208_TWICE_agency",
    "lang": "es",
@@ -544,8 +580,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_TWICE_agency-ad68ed31fc65347c/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_TWICE_agency-ad68ed31fc65347c/meta.json"
   },
-  "10 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "10 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "11 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "11 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@th",
    "job": "1208_TWICE_agency",
    "lang": "th",
@@ -562,8 +598,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_TWICE_agency-ee68020909be46c1/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_TWICE_agency-ee68020909be46c1/meta.json"
   },
-  "11 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "11 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "12 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "12 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@pt",
    "job": "1208_TWICE_agency",
    "lang": "pt",
@@ -580,8 +616,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1208_TWICE_agency-3886e47021e2cccb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1208_TWICE_agency-3886e47021e2cccb/meta.json"
   },
-  "12 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "12 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "13 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "13 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@en",
    "job": "1208_TWICE_agency",
    "lang": "en",
@@ -598,8 +634,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_TWICE_agency-86328601a3f7ee19/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_TWICE_agency-86328601a3f7ee19/meta.json"
   },
-  "13 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘": {
-   "name": "13 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
+  "14 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘": {
+   "name": "14 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
    "key": "1208_NewJeans_comeback_끝@en",
    "job": "1208_NewJeans_comeback_끝",
    "lang": "en",
@@ -616,8 +652,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_NewJeans_comeback_-809b8e63256fc148/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_NewJeans_comeback_-809b8e63256fc148/meta.json"
   },
-  "14 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘": {
-   "name": "14 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
+  "15 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘": {
+   "name": "15 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
    "key": "1208_NewJeans_comeback_끝@ja",
    "job": "1208_NewJeans_comeback_끝",
    "lang": "ja",
@@ -634,8 +670,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/meta.json"
   },
-  "15 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "15 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "16 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "16 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@pt",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "pt",
@@ -652,8 +688,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/meta.json"
   },
-  "16 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "16 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "17 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "17 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@es",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "es",
@@ -670,8 +706,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/meta.json"
   },
-  "17 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "17 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "18 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "18 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@id",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "id",
@@ -688,8 +724,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/meta.json"
   },
-  "18 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "18 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "19 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "19 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@th",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "th",
@@ -706,8 +742,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/meta.json"
   },
-  "19 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "19 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "20 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "20 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@ja",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "ja",
@@ -724,8 +760,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/meta.json"
   },
-  "20 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "20 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "21 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "21 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@en",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "en",
@@ -742,8 +778,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/meta.json"
   },
-  "21 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입": {
-   "name": "21 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
+  "22 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입": {
+   "name": "22 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
    "key": "1208_BTS_chart_아리랑@en",
    "job": "1208_BTS_chart_아리랑",
    "lang": "en",
