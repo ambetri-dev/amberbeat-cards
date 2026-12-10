@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-10T10:17:24+09:00",
- "count": 14,
+ "updated_at": "2026-12-10T10:20:19+09:00",
+ "count": 13,
  "items": [
   {
    "name": "01 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
@@ -39,25 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/meta.json"
   },
   {
-   "name": "03 🇺🇸 밈",
-   "key": "1110_밈_teen-movie-songs-f-en@en",
-   "job": "1110_밈_teen-movie-songs-f-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 K-pop Songs Like a Coming-of-Age Movie",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Which song feels most like a teen movie? 🎬\n\n1. NewJeans – Attention\n2. STAYC – RUN2U\n3. Weeekly – After School\n4. GFRIEND – Rough\n5. fromis_9 – DM\n\nTag your coming-of-age bestie 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #TeenMovie #NewJeans #STAYC #Weeekly",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/meta.json"
-  },
-  {
-   "name": "04 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "03 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@pt",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "pt",
@@ -75,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/meta.json"
   },
   {
-   "name": "05 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "04 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@es",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "es",
@@ -93,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/meta.json"
   },
   {
-   "name": "06 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "05 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@id",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "id",
@@ -111,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/meta.json"
   },
   {
-   "name": "07 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "06 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@th",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "th",
@@ -129,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/meta.json"
   },
   {
-   "name": "08 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "07 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@ja",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "ja",
@@ -147,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/meta.json"
   },
   {
-   "name": "09 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "08 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@en",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "en",
@@ -165,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/meta.json"
   },
   {
-   "name": "10 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
+   "name": "09 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
    "key": "1208_BTS_chart_아리랑@en",
    "job": "1208_BTS_chart_아리랑",
    "lang": "en",
@@ -183,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_BTS_chart_-9f5aa6c4143c820a/meta.json"
   },
   {
-   "name": "11 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+   "name": "10 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@th",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "th",
@@ -201,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_ENHYPEN_release_I-Want-You-a957778c45b3d743/meta.json"
   },
   {
-   "name": "12 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
+   "name": "11 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
    "key": "1207_Hearts2Hearts_award_AAA@es",
    "job": "1207_Hearts2Hearts_award_AAA",
    "lang": "es",
@@ -219,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1207_Hearts2Hearts_award_AAA-181f8ff1b2050bc6/meta.json"
   },
   {
-   "name": "13 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
+   "name": "12 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
    "key": "1207_Hearts2Hearts_award_AAA@en",
    "job": "1207_Hearts2Hearts_award_AAA",
    "lang": "en",
@@ -237,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_Hearts2Hearts_award_AAA-ec2c3727f1b47967/meta.json"
   },
   {
-   "name": "14 🇮🇩 EXO 'Waking Up The City'",
+   "name": "13 🇮🇩 EXO 'Waking Up The City'",
    "key": "1201_EXO_MV_Waking-Up-The-City@id",
    "job": "1201_EXO_MV_Waking-Up-The-City",
    "lang": "id",
@@ -292,26 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/meta.json"
   },
-  "03 🇺🇸 밈": {
-   "name": "03 🇺🇸 밈",
-   "key": "1110_밈_teen-movie-songs-f-en@en",
-   "job": "1110_밈_teen-movie-songs-f-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 K-pop Songs Like a Coming-of-Age Movie",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Which song feels most like a teen movie? 🎬\n\n1. NewJeans – Attention\n2. STAYC – RUN2U\n3. Weeekly – After School\n4. GFRIEND – Rough\n5. fromis_9 – DM\n\nTag your coming-of-age bestie 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #TeenMovie #NewJeans #STAYC #Weeekly",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-f-en-c6f8fccab57d5e1d/meta.json"
-  },
-  "04 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "04 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "03 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "03 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@pt",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "pt",
@@ -328,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/meta.json"
   },
-  "05 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "05 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "04 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "04 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@es",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "es",
@@ -346,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/meta.json"
   },
-  "06 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "06 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "05 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "05 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@id",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "id",
@@ -364,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/meta.json"
   },
-  "07 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "07 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "06 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "06 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@th",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "th",
@@ -382,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/meta.json"
   },
-  "08 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "08 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "07 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "07 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@ja",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "ja",
@@ -400,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/meta.json"
   },
-  "09 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "09 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "08 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "08 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@en",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "en",
@@ -418,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1209_LE-SSERAFIM_tour_r1-c40d6ec14e325112/meta.json"
   },
-  "10 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입": {
-   "name": "10 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
+  "09 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입": {
+   "name": "09 🇺🇸 BTS — 방탄소년단 ‘아리랑’, 빌보드 연간 명반 50선 진입",
    "key": "1208_BTS_chart_아리랑@en",
    "job": "1208_BTS_chart_아리랑",
    "lang": "en",
@@ -436,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_BTS_chart_-9f5aa6c4143c820a/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_BTS_chart_-9f5aa6c4143c820a/meta.json"
   },
-  "11 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
-   "name": "11 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
+  "10 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데": {
+   "name": "10 🇹🇭 ENHYPEN — 엔하이픈, 'I Want You' MV 공개․․․팬덤 향한 세레나데",
    "key": "1208_ENHYPEN_release_I-Want-You@th",
    "job": "1208_ENHYPEN_release_I-Want-You",
    "lang": "th",
@@ -454,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_ENHYPEN_release_I-Want-You-a957778c45b3d743/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_ENHYPEN_release_I-Want-You-a957778c45b3d743/meta.json"
   },
-  "12 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"": {
-   "name": "12 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
+  "11 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"": {
+   "name": "11 🇪🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
    "key": "1207_Hearts2Hearts_award_AAA@es",
    "job": "1207_Hearts2Hearts_award_AAA",
    "lang": "es",
@@ -472,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1207_Hearts2Hearts_award_AAA-181f8ff1b2050bc6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1207_Hearts2Hearts_award_AAA-181f8ff1b2050bc6/meta.json"
   },
-  "13 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"": {
-   "name": "13 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
+  "12 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"": {
+   "name": "12 🇺🇸 Hearts2Hearts — 하츠투하츠, 첫 'AAA'서 2관왕․․벅찬 수상 소감 \"사랑에 걸맞은 사람 되고파\"",
    "key": "1207_Hearts2Hearts_award_AAA@en",
    "job": "1207_Hearts2Hearts_award_AAA",
    "lang": "en",
@@ -490,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_Hearts2Hearts_award_AAA-ec2c3727f1b47967/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1207_Hearts2Hearts_award_AAA-ec2c3727f1b47967/meta.json"
   },
-  "14 🇮🇩 EXO 'Waking Up The City'": {
-   "name": "14 🇮🇩 EXO 'Waking Up The City'",
+  "13 🇮🇩 EXO 'Waking Up The City'": {
+   "name": "13 🇮🇩 EXO 'Waking Up The City'",
    "key": "1201_EXO_MV_Waking-Up-The-City@id",
    "job": "1201_EXO_MV_Waking-Up-The-City",
    "lang": "id",
