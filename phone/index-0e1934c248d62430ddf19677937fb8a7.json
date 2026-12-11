@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-11T10:16:17+09:00",
- "count": 23,
+ "updated_at": "2026-12-11T10:21:15+09:00",
+ "count": 24,
  "items": [
   {
-   "name": "01 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "name": "01 🇵🇹 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "key": "1211_STRAY-KIDS_comeback@pt",
+   "job": "1211_STRAY-KIDS_comeback",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매...21곡 전곡 자작곡 [공식]",
+   "account": "amberbeat.portugal",
+   "music": "STRAY KIDS GUILTY PLEASURE",
+   "audio_start": "2:07 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "A tracklist inclui 'Christmas Love (Korean Version)', uma versão em coreano de uma canção do álbum japonês GIANT.\n\nOs STRAY KIDS vão lançar o álbum digital 'SKZ-REPLAY 2026 Pt.2' a 17 de dezembro às 14:00. O álbum tem 21 faixas, lideradas pela faixa-título 'Irreplaceable'. A coletânea junta canções de autoria própria dos projetos SKZ-RECORD e SKZ-PLAYER, lançadas antes de 2025.\nA tracklist inclui 'Christmas Love (Korean Version)'. A faixa '1, 2, 3, 4, 5' conta com Bae, dos NMIXX, como vocalista convidada.\n\n———\n\nSource: My Daily\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Notícias de K-pop todos os dias, sempre com a fonte.\nSegue-nos em @amberbeat.portugal\n\n#KPOP #StrayKids #NoticiasKpop #KpopPortugal",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/meta.json"
+  },
+  {
+   "name": "02 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@id",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "id",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1211_STRAY-KIDS_comeback-97e5064a50232cb1/meta.json"
   },
   {
-   "name": "02 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "name": "03 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@ja",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "ja",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1211_STRAY-KIDS_comeback-1d43c82ee82a6d17/meta.json"
   },
   {
-   "name": "03 🇪🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "name": "04 🇪🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@es",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "es",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1211_STRAY-KIDS_comeback-91d683ce77bea5eb/meta.json"
   },
   {
-   "name": "04 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "name": "05 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@en",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "en",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1211_STRAY-KIDS_comeback-7f83acd8e31a56e9/meta.json"
   },
   {
-   "name": "05 🇹🇭 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+   "name": "06 🇹🇭 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@th",
    "job": "1210_BTS-V_milestone",
    "lang": "th",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_BTS-V_milestone-5ffabfe31571218f/meta.json"
   },
   {
-   "name": "06 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+   "name": "07 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@en",
    "job": "1210_BTS-V_milestone",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_BTS-V_milestone-86dfb5eecfa756d8/meta.json"
   },
   {
-   "name": "07 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+   "name": "08 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@ja",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "ja",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_SEVENTEEN-JEONGHAN_comeback-56da32f9590b3228/meta.json"
   },
   {
-   "name": "08 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+   "name": "09 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@th",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "th",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_SEVENTEEN-JEONGHAN_comeback-3980072fd52f7c08/meta.json"
   },
   {
-   "name": "09 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+   "name": "10 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@en",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "en",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_SEVENTEEN-JEONGHAN_comeback-5a45612d211b6972/meta.json"
   },
   {
-   "name": "10 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "11 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@ja",
    "job": "1208_TWICE_agency",
    "lang": "ja",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_TWICE_agency-839bff595c05381e/meta.json"
   },
   {
-   "name": "11 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "12 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@id",
    "job": "1208_TWICE_agency",
    "lang": "id",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_TWICE_agency-f16ad4b01a15d0df/meta.json"
   },
   {
-   "name": "12 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "13 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@es",
    "job": "1208_TWICE_agency",
    "lang": "es",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_TWICE_agency-ad68ed31fc65347c/meta.json"
   },
   {
-   "name": "13 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "14 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@th",
    "job": "1208_TWICE_agency",
    "lang": "th",
@@ -237,7 +255,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_TWICE_agency-ee68020909be46c1/meta.json"
   },
   {
-   "name": "14 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "15 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@pt",
    "job": "1208_TWICE_agency",
    "lang": "pt",
@@ -255,7 +273,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1208_TWICE_agency-3886e47021e2cccb/meta.json"
   },
   {
-   "name": "15 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+   "name": "16 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@en",
    "job": "1208_TWICE_agency",
    "lang": "en",
@@ -273,7 +291,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_TWICE_agency-86328601a3f7ee19/meta.json"
   },
   {
-   "name": "16 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
+   "name": "17 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
    "key": "1208_NewJeans_comeback_끝@en",
    "job": "1208_NewJeans_comeback_끝",
    "lang": "en",
@@ -291,7 +309,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_NewJeans_comeback_-809b8e63256fc148/meta.json"
   },
   {
-   "name": "17 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
+   "name": "18 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
    "key": "1208_NewJeans_comeback_끝@ja",
    "job": "1208_NewJeans_comeback_끝",
    "lang": "ja",
@@ -309,7 +327,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/meta.json"
   },
   {
-   "name": "18 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "19 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@pt",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "pt",
@@ -327,7 +345,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/meta.json"
   },
   {
-   "name": "19 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "20 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@es",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "es",
@@ -345,7 +363,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/meta.json"
   },
   {
-   "name": "20 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "21 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@id",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "id",
@@ -363,7 +381,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/meta.json"
   },
   {
-   "name": "21 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "22 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@th",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "th",
@@ -381,7 +399,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/meta.json"
   },
   {
-   "name": "22 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "23 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@ja",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "ja",
@@ -399,7 +417,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/meta.json"
   },
   {
-   "name": "23 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+   "name": "24 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@en",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "en",
@@ -418,8 +436,26 @@
   }
  ],
  "by_name": {
-  "01 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
-   "name": "01 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+  "01 🇵🇹 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
+   "name": "01 🇵🇹 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "key": "1211_STRAY-KIDS_comeback@pt",
+   "job": "1211_STRAY-KIDS_comeback",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매...21곡 전곡 자작곡 [공식]",
+   "account": "amberbeat.portugal",
+   "music": "STRAY KIDS GUILTY PLEASURE",
+   "audio_start": "2:07 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "A tracklist inclui 'Christmas Love (Korean Version)', uma versão em coreano de uma canção do álbum japonês GIANT.\n\nOs STRAY KIDS vão lançar o álbum digital 'SKZ-REPLAY 2026 Pt.2' a 17 de dezembro às 14:00. O álbum tem 21 faixas, lideradas pela faixa-título 'Irreplaceable'. A coletânea junta canções de autoria própria dos projetos SKZ-RECORD e SKZ-PLAYER, lançadas antes de 2025.\nA tracklist inclui 'Christmas Love (Korean Version)'. A faixa '1, 2, 3, 4, 5' conta com Bae, dos NMIXX, como vocalista convidada.\n\n———\n\nSource: My Daily\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Notícias de K-pop todos os dias, sempre com a fonte.\nSegue-nos em @amberbeat.portugal\n\n#KPOP #StrayKids #NoticiasKpop #KpopPortugal",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1211_STRAY-KIDS_comeback-2268c195b77683c4/meta.json"
+  },
+  "02 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
+   "name": "02 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@id",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "id",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1211_STRAY-KIDS_comeback-97e5064a50232cb1/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1211_STRAY-KIDS_comeback-97e5064a50232cb1/meta.json"
   },
-  "02 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
-   "name": "02 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+  "03 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
+   "name": "03 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@ja",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "ja",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1211_STRAY-KIDS_comeback-1d43c82ee82a6d17/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1211_STRAY-KIDS_comeback-1d43c82ee82a6d17/meta.json"
   },
-  "03 🇪🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
-   "name": "03 🇪🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+  "04 🇪🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
+   "name": "04 🇪🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@es",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "es",
@@ -472,8 +508,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1211_STRAY-KIDS_comeback-91d683ce77bea5eb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1211_STRAY-KIDS_comeback-91d683ce77bea5eb/meta.json"
   },
-  "04 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
-   "name": "04 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+  "05 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
+   "name": "05 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@en",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "en",
@@ -490,8 +526,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1211_STRAY-KIDS_comeback-7f83acd8e31a56e9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1211_STRAY-KIDS_comeback-7f83acd8e31a56e9/meta.json"
   },
-  "05 🇹🇭 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
-   "name": "05 🇹🇭 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+  "06 🇹🇭 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
+   "name": "06 🇹🇭 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@th",
    "job": "1210_BTS-V_milestone",
    "lang": "th",
@@ -508,8 +544,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_BTS-V_milestone-5ffabfe31571218f/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_BTS-V_milestone-5ffabfe31571218f/meta.json"
   },
-  "06 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
-   "name": "06 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
+  "07 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5": {
+   "name": "07 🇺🇸 BTS — BTS 뷔, 첫 틱톡 영상 조회수 1억 1790만․․․K팝 유일 톱5",
    "key": "1210_BTS-V_milestone@en",
    "job": "1210_BTS-V_milestone",
    "lang": "en",
@@ -526,8 +562,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_BTS-V_milestone-86dfb5eecfa756d8/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_BTS-V_milestone-86dfb5eecfa756d8/meta.json"
   },
-  "07 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
-   "name": "07 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+  "08 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
+   "name": "08 🇯🇵 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@ja",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "ja",
@@ -544,8 +580,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_SEVENTEEN-JEONGHAN_comeback-56da32f9590b3228/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1210_SEVENTEEN-JEONGHAN_comeback-56da32f9590b3228/meta.json"
   },
-  "08 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
-   "name": "08 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+  "09 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
+   "name": "09 🇹🇭 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@th",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "th",
@@ -562,8 +598,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_SEVENTEEN-JEONGHAN_comeback-3980072fd52f7c08/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1210_SEVENTEEN-JEONGHAN_comeback-3980072fd52f7c08/meta.json"
   },
-  "09 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
-   "name": "09 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
+  "10 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개": {
+   "name": "10 🇺🇸 SEVENTEEN — 세븐틴 정한, 연말 물들인 환상의 하모니․․日 가요제서 신곡 선공개",
    "key": "1210_SEVENTEEN-JEONGHAN_comeback@en",
    "job": "1210_SEVENTEEN-JEONGHAN_comeback",
    "lang": "en",
@@ -580,8 +616,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_SEVENTEEN-JEONGHAN_comeback-5a45612d211b6972/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_SEVENTEEN-JEONGHAN_comeback-5a45612d211b6972/meta.json"
   },
-  "10 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "10 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "11 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "11 🇯🇵 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@ja",
    "job": "1208_TWICE_agency",
    "lang": "ja",
@@ -598,8 +634,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_TWICE_agency-839bff595c05381e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_TWICE_agency-839bff595c05381e/meta.json"
   },
-  "11 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "11 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "12 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "12 🇮🇩 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@id",
    "job": "1208_TWICE_agency",
    "lang": "id",
@@ -616,8 +652,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_TWICE_agency-f16ad4b01a15d0df/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1208_TWICE_agency-f16ad4b01a15d0df/meta.json"
   },
-  "12 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "12 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "13 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "13 🇪🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@es",
    "job": "1208_TWICE_agency",
    "lang": "es",
@@ -634,8 +670,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_TWICE_agency-ad68ed31fc65347c/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1208_TWICE_agency-ad68ed31fc65347c/meta.json"
   },
-  "13 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "13 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "14 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "14 🇹🇭 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@th",
    "job": "1208_TWICE_agency",
    "lang": "th",
@@ -652,8 +688,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_TWICE_agency-ee68020909be46c1/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1208_TWICE_agency-ee68020909be46c1/meta.json"
   },
-  "14 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "14 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "15 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "15 🇵🇹 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@pt",
    "job": "1208_TWICE_agency",
    "lang": "pt",
@@ -670,8 +706,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1208_TWICE_agency-3886e47021e2cccb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1208_TWICE_agency-3886e47021e2cccb/meta.json"
   },
-  "15 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
-   "name": "15 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
+  "16 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개": {
+   "name": "16 🇺🇸 TWICE — 지효(트와이스), JYP 탈퇴, 개인 회사 설립 압박감 공개",
    "key": "1208_TWICE_agency@en",
    "job": "1208_TWICE_agency",
    "lang": "en",
@@ -688,8 +724,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_TWICE_agency-86328601a3f7ee19/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_TWICE_agency-86328601a3f7ee19/meta.json"
   },
-  "16 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘": {
-   "name": "16 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
+  "17 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘": {
+   "name": "17 🇺🇸 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
    "key": "1208_NewJeans_comeback_끝@en",
    "job": "1208_NewJeans_comeback_끝",
    "lang": "en",
@@ -706,8 +742,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_NewJeans_comeback_-809b8e63256fc148/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1208_NewJeans_comeback_-809b8e63256fc148/meta.json"
   },
-  "17 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘": {
-   "name": "17 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
+  "18 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘": {
+   "name": "18 🇯🇵 NewJeans — 뉴진스, 드디어 공백 ‘끝’․․․해린·혜인 내년 상반기 컴백→민지 연기·하니 솔로 활동 ‘",
    "key": "1208_NewJeans_comeback_끝@ja",
    "job": "1208_NewJeans_comeback_끝",
    "lang": "ja",
@@ -724,8 +760,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1208_NewJeans_comeback_-6a5b93c6089dfba7/meta.json"
   },
-  "18 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "18 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "19 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "19 🇵🇹 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@pt",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "pt",
@@ -742,8 +778,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1209_LE-SSERAFIM_tour_r1-b928666749db4421/meta.json"
   },
-  "19 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "19 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "20 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "20 🇪🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@es",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "es",
@@ -760,8 +796,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1209_LE-SSERAFIM_tour_r1-3b74389fdb2bb9ad/meta.json"
   },
-  "20 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "20 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "21 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "21 🇮🇩 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@id",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "id",
@@ -778,8 +814,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1209_LE-SSERAFIM_tour_r1-ba6721bec0b51d85/meta.json"
   },
-  "21 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "21 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "22 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "22 🇹🇭 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@th",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "th",
@@ -796,8 +832,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1209_LE-SSERAFIM_tour_r1-c830593210d627ed/meta.json"
   },
-  "22 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "22 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "23 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "23 🇯🇵 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@ja",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "ja",
@@ -814,8 +850,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1209_LE-SSERAFIM_tour_r1-17da725da4f9f9a7/meta.json"
   },
-  "23 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
-   "name": "23 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
+  "24 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연": {
+   "name": "24 🇺🇸 LE SSERAFIM — 르세라핌, 19~20일 교세라돔 첫 단독 공연",
    "key": "1209_LE-SSERAFIM_tour_r1@en",
    "job": "1209_LE-SSERAFIM_tour_r1",
    "lang": "en",
