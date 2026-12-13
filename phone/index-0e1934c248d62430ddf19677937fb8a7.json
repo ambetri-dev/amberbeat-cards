@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-12T18:11:39+09:00",
- "count": 7,
+ "updated_at": "2026-12-13T10:00:22+09:00",
+ "count": 8,
  "items": [
   {
-   "name": "01 🇺🇸 Mark Lee 'What’s your dream?'",
+   "name": "01 🇺🇸 밈",
+   "key": "1110_밈_hidden-bsides-m-en@en",
+   "job": "1110_밈_hidden-bsides-m-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 Hidden K-pop B-Sides",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Which B-side is your fave? 🎧\n\n1. ZEROBASEONE – MELTING POINT\n2. TXT – Devil by the Window\n3. Stray Kids – Leave\n4. RIIZE – Memories\n5. BSS (SEVENTEEN) – 7PM (7시에 들어줘)\n\nTag a friend who needs these on their playlist 👇\n\n———\n\nClips: official MVs, performance videos and special videos\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopBside #HiddenGems #ZEROBASEONE #TXT #StrayKids",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 Mark Lee 'What’s your dream?'",
    "key": "1212_Mark-Lee_MV_Whats-your-dream",
    "job": "1212_Mark-Lee_MV_Whats-your-dream",
    "lang": "",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_Mark-Lee_MV_Whats-your-dream-528ed4692610ab2b/meta.json"
   },
   {
-   "name": "02 🇺🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
+   "name": "03 🇺🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
    "key": "1210_IU_tour_곧-공개@en",
    "job": "1210_IU_tour_곧-공개",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_IU_tour_-6b44decb71ba2b9c/meta.json"
   },
   {
-   "name": "03 🇵🇹 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
+   "name": "04 🇵🇹 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
    "key": "1210_IU_tour_곧-공개@pt",
    "job": "1210_IU_tour_곧-공개",
    "lang": "pt",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1210_IU_tour_-c28aa928dbd3861d/meta.json"
   },
   {
-   "name": "04 🇪🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
+   "name": "05 🇪🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
    "key": "1210_IU_tour_곧-공개@es",
    "job": "1210_IU_tour_곧-공개",
    "lang": "es",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1210_IU_tour_-323b0a1acfc5f248/meta.json"
   },
   {
-   "name": "05 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "name": "06 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@id",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "id",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1211_STRAY-KIDS_comeback-97e5064a50232cb1/meta.json"
   },
   {
-   "name": "06 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "name": "07 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@ja",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "ja",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1211_STRAY-KIDS_comeback-1d43c82ee82a6d17/meta.json"
   },
   {
-   "name": "07 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+   "name": "08 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@en",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "en",
@@ -130,8 +148,26 @@
   }
  ],
  "by_name": {
-  "01 🇺🇸 Mark Lee 'What’s your dream?'": {
-   "name": "01 🇺🇸 Mark Lee 'What’s your dream?'",
+  "01 🇺🇸 밈": {
+   "name": "01 🇺🇸 밈",
+   "key": "1110_밈_hidden-bsides-m-en@en",
+   "job": "1110_밈_hidden-bsides-m-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 Hidden K-pop B-Sides",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Which B-side is your fave? 🎧\n\n1. ZEROBASEONE – MELTING POINT\n2. TXT – Devil by the Window\n3. Stray Kids – Leave\n4. RIIZE – Memories\n5. BSS (SEVENTEEN) – 7PM (7시에 들어줘)\n\nTag a friend who needs these on their playlist 👇\n\n———\n\nClips: official MVs, performance videos and special videos\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopBside #HiddenGems #ZEROBASEONE #TXT #StrayKids",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hidden-bsides-m-en-c04b5aae9cdb2d8f/meta.json"
+  },
+  "02 🇺🇸 Mark Lee 'What’s your dream?'": {
+   "name": "02 🇺🇸 Mark Lee 'What’s your dream?'",
    "key": "1212_Mark-Lee_MV_Whats-your-dream",
    "job": "1212_Mark-Lee_MV_Whats-your-dream",
    "lang": "",
@@ -148,8 +184,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_Mark-Lee_MV_Whats-your-dream-528ed4692610ab2b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_Mark-Lee_MV_Whats-your-dream-528ed4692610ab2b/meta.json"
   },
-  "02 🇺🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작": {
-   "name": "02 🇺🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
+  "03 🇺🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작": {
+   "name": "03 🇺🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
    "key": "1210_IU_tour_곧-공개@en",
    "job": "1210_IU_tour_곧-공개",
    "lang": "en",
@@ -166,8 +202,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_IU_tour_-6b44decb71ba2b9c/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1210_IU_tour_-6b44decb71ba2b9c/meta.json"
   },
-  "03 🇵🇹 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작": {
-   "name": "03 🇵🇹 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
+  "04 🇵🇹 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작": {
+   "name": "04 🇵🇹 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
    "key": "1210_IU_tour_곧-공개@pt",
    "job": "1210_IU_tour_곧-공개",
    "lang": "pt",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1210_IU_tour_-c28aa928dbd3861d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1210_IU_tour_-c28aa928dbd3861d/meta.json"
   },
-  "04 🇪🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작": {
-   "name": "04 🇪🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
+  "05 🇪🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작": {
+   "name": "05 🇪🇸 IU — 아이유, 정규 앨범 \"곧 공개\"․․․콘서트로 2027년 시작",
    "key": "1210_IU_tour_곧-공개@es",
    "job": "1210_IU_tour_곧-공개",
    "lang": "es",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1210_IU_tour_-323b0a1acfc5f248/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1210_IU_tour_-323b0a1acfc5f248/meta.json"
   },
-  "05 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
-   "name": "05 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+  "06 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
+   "name": "06 🇮🇩 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@id",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "id",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1211_STRAY-KIDS_comeback-97e5064a50232cb1/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1211_STRAY-KIDS_comeback-97e5064a50232cb1/meta.json"
   },
-  "06 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
-   "name": "06 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+  "07 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
+   "name": "07 🇯🇵 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@ja",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "ja",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1211_STRAY-KIDS_comeback-1d43c82ee82a6d17/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1211_STRAY-KIDS_comeback-1d43c82ee82a6d17/meta.json"
   },
-  "07 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
-   "name": "07 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
+  "08 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]": {
+   "name": "08 🇺🇸 STRAY KIDS — 스트레이 키즈, 17일 새 디지털 앨범 발매․․․21곡 전곡 자작곡 [공식]",
    "key": "1211_STRAY-KIDS_comeback@en",
    "job": "1211_STRAY-KIDS_comeback",
    "lang": "en",
