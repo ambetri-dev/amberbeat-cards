@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-14T00:39:25+09:00",
- "count": 1,
+ "updated_at": "2026-12-14T10:23:45+09:00",
+ "count": 2,
  "items": [
   {
-   "name": "01 🇺🇸 밈",
+   "name": "01 🇺🇸 TRIPLES 'Dream Drip'",
+   "key": "1211_TRIPLES_MV_Dream-Drip",
+   "job": "1211_TRIPLES_MV_Dream-Drip",
+   "lang": "",
+   "flag": "🇺🇸",
+   "title": "TRIPLES 'Dream Drip'",
+   "account": "amberbeat.official",
+   "music": "TRIPLES Dream Drip",
+   "audio_start": "0:35 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "TRIPLES released the official MV for \"Dream Drip\" on the tripleS official channel. The video had 8 views within 1 minute of being published.\n\n———\n\nSource: tripleS official official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#TRIPLES #DreamDrip #KPOP #KpopNews #NewMV",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 밈",
    "key": "1110_밈_hidden-bsides-m-en@en",
    "job": "1110_밈_hidden-bsides-m-en",
    "lang": "en",
@@ -22,8 +40,26 @@
   }
  ],
  "by_name": {
-  "01 🇺🇸 밈": {
-   "name": "01 🇺🇸 밈",
+  "01 🇺🇸 TRIPLES 'Dream Drip'": {
+   "name": "01 🇺🇸 TRIPLES 'Dream Drip'",
+   "key": "1211_TRIPLES_MV_Dream-Drip",
+   "job": "1211_TRIPLES_MV_Dream-Drip",
+   "lang": "",
+   "flag": "🇺🇸",
+   "title": "TRIPLES 'Dream Drip'",
+   "account": "amberbeat.official",
+   "music": "TRIPLES Dream Drip",
+   "audio_start": "0:35 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "TRIPLES released the official MV for \"Dream Drip\" on the tripleS official channel. The video had 8 views within 1 minute of being published.\n\n———\n\nSource: tripleS official official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#TRIPLES #DreamDrip #KPOP #KpopNews #NewMV",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-da830ba0802dc69c/meta.json"
+  },
+  "02 🇺🇸 밈": {
+   "name": "02 🇺🇸 밈",
    "key": "1110_밈_hidden-bsides-m-en@en",
    "job": "1110_밈_hidden-bsides-m-en",
    "lang": "en",
