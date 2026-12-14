@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-14T10:31:30+09:00",
- "count": 4,
+ "updated_at": "2026-12-14T10:32:06+09:00",
+ "count": 5,
  "items": [
   {
-   "name": "01 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "01 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "key": "1213_ATEEZ_chart_배드@en",
+   "job": "1213_ATEEZ_chart_배드",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위...데뷔 9년 차 전성기",
+   "account": "amberbeat.official",
+   "music": "ATEEZ 친구 (THANK U)",
+   "audio_start": "1:20 마음을 꺼내 보니 (추정)",
+   "scheduled_at": "",
+   "caption": "ATEEZ reached No. 1 on the Billboard 200 for the fourth time with its 15th mini album Golden Hour : Part 6, led by the title track 'Up'.\n\n'Up' also charted at No. 90 on the Billboard Hot 100. Golden Hour : Part 5, carrying the title track ‘배드 (BAD)’, was released in July.\n\nATEEZ won Daesang at the 2026 Korea Grand Music Awards. The group also won Daesang at the 2026 Asia Artist Awards.\n\n———\n\nSource: specialtimes.co.kr\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#ATEEZ #KPOP #BillboardKpop #KpopNews #NowPlaying",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/meta.json"
+  },
+  {
+   "name": "02 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@es",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "es",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/meta.json"
   },
   {
-   "name": "02 🇺🇸 A2O SOUL 'Dancing in the Dark'",
+   "name": "03 🇺🇸 A2O SOUL 'Dancing in the Dark'",
    "key": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "job": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "lang": "",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/meta.json"
   },
   {
-   "name": "03 🇺🇸 TRIPLES 'Dream Drip'",
+   "name": "04 🇺🇸 TRIPLES 'Dream Drip'",
    "key": "1211_TRIPLES_MV_Dream-Drip",
    "job": "1211_TRIPLES_MV_Dream-Drip",
    "lang": "",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/meta.json"
   },
   {
-   "name": "04 🇺🇸 밈",
+   "name": "05 🇺🇸 밈",
    "key": "1110_밈_hidden-bsides-m-en@en",
    "job": "1110_밈_hidden-bsides-m-en",
    "lang": "en",
@@ -76,8 +94,26 @@
   }
  ],
  "by_name": {
-  "01 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "01 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "01 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "01 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "key": "1213_ATEEZ_chart_배드@en",
+   "job": "1213_ATEEZ_chart_배드",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위...데뷔 9년 차 전성기",
+   "account": "amberbeat.official",
+   "music": "ATEEZ 친구 (THANK U)",
+   "audio_start": "1:20 마음을 꺼내 보니 (추정)",
+   "scheduled_at": "",
+   "caption": "ATEEZ reached No. 1 on the Billboard 200 for the fourth time with its 15th mini album Golden Hour : Part 6, led by the title track 'Up'.\n\n'Up' also charted at No. 90 on the Billboard Hot 100. Golden Hour : Part 5, carrying the title track ‘배드 (BAD)’, was released in July.\n\nATEEZ won Daesang at the 2026 Korea Grand Music Awards. The group also won Daesang at the 2026 Asia Artist Awards.\n\n———\n\nSource: specialtimes.co.kr\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#ATEEZ #KPOP #BillboardKpop #KpopNews #NowPlaying",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/meta.json"
+  },
+  "02 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "02 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@es",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "es",
@@ -94,8 +130,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/meta.json"
   },
-  "02 🇺🇸 A2O SOUL 'Dancing in the Dark'": {
-   "name": "02 🇺🇸 A2O SOUL 'Dancing in the Dark'",
+  "03 🇺🇸 A2O SOUL 'Dancing in the Dark'": {
+   "name": "03 🇺🇸 A2O SOUL 'Dancing in the Dark'",
    "key": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "job": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "lang": "",
@@ -112,8 +148,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/meta.json"
   },
-  "03 🇺🇸 TRIPLES 'Dream Drip'": {
-   "name": "03 🇺🇸 TRIPLES 'Dream Drip'",
+  "04 🇺🇸 TRIPLES 'Dream Drip'": {
+   "name": "04 🇺🇸 TRIPLES 'Dream Drip'",
    "key": "1211_TRIPLES_MV_Dream-Drip",
    "job": "1211_TRIPLES_MV_Dream-Drip",
    "lang": "",
@@ -130,8 +166,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/meta.json"
   },
-  "04 🇺🇸 밈": {
-   "name": "04 🇺🇸 밈",
+  "05 🇺🇸 밈": {
+   "name": "05 🇺🇸 밈",
    "key": "1110_밈_hidden-bsides-m-en@en",
    "job": "1110_밈_hidden-bsides-m-en",
    "lang": "en",
