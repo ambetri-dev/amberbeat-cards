@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-14T10:37:54+09:00",
- "count": 10,
+ "updated_at": "2026-12-14T17:15:44+09:00",
+ "count": 11,
  "items": [
   {
-   "name": "01 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "01 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "key": "1212_BTS_chart_올킬@en",
+   "job": "1212_BTS_chart_올킬",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "BTS — K-★ 최초...방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "account": "amberbeat.official",
+   "music": "BTS NORMAL",
+   "audio_start": "0:27 Run away out of sight, don't know what I want (추정)",
+   "scheduled_at": "",
+   "caption": "Pollstar's tally also counted October South America shows across 5 cities and 14 performances.\n\nBTS topped the Pollstar year-end tour chart with its world tour. The tour included 62 performances with about 3.82 million tickets sold.\n\nThe tour averaged about 12.44 million dollars in revenue and 60,000 tickets per show. BTS also topped Billboard's year-end top tour chart.\n\nBTS is continuing its Asia tour with stops in Singapore, Jakarta, Melbourne, Sydney, Hong Kong and Bulacan.\n\n———\n\nSource: TV Daily\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#BTS #KPOP #KpopNews #Pollstar",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/meta.json"
+  },
+  {
+   "name": "02 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@th",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "th",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1213_ATEEZ_chart_-b7b7dbed82ffa246/meta.json"
   },
   {
-   "name": "02 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "03 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@pt",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "pt",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/meta.json"
   },
   {
-   "name": "03 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "04 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@ja",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "ja",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/meta.json"
   },
   {
-   "name": "04 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "05 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@id",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "id",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/meta.json"
   },
   {
-   "name": "05 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
+   "name": "06 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
    "key": "1213_IU_comeback@en",
    "job": "1213_IU_comeback",
    "lang": "en",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/meta.json"
   },
   {
-   "name": "06 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "07 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@en",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/meta.json"
   },
   {
-   "name": "07 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "08 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@es",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "es",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/meta.json"
   },
   {
-   "name": "08 🇺🇸 A2O SOUL 'Dancing in the Dark'",
+   "name": "09 🇺🇸 A2O SOUL 'Dancing in the Dark'",
    "key": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "job": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "lang": "",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/meta.json"
   },
   {
-   "name": "09 🇺🇸 TRIPLES 'Dream Drip'",
+   "name": "10 🇺🇸 TRIPLES 'Dream Drip'",
    "key": "1211_TRIPLES_MV_Dream-Drip",
    "job": "1211_TRIPLES_MV_Dream-Drip",
    "lang": "",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/meta.json"
   },
   {
-   "name": "10 🇺🇸 밈",
+   "name": "11 🇺🇸 밈",
    "key": "1110_밈_hidden-bsides-m-en@en",
    "job": "1110_밈_hidden-bsides-m-en",
    "lang": "en",
@@ -184,8 +202,26 @@
   }
  ],
  "by_name": {
-  "01 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "01 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "01 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "01 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "key": "1212_BTS_chart_올킬@en",
+   "job": "1212_BTS_chart_올킬",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "BTS — K-★ 최초...방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "account": "amberbeat.official",
+   "music": "BTS NORMAL",
+   "audio_start": "0:27 Run away out of sight, don't know what I want (추정)",
+   "scheduled_at": "",
+   "caption": "Pollstar's tally also counted October South America shows across 5 cities and 14 performances.\n\nBTS topped the Pollstar year-end tour chart with its world tour. The tour included 62 performances with about 3.82 million tickets sold.\n\nThe tour averaged about 12.44 million dollars in revenue and 60,000 tickets per show. BTS also topped Billboard's year-end top tour chart.\n\nBTS is continuing its Asia tour with stops in Singapore, Jakarta, Melbourne, Sydney, Hong Kong and Bulacan.\n\n———\n\nSource: TV Daily\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#BTS #KPOP #KpopNews #Pollstar",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/meta.json"
+  },
+  "02 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "02 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@th",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "th",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1213_ATEEZ_chart_-b7b7dbed82ffa246/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1213_ATEEZ_chart_-b7b7dbed82ffa246/meta.json"
   },
-  "02 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "02 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "03 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "03 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@pt",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "pt",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/meta.json"
   },
-  "03 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "03 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "04 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "04 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@ja",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "ja",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/meta.json"
   },
-  "04 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "04 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "05 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "05 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@id",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "id",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/meta.json"
   },
-  "05 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표": {
-   "name": "05 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
+  "06 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표": {
+   "name": "06 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
    "key": "1213_IU_comeback@en",
    "job": "1213_IU_comeback",
    "lang": "en",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/meta.json"
   },
-  "06 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "06 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "07 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "07 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@en",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "en",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/meta.json"
   },
-  "07 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "07 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "08 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "08 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@es",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "es",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/meta.json"
   },
-  "08 🇺🇸 A2O SOUL 'Dancing in the Dark'": {
-   "name": "08 🇺🇸 A2O SOUL 'Dancing in the Dark'",
+  "09 🇺🇸 A2O SOUL 'Dancing in the Dark'": {
+   "name": "09 🇺🇸 A2O SOUL 'Dancing in the Dark'",
    "key": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "job": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "lang": "",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/meta.json"
   },
-  "09 🇺🇸 TRIPLES 'Dream Drip'": {
-   "name": "09 🇺🇸 TRIPLES 'Dream Drip'",
+  "10 🇺🇸 TRIPLES 'Dream Drip'": {
+   "name": "10 🇺🇸 TRIPLES 'Dream Drip'",
    "key": "1211_TRIPLES_MV_Dream-Drip",
    "job": "1211_TRIPLES_MV_Dream-Drip",
    "lang": "",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/meta.json"
   },
-  "10 🇺🇸 밈": {
-   "name": "10 🇺🇸 밈",
+  "11 🇺🇸 밈": {
+   "name": "11 🇺🇸 밈",
    "key": "1110_밈_hidden-bsides-m-en@en",
    "job": "1110_밈_hidden-bsides-m-en",
    "lang": "en",
