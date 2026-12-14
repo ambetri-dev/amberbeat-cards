@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-14T10:34:26+09:00",
- "count": 8,
+ "updated_at": "2026-12-14T10:35:02+09:00",
+ "count": 9,
  "items": [
   {
-   "name": "01 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "01 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "key": "1213_ATEEZ_chart_배드@pt",
+   "job": "1213_ATEEZ_chart_배드",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위...데뷔 9년 차 전성기",
+   "account": "amberbeat.portugal",
+   "music": "ATEEZ UP",
+   "audio_start": "1:27 팔년째 조인 tension (uh), 숨도 안 쉬고 take off (yeah) (추정)",
+   "scheduled_at": "",
+   "caption": "Os ATEEZ alcançaram o n.º 1 na Billboard 200 pela quarta vez com o seu 15.º mini-álbum Golden Hour : Part 6, liderado pela faixa-título 'Up'.\n\n'Up' também entrou no n.º 90 da Billboard Hot 100. O álbum Golden Hour : Part 5, com a faixa-título ‘배드 (BAD)’, foi lançado em julho.\n\nOs ATEEZ venceram o Daesang nos 2026 Korea Grand Music Awards. O grupo também venceu o Daesang nos 2026 Asia Artist Awards.\n\n———\n\nSource: specialtimes.co.kr\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Notícias de K-pop todos os dias, sempre com a fonte.\nSegue-nos em @amberbeat.portugal\n\n#KPOP #ATEEZ #NoticiasKpop #KpopPortugal",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/meta.json"
+  },
+  {
+   "name": "02 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@ja",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "ja",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/meta.json"
   },
   {
-   "name": "02 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "03 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@id",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "id",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/meta.json"
   },
   {
-   "name": "03 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
+   "name": "04 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
    "key": "1213_IU_comeback@en",
    "job": "1213_IU_comeback",
    "lang": "en",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/meta.json"
   },
   {
-   "name": "04 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "05 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@en",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "en",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/meta.json"
   },
   {
-   "name": "05 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "06 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@es",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "es",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/meta.json"
   },
   {
-   "name": "06 🇺🇸 A2O SOUL 'Dancing in the Dark'",
+   "name": "07 🇺🇸 A2O SOUL 'Dancing in the Dark'",
    "key": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "job": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "lang": "",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/meta.json"
   },
   {
-   "name": "07 🇺🇸 TRIPLES 'Dream Drip'",
+   "name": "08 🇺🇸 TRIPLES 'Dream Drip'",
    "key": "1211_TRIPLES_MV_Dream-Drip",
    "job": "1211_TRIPLES_MV_Dream-Drip",
    "lang": "",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/meta.json"
   },
   {
-   "name": "08 🇺🇸 밈",
+   "name": "09 🇺🇸 밈",
    "key": "1110_밈_hidden-bsides-m-en@en",
    "job": "1110_밈_hidden-bsides-m-en",
    "lang": "en",
@@ -148,8 +166,26 @@
   }
  ],
  "by_name": {
-  "01 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "01 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "01 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "01 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "key": "1213_ATEEZ_chart_배드@pt",
+   "job": "1213_ATEEZ_chart_배드",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위...데뷔 9년 차 전성기",
+   "account": "amberbeat.portugal",
+   "music": "ATEEZ UP",
+   "audio_start": "1:27 팔년째 조인 tension (uh), 숨도 안 쉬고 take off (yeah) (추정)",
+   "scheduled_at": "",
+   "caption": "Os ATEEZ alcançaram o n.º 1 na Billboard 200 pela quarta vez com o seu 15.º mini-álbum Golden Hour : Part 6, liderado pela faixa-título 'Up'.\n\n'Up' também entrou no n.º 90 da Billboard Hot 100. O álbum Golden Hour : Part 5, com a faixa-título ‘배드 (BAD)’, foi lançado em julho.\n\nOs ATEEZ venceram o Daesang nos 2026 Korea Grand Music Awards. O grupo também venceu o Daesang nos 2026 Asia Artist Awards.\n\n———\n\nSource: specialtimes.co.kr\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Notícias de K-pop todos os dias, sempre com a fonte.\nSegue-nos em @amberbeat.portugal\n\n#KPOP #ATEEZ #NoticiasKpop #KpopPortugal",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/meta.json"
+  },
+  "02 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "02 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@ja",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "ja",
@@ -166,8 +202,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/meta.json"
   },
-  "02 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "02 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "03 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "03 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@id",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "id",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/meta.json"
   },
-  "03 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표": {
-   "name": "03 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
+  "04 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표": {
+   "name": "04 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
    "key": "1213_IU_comeback@en",
    "job": "1213_IU_comeback",
    "lang": "en",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/meta.json"
   },
-  "04 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "04 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "05 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "05 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@en",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "en",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-ac679462d3c8477f/meta.json"
   },
-  "05 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "05 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "06 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "06 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@es",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "es",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/meta.json"
   },
-  "06 🇺🇸 A2O SOUL 'Dancing in the Dark'": {
-   "name": "06 🇺🇸 A2O SOUL 'Dancing in the Dark'",
+  "07 🇺🇸 A2O SOUL 'Dancing in the Dark'": {
+   "name": "07 🇺🇸 A2O SOUL 'Dancing in the Dark'",
    "key": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "job": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "lang": "",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/meta.json"
   },
-  "07 🇺🇸 TRIPLES 'Dream Drip'": {
-   "name": "07 🇺🇸 TRIPLES 'Dream Drip'",
+  "08 🇺🇸 TRIPLES 'Dream Drip'": {
+   "name": "08 🇺🇸 TRIPLES 'Dream Drip'",
    "key": "1211_TRIPLES_MV_Dream-Drip",
    "job": "1211_TRIPLES_MV_Dream-Drip",
    "lang": "",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1211_TRIPLES_MV_Dream-Drip-f8ff8139c079cc83/meta.json"
   },
-  "08 🇺🇸 밈": {
-   "name": "08 🇺🇸 밈",
+  "09 🇺🇸 밈": {
+   "name": "09 🇺🇸 밈",
    "key": "1110_밈_hidden-bsides-m-en@en",
    "job": "1110_밈_hidden-bsides-m-en",
    "lang": "en",
