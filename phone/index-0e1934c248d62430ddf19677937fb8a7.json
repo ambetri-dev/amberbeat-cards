@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-16T10:41:03+09:00",
- "count": 13,
+ "updated_at": "2026-12-16T10:41:51+09:00",
+ "count": 14,
  "items": [
   {
-   "name": "01 🇪🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+   "name": "01 🇯🇵 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+   "key": "1215_BABYMONSTER_tour@ja",
+   "job": "1215_BABYMONSTER_tour",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'...상파울루 추가 공연 확정",
+   "account": "amberbeat.japan",
+   "music": "BABYMONSTER DESERVE",
+   "audio_start": "1:42 네 옆엔 아직 그 사람이 있다고 (추정)",
+   "scheduled_at": "",
+   "caption": "追加公演は2027年3月19日に行われ、完売した3月18日の翌日の開催です。今回の拡大で、このワールドツアーは26都市44公演になりました。\n\nBABYMONSTERの1stワールドツアー「HELLO MONSTERS」は20都市32公演で、約30万人を動員しました。\nBABYMONSTERは2027年3月18日の公演完売を受け、2027年3月19日に追加公演を決定しました。\n\nこの拡大により「2026-27 BABYMONSTER WORLD TOUR CHOOM」は26都市44公演になりました。\nこのツアーではソウルと日本・埼玉でアンコール公演も開催されます。\n\nBABYMONSTERは2027年4月の「2027 Coachella Valley Music and Arts Festival」にも出演予定です。\n\n———\n\nSource: Slist\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #BABYMONSTER #KPOP好きな人と繋がりたい #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/meta.json"
+  },
+  {
+   "name": "02 🇪🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@es",
    "job": "1215_BABYMONSTER_tour",
    "lang": "es",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_BABYMONSTER_tour-f5d73ab19f4d474c/meta.json"
   },
   {
-   "name": "02 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+   "name": "03 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@en",
    "job": "1215_BABYMONSTER_tour",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_BABYMONSTER_tour-fcc9af62c5d51a44/meta.json"
   },
   {
-   "name": "03 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "04 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@pt",
    "job": "1214_LISA_comeback_4",
    "lang": "pt",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/meta.json"
   },
   {
-   "name": "04 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "05 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@ja",
    "job": "1214_LISA_comeback_4",
    "lang": "ja",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/meta.json"
   },
   {
-   "name": "05 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "06 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@id",
    "job": "1214_LISA_comeback_4",
    "lang": "id",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/meta.json"
   },
   {
-   "name": "06 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "07 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@en",
    "job": "1214_LISA_comeback_4",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/meta.json"
   },
   {
-   "name": "07 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+   "name": "08 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@th",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "th",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/meta.json"
   },
   {
-   "name": "08 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+   "name": "09 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@es",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "es",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_LE-SSERAFIM_chart_BOOMPALA_r1-6c5a78c9a8976d91/meta.json"
   },
   {
-   "name": "09 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "10 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@th",
    "job": "1212_BTS_chart_올킬",
    "lang": "th",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1212_BTS_chart_-5ce877f42f003bf2/meta.json"
   },
   {
-   "name": "10 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "11 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@id",
    "job": "1212_BTS_chart_올킬",
    "lang": "id",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1212_BTS_chart_-6bf63cae8200fdff/meta.json"
   },
   {
-   "name": "11 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "12 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@pt",
    "job": "1212_BTS_chart_올킬",
    "lang": "pt",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1212_BTS_chart_-b092c3b9683079f9/meta.json"
   },
   {
-   "name": "12 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "13 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@ja",
    "job": "1212_BTS_chart_올킬",
    "lang": "ja",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1212_BTS_chart_-272f9e0d7659593b/meta.json"
   },
   {
-   "name": "13 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "14 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@en",
    "job": "1212_BTS_chart_올킬",
    "lang": "en",
@@ -238,8 +256,26 @@
   }
  ],
  "by_name": {
-  "01 🇪🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
-   "name": "01 🇪🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+  "01 🇯🇵 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
+   "name": "01 🇯🇵 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+   "key": "1215_BABYMONSTER_tour@ja",
+   "job": "1215_BABYMONSTER_tour",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'...상파울루 추가 공연 확정",
+   "account": "amberbeat.japan",
+   "music": "BABYMONSTER DESERVE",
+   "audio_start": "1:42 네 옆엔 아직 그 사람이 있다고 (추정)",
+   "scheduled_at": "",
+   "caption": "追加公演は2027年3月19日に行われ、完売した3月18日の翌日の開催です。今回の拡大で、このワールドツアーは26都市44公演になりました。\n\nBABYMONSTERの1stワールドツアー「HELLO MONSTERS」は20都市32公演で、約30万人を動員しました。\nBABYMONSTERは2027年3月18日の公演完売を受け、2027年3月19日に追加公演を決定しました。\n\nこの拡大により「2026-27 BABYMONSTER WORLD TOUR CHOOM」は26都市44公演になりました。\nこのツアーではソウルと日本・埼玉でアンコール公演も開催されます。\n\nBABYMONSTERは2027年4月の「2027 Coachella Valley Music and Arts Festival」にも出演予定です。\n\n———\n\nSource: Slist\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #BABYMONSTER #KPOP好きな人と繋がりたい #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_BABYMONSTER_tour-b89ea45b05937905/meta.json"
+  },
+  "02 🇪🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
+   "name": "02 🇪🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@es",
    "job": "1215_BABYMONSTER_tour",
    "lang": "es",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_BABYMONSTER_tour-f5d73ab19f4d474c/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_BABYMONSTER_tour-f5d73ab19f4d474c/meta.json"
   },
-  "02 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
-   "name": "02 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+  "03 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
+   "name": "03 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@en",
    "job": "1215_BABYMONSTER_tour",
    "lang": "en",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_BABYMONSTER_tour-fcc9af62c5d51a44/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_BABYMONSTER_tour-fcc9af62c5d51a44/meta.json"
   },
-  "03 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "03 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "04 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "04 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@pt",
    "job": "1214_LISA_comeback_4",
    "lang": "pt",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/meta.json"
   },
-  "04 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "04 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "05 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "05 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@ja",
    "job": "1214_LISA_comeback_4",
    "lang": "ja",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/meta.json"
   },
-  "05 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "05 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "06 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "06 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@id",
    "job": "1214_LISA_comeback_4",
    "lang": "id",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/meta.json"
   },
-  "06 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "06 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "07 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "07 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@en",
    "job": "1214_LISA_comeback_4",
    "lang": "en",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/meta.json"
   },
-  "07 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
-   "name": "07 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+  "08 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
+   "name": "08 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@th",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "th",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/meta.json"
   },
-  "08 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
-   "name": "08 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+  "09 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
+   "name": "09 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@es",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "es",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_LE-SSERAFIM_chart_BOOMPALA_r1-6c5a78c9a8976d91/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_LE-SSERAFIM_chart_BOOMPALA_r1-6c5a78c9a8976d91/meta.json"
   },
-  "09 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "09 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "10 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "10 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@th",
    "job": "1212_BTS_chart_올킬",
    "lang": "th",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1212_BTS_chart_-5ce877f42f003bf2/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1212_BTS_chart_-5ce877f42f003bf2/meta.json"
   },
-  "10 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "10 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "11 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "11 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@id",
    "job": "1212_BTS_chart_올킬",
    "lang": "id",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1212_BTS_chart_-6bf63cae8200fdff/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1212_BTS_chart_-6bf63cae8200fdff/meta.json"
   },
-  "11 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "11 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "12 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "12 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@pt",
    "job": "1212_BTS_chart_올킬",
    "lang": "pt",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1212_BTS_chart_-b092c3b9683079f9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1212_BTS_chart_-b092c3b9683079f9/meta.json"
   },
-  "12 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "12 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "13 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "13 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@ja",
    "job": "1212_BTS_chart_올킬",
    "lang": "ja",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1212_BTS_chart_-272f9e0d7659593b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1212_BTS_chart_-272f9e0d7659593b/meta.json"
   },
-  "13 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "13 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "14 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "14 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@en",
    "job": "1212_BTS_chart_올킬",
    "lang": "en",
