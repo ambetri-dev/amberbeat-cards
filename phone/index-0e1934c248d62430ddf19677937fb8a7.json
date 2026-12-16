@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-15T16:12:20+09:00",
- "count": 20,
+ "updated_at": "2026-12-16T10:00:59+09:00",
+ "count": 21,
  "items": [
   {
-   "name": "01 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "01 🇺🇸 밈",
+   "key": "1110_밈_teen-movie-songs-m-en@en",
+   "job": "1110_밈_teen-movie-songs-m-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 K-pop Songs Like a Coming-of-Age Movie",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Which song feels most like a teen movie? 🎬\n\n1. BOYNEXTDOOR – One and Only\n2. TWS – plot twist\n3. NCT DREAM – Hello Future\n4. TXT – 0X1=LOVESONG (I Know I Love You)\n5. RIIZE – Love 119\n\nTag your coming-of-age bestie 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #TeenMovie #BOYNEXTDOOR #TWS #NCTDREAM",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/meta.json"
+  },
+  {
+   "name": "02 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@pt",
    "job": "1214_LISA_comeback_4",
    "lang": "pt",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/meta.json"
   },
   {
-   "name": "02 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "03 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@ja",
    "job": "1214_LISA_comeback_4",
    "lang": "ja",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/meta.json"
   },
   {
-   "name": "03 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "04 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@id",
    "job": "1214_LISA_comeback_4",
    "lang": "id",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/meta.json"
   },
   {
-   "name": "04 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "05 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@en",
    "job": "1214_LISA_comeback_4",
    "lang": "en",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/meta.json"
   },
   {
-   "name": "05 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+   "name": "06 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@th",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "th",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/meta.json"
   },
   {
-   "name": "06 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+   "name": "07 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@es",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "es",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_LE-SSERAFIM_chart_BOOMPALA_r1-6c5a78c9a8976d91/meta.json"
   },
   {
-   "name": "07 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "08 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@th",
    "job": "1212_BTS_chart_올킬",
    "lang": "th",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1212_BTS_chart_-5ce877f42f003bf2/meta.json"
   },
   {
-   "name": "08 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "09 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@id",
    "job": "1212_BTS_chart_올킬",
    "lang": "id",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1212_BTS_chart_-6bf63cae8200fdff/meta.json"
   },
   {
-   "name": "09 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "10 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@pt",
    "job": "1212_BTS_chart_올킬",
    "lang": "pt",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1212_BTS_chart_-b092c3b9683079f9/meta.json"
   },
   {
-   "name": "10 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "11 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@ja",
    "job": "1212_BTS_chart_올킬",
    "lang": "ja",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1212_BTS_chart_-272f9e0d7659593b/meta.json"
   },
   {
-   "name": "11 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+   "name": "12 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@en",
    "job": "1212_BTS_chart_올킬",
    "lang": "en",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/meta.json"
   },
   {
-   "name": "12 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "13 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@th",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "th",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1213_ATEEZ_chart_-b7b7dbed82ffa246/meta.json"
   },
   {
-   "name": "13 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "14 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@pt",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "pt",
@@ -237,7 +255,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/meta.json"
   },
   {
-   "name": "14 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "15 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@ja",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "ja",
@@ -255,7 +273,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/meta.json"
   },
   {
-   "name": "15 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "16 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@id",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "id",
@@ -273,7 +291,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/meta.json"
   },
   {
-   "name": "16 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
+   "name": "17 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
    "key": "1213_IU_comeback@en",
    "job": "1213_IU_comeback",
    "lang": "en",
@@ -291,7 +309,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/meta.json"
   },
   {
-   "name": "17 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "18 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@en",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "en",
@@ -309,7 +327,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-0b7054cfb11be058/meta.json"
   },
   {
-   "name": "18 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+   "name": "19 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@es",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "es",
@@ -327,7 +345,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/meta.json"
   },
   {
-   "name": "19 🇺🇸 A2O SOUL 'Dancing in the Dark'",
+   "name": "20 🇺🇸 A2O SOUL 'Dancing in the Dark'",
    "key": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "job": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "lang": "",
@@ -345,7 +363,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/meta.json"
   },
   {
-   "name": "20 🇺🇸 TRIPLES 'Dream Drip'",
+   "name": "21 🇺🇸 TRIPLES 'Dream Drip'",
    "key": "1211_TRIPLES_MV_Dream-Drip",
    "job": "1211_TRIPLES_MV_Dream-Drip",
    "lang": "",
@@ -364,8 +382,26 @@
   }
  ],
  "by_name": {
-  "01 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "01 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "01 🇺🇸 밈": {
+   "name": "01 🇺🇸 밈",
+   "key": "1110_밈_teen-movie-songs-m-en@en",
+   "job": "1110_밈_teen-movie-songs-m-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 K-pop Songs Like a Coming-of-Age Movie",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Which song feels most like a teen movie? 🎬\n\n1. BOYNEXTDOOR – One and Only\n2. TWS – plot twist\n3. NCT DREAM – Hello Future\n4. TXT – 0X1=LOVESONG (I Know I Love You)\n5. RIIZE – Love 119\n\nTag your coming-of-age bestie 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #TeenMovie #BOYNEXTDOOR #TWS #NCTDREAM",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_teen-movie-songs-m-en-1d5b59b4b3e8313e/meta.json"
+  },
+  "02 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "02 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@pt",
    "job": "1214_LISA_comeback_4",
    "lang": "pt",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/meta.json"
   },
-  "02 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "02 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "03 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "03 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@ja",
    "job": "1214_LISA_comeback_4",
    "lang": "ja",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/meta.json"
   },
-  "03 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "03 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "04 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "04 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@id",
    "job": "1214_LISA_comeback_4",
    "lang": "id",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/meta.json"
   },
-  "04 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "04 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "05 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "05 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@en",
    "job": "1214_LISA_comeback_4",
    "lang": "en",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/meta.json"
   },
-  "05 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
-   "name": "05 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+  "06 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
+   "name": "06 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@th",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "th",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/meta.json"
   },
-  "06 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
-   "name": "06 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+  "07 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
+   "name": "07 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@es",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "es",
@@ -472,8 +508,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_LE-SSERAFIM_chart_BOOMPALA_r1-6c5a78c9a8976d91/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_LE-SSERAFIM_chart_BOOMPALA_r1-6c5a78c9a8976d91/meta.json"
   },
-  "07 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "07 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "08 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "08 🇹🇭 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@th",
    "job": "1212_BTS_chart_올킬",
    "lang": "th",
@@ -490,8 +526,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1212_BTS_chart_-5ce877f42f003bf2/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1212_BTS_chart_-5ce877f42f003bf2/meta.json"
   },
-  "08 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "08 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "09 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "09 🇮🇩 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@id",
    "job": "1212_BTS_chart_올킬",
    "lang": "id",
@@ -508,8 +544,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1212_BTS_chart_-6bf63cae8200fdff/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1212_BTS_chart_-6bf63cae8200fdff/meta.json"
   },
-  "09 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "09 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "10 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "10 🇵🇹 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@pt",
    "job": "1212_BTS_chart_올킬",
    "lang": "pt",
@@ -526,8 +562,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1212_BTS_chart_-b092c3b9683079f9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1212_BTS_chart_-b092c3b9683079f9/meta.json"
   },
-  "10 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "10 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "11 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "11 🇯🇵 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@ja",
    "job": "1212_BTS_chart_올킬",
    "lang": "ja",
@@ -544,8 +580,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1212_BTS_chart_-272f9e0d7659593b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1212_BTS_chart_-272f9e0d7659593b/meta.json"
   },
-  "11 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
-   "name": "11 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
+  "12 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'": {
+   "name": "12 🇺🇸 BTS — K-★ 최초․․․방탄소년단(BTS), 빌보드·폴스타 연말차트 \\'올킬\\'",
    "key": "1212_BTS_chart_올킬@en",
    "job": "1212_BTS_chart_올킬",
    "lang": "en",
@@ -562,8 +598,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1212_BTS_chart_-7bc091cc66a9aba4/meta.json"
   },
-  "12 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "12 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "13 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "13 🇹🇭 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@th",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "th",
@@ -580,8 +616,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1213_ATEEZ_chart_-b7b7dbed82ffa246/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1213_ATEEZ_chart_-b7b7dbed82ffa246/meta.json"
   },
-  "13 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "13 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "14 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "14 🇵🇹 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@pt",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "pt",
@@ -598,8 +634,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1213_ATEEZ_chart_-96515d29e4dad2e6/meta.json"
   },
-  "14 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "14 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "15 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "15 🇯🇵 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@ja",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "ja",
@@ -616,8 +652,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1213_ATEEZ_chart_-5a9b9aa0ab238c50/meta.json"
   },
-  "15 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "15 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "16 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "16 🇮🇩 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@id",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "id",
@@ -634,8 +670,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1213_ATEEZ_chart_-c5bd817a8727ebb6/meta.json"
   },
-  "16 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표": {
-   "name": "16 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
+  "17 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표": {
+   "name": "17 🇺🇸 IU — 아이유, SNS 사진 일괄 삭제하더니․․․1월 4일 컴백 발표",
    "key": "1213_IU_comeback@en",
    "job": "1213_IU_comeback",
    "lang": "en",
@@ -652,8 +688,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_IU_comeback-252fbf02e96f95f9/meta.json"
   },
-  "17 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "17 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "18 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "18 🇺🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@en",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "en",
@@ -670,8 +706,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-0b7054cfb11be058/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1213_ATEEZ_chart_-0b7054cfb11be058/meta.json"
   },
-  "18 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
-   "name": "18 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
+  "19 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기": {
+   "name": "19 🇪🇸 ATEEZ — 에이티즈, '배드' 신드롬 타고 빌보드 200 통산 4번째 1위․․․데뷔 9년 차 전성기",
    "key": "1213_ATEEZ_chart_배드@es",
    "job": "1213_ATEEZ_chart_배드",
    "lang": "es",
@@ -688,8 +724,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1213_ATEEZ_chart_-fd3f7a17f93c7fd6/meta.json"
   },
-  "19 🇺🇸 A2O SOUL 'Dancing in the Dark'": {
-   "name": "19 🇺🇸 A2O SOUL 'Dancing in the Dark'",
+  "20 🇺🇸 A2O SOUL 'Dancing in the Dark'": {
+   "name": "20 🇺🇸 A2O SOUL 'Dancing in the Dark'",
    "key": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "job": "1212_A2O-SOUL_MV_Dancing-in-the-Dark",
    "lang": "",
@@ -706,8 +742,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1212_A2O-SOUL_MV_Dancing-in-the-Dark-15255a9450309d32/meta.json"
   },
-  "20 🇺🇸 TRIPLES 'Dream Drip'": {
-   "name": "20 🇺🇸 TRIPLES 'Dream Drip'",
+  "21 🇺🇸 TRIPLES 'Dream Drip'": {
+   "name": "21 🇺🇸 TRIPLES 'Dream Drip'",
    "key": "1211_TRIPLES_MV_Dream-Drip",
    "job": "1211_TRIPLES_MV_Dream-Drip",
    "lang": "",
