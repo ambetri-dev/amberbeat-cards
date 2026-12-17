@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-16T17:25:43+09:00",
- "count": 14,
+ "updated_at": "2026-12-17T10:10:54+09:00",
+ "count": 15,
  "items": [
   {
-   "name": "01 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "01 🇺🇸 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
+   "key": "1216_BTS-Jung-Kook_chart@en",
+   "job": "1216_BTS-Jung-Kook_chart",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위..'Love is Blind' 히트 행진",
+   "account": "amberbeat.official",
+   "music": "BTS Hooligan",
+   "audio_start": "0:19 Watch this, watch this beat goin' hooligan (추정)",
+   "scheduled_at": "",
+   "caption": "As of Dec 14, the song sat at No. 9 on Melon's Top100.\n\nBTS's Jung Kook took the No. 1 spot on the Melon Weekly Chart for the second week of December with 'Love is Blind'. 'Love is Blind' is a collaboration track with CODE KUNST.\n\nThe song debuted at No. 28 on the weekly chart and topped it this week based on combined voting and chart points. 'Love is Blind' was released on Dec 3 and climbed from No. 58 to No. 15 on Melon's daily chart.\n\nThe song also hit No. 1 on the iTunes Top Songs chart in 94 countries and regions.\n\n———\n\nSource: Star News\n\n#KPOP #KpopNews #JungKook #LoveIsBlind #BTS",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/meta.json"
+  },
+  {
+   "name": "02 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@th",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "th",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/meta.json"
   },
   {
-   "name": "02 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "03 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@pt",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "pt",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/meta.json"
   },
   {
-   "name": "03 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "04 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@id",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "id",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/meta.json"
   },
   {
-   "name": "04 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "05 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@es",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "es",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/meta.json"
   },
   {
-   "name": "05 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "06 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@ja",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "ja",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/meta.json"
   },
   {
-   "name": "06 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "07 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@en",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/meta.json"
   },
   {
-   "name": "07 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+   "name": "08 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@pt",
    "job": "1215_BABYMONSTER_tour",
    "lang": "pt",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_BABYMONSTER_tour-436d16df27bd813a/meta.json"
   },
   {
-   "name": "08 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+   "name": "09 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@en",
    "job": "1215_BABYMONSTER_tour",
    "lang": "en",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_BABYMONSTER_tour-fcc9af62c5d51a44/meta.json"
   },
   {
-   "name": "09 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "10 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@pt",
    "job": "1214_LISA_comeback_4",
    "lang": "pt",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/meta.json"
   },
   {
-   "name": "10 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "11 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@ja",
    "job": "1214_LISA_comeback_4",
    "lang": "ja",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/meta.json"
   },
   {
-   "name": "11 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "12 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@id",
    "job": "1214_LISA_comeback_4",
    "lang": "id",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/meta.json"
   },
   {
-   "name": "12 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+   "name": "13 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@en",
    "job": "1214_LISA_comeback_4",
    "lang": "en",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/meta.json"
   },
   {
-   "name": "13 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+   "name": "14 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@th",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "th",
@@ -237,7 +255,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/meta.json"
   },
   {
-   "name": "14 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+   "name": "15 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@es",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "es",
@@ -256,8 +274,26 @@
   }
  ],
  "by_name": {
-  "01 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "01 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "01 🇺🇸 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진": {
+   "name": "01 🇺🇸 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
+   "key": "1216_BTS-Jung-Kook_chart@en",
+   "job": "1216_BTS-Jung-Kook_chart",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위..'Love is Blind' 히트 행진",
+   "account": "amberbeat.official",
+   "music": "BTS Hooligan",
+   "audio_start": "0:19 Watch this, watch this beat goin' hooligan (추정)",
+   "scheduled_at": "",
+   "caption": "As of Dec 14, the song sat at No. 9 on Melon's Top100.\n\nBTS's Jung Kook took the No. 1 spot on the Melon Weekly Chart for the second week of December with 'Love is Blind'. 'Love is Blind' is a collaboration track with CODE KUNST.\n\nThe song debuted at No. 28 on the weekly chart and topped it this week based on combined voting and chart points. 'Love is Blind' was released on Dec 3 and climbed from No. 58 to No. 15 on Melon's daily chart.\n\nThe song also hit No. 1 on the iTunes Top Songs chart in 94 countries and regions.\n\n———\n\nSource: Star News\n\n#KPOP #KpopNews #JungKook #LoveIsBlind #BTS",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1216_BTS-Jung-Kook_chart-7896c6b9cada5673/meta.json"
+  },
+  "02 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "02 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@th",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "th",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/meta.json"
   },
-  "02 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "02 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "03 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "03 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@pt",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "pt",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/meta.json"
   },
-  "03 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "03 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "04 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "04 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@id",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "id",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/meta.json"
   },
-  "04 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "04 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "05 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "05 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@es",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "es",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/meta.json"
   },
-  "05 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "05 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "06 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "06 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@ja",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "ja",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/meta.json"
   },
-  "06 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "06 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "07 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "07 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@en",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "en",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/meta.json"
   },
-  "07 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
-   "name": "07 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+  "08 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
+   "name": "08 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@pt",
    "job": "1215_BABYMONSTER_tour",
    "lang": "pt",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_BABYMONSTER_tour-436d16df27bd813a/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_BABYMONSTER_tour-436d16df27bd813a/meta.json"
   },
-  "08 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
-   "name": "08 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+  "09 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
+   "name": "09 🇺🇸 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@en",
    "job": "1215_BABYMONSTER_tour",
    "lang": "en",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_BABYMONSTER_tour-fcc9af62c5d51a44/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_BABYMONSTER_tour-fcc9af62c5d51a44/meta.json"
   },
-  "09 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "09 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "10 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "10 🇵🇹 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@pt",
    "job": "1214_LISA_comeback_4",
    "lang": "pt",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1214_LISA_comeback_4-06f2631bb879c5db/meta.json"
   },
-  "10 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "10 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "11 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "11 🇯🇵 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@ja",
    "job": "1214_LISA_comeback_4",
    "lang": "ja",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1214_LISA_comeback_4-6c5bf38080e201eb/meta.json"
   },
-  "11 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "11 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "12 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "12 🇮🇩 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@id",
    "job": "1214_LISA_comeback_4",
    "lang": "id",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1214_LISA_comeback_4-a5ff379f3a848d4b/meta.json"
   },
-  "12 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
-   "name": "12 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
+  "13 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매": {
+   "name": "13 🇺🇸 LISA — 리사 베이프 컬렉션, 키키 핑크 카모 12월 19일 발매",
    "key": "1214_LISA_comeback_4@en",
    "job": "1214_LISA_comeback_4",
    "lang": "en",
@@ -472,8 +508,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1214_LISA_comeback_4-f0b9ce7393b8431d/meta.json"
   },
-  "13 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
-   "name": "13 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+  "14 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
+   "name": "14 🇹🇭 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@th",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "th",
@@ -490,8 +526,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_LE-SSERAFIM_chart_BOOMPALA_r1-8bca8913967c1c7d/meta.json"
   },
-  "14 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
-   "name": "14 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
+  "15 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행": {
+   "name": "15 🇪🇸 LE SSERAFIM — 르세라핌, 'BOOMPALA' 멜론 일간 차트 46계단 상승→반년 만 역주행",
    "key": "1215_LE-SSERAFIM_chart_BOOMPALA_r1@es",
    "job": "1215_LE-SSERAFIM_chart_BOOMPALA_r1",
    "lang": "es",
