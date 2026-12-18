@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-18T10:32:01+09:00",
- "count": 9,
+ "updated_at": "2026-12-18T10:32:38+09:00",
+ "count": 10,
  "items": [
   {
-   "name": "01 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+   "name": "01 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+   "key": "1218_JENNIE_award@th",
+   "job": "1218_JENNIE_award",
+   "lang": "th",
+   "flag": "🇹🇭",
+   "title": "JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+   "account": "amberbeat.thailand",
+   "music": "JENNIE FALLEN ANGEL",
+   "audio_start": "2:06 Find a place (추정)",
+   "scheduled_at": "",
+   "caption": "JENNIE ได้รับการเสนอชื่อเข้าชิงรางวัลแกรมมี่ การเข้าชิงครั้งนี้ถือเป็นการประเมินคุณค่าครั้งใหม่สำหรับ JENNIE บนเวทีรางวัลเพลงระดับโลก JENNIE เดบิวต์เป็นศิลปินเดี่ยวเมื่อเดือนพฤศจิกายน 2018\n\n———\n\nSource: BNT News\n\n#JENNIE #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี #GRAMMYs",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
    "key": "1218_JENNIE_award@en",
    "job": "1218_JENNIE_award",
    "lang": "en",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1218_JENNIE_award-b0c1c34fb90cc5c7/meta.json"
   },
   {
-   "name": "02 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
+   "name": "03 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
    "key": "1216_BTS-Jung-Kook_chart@th",
    "job": "1216_BTS-Jung-Kook_chart",
    "lang": "th",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1216_BTS-Jung-Kook_chart-c191d6977a6bf093/meta.json"
   },
   {
-   "name": "03 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "04 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@th",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "th",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/meta.json"
   },
   {
-   "name": "04 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "05 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@pt",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "pt",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/meta.json"
   },
   {
-   "name": "05 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "06 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@id",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "id",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/meta.json"
   },
   {
-   "name": "06 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "07 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@es",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "es",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/meta.json"
   },
   {
-   "name": "07 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "08 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@ja",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "ja",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/meta.json"
   },
   {
-   "name": "08 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "09 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@en",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "en",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/meta.json"
   },
   {
-   "name": "09 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+   "name": "10 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@pt",
    "job": "1215_BABYMONSTER_tour",
    "lang": "pt",
@@ -166,8 +184,26 @@
   }
  ],
  "by_name": {
-  "01 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
-   "name": "01 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+  "01 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
+   "name": "01 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+   "key": "1218_JENNIE_award@th",
+   "job": "1218_JENNIE_award",
+   "lang": "th",
+   "flag": "🇹🇭",
+   "title": "JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+   "account": "amberbeat.thailand",
+   "music": "JENNIE FALLEN ANGEL",
+   "audio_start": "2:06 Find a place (추정)",
+   "scheduled_at": "",
+   "caption": "JENNIE ได้รับการเสนอชื่อเข้าชิงรางวัลแกรมมี่ การเข้าชิงครั้งนี้ถือเป็นการประเมินคุณค่าครั้งใหม่สำหรับ JENNIE บนเวทีรางวัลเพลงระดับโลก JENNIE เดบิวต์เป็นศิลปินเดี่ยวเมื่อเดือนพฤศจิกายน 2018\n\n———\n\nSource: BNT News\n\n#JENNIE #KPOP #ข่าวเคป๊อป #ติ่งเกาหลี #GRAMMYs",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/meta.json"
+  },
+  "02 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
+   "name": "02 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
    "key": "1218_JENNIE_award@en",
    "job": "1218_JENNIE_award",
    "lang": "en",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1218_JENNIE_award-b0c1c34fb90cc5c7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1218_JENNIE_award-b0c1c34fb90cc5c7/meta.json"
   },
-  "02 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진": {
-   "name": "02 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
+  "03 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진": {
+   "name": "03 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
    "key": "1216_BTS-Jung-Kook_chart@th",
    "job": "1216_BTS-Jung-Kook_chart",
    "lang": "th",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1216_BTS-Jung-Kook_chart-c191d6977a6bf093/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1216_BTS-Jung-Kook_chart-c191d6977a6bf093/meta.json"
   },
-  "03 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "03 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "04 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "04 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@th",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "th",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/meta.json"
   },
-  "04 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "04 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "05 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "05 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@pt",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "pt",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/meta.json"
   },
-  "05 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "05 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "06 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "06 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@id",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "id",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/meta.json"
   },
-  "06 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "06 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "07 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "07 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@es",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "es",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/meta.json"
   },
-  "07 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "07 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "08 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "08 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@ja",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "ja",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/meta.json"
   },
-  "08 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "08 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "09 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "09 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@en",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "en",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/meta.json"
   },
-  "09 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
-   "name": "09 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+  "10 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
+   "name": "10 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@pt",
    "job": "1215_BABYMONSTER_tour",
    "lang": "pt",
