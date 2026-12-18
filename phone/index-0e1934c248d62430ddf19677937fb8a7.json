@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-18T10:36:15+09:00",
- "count": 16,
+ "updated_at": "2026-12-18T10:38:04+09:00",
+ "count": 17,
  "items": [
   {
-   "name": "01 🇯🇵 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+   "name": "01 🇯🇵 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "key": "1217_NewJeans-Haerin_comeback@ja",
+   "job": "1217_NewJeans-Haerin_comeback",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "NewJeans — 2인조 컴백..뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "account": "amberbeat.japan",
+   "music": "NewJeans Supernatural",
+   "audio_start": "1:56 되돌아가긴 싫어, もう知っている (추정)",
+   "scheduled_at": "",
+   "caption": "投票は12月10日午後3時1分から12月17日午後3時まで行われ、NewJeansのミンジが1位、NewJeansのハニが3位になりました。\n\nNewJeansのヘリンは、スターランキング・スターアイドル女性ランキング投票で2位になりました。\n\nStar News報道。\n\n———\n\nSource: Star News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #NewJeans #ヘリン #KPOP好きな人と繋がりたい #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/meta.json"
+  },
+  {
+   "name": "02 🇯🇵 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
    "key": "1218_JENNIE_award@ja",
    "job": "1218_JENNIE_award",
    "lang": "ja",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1218_JENNIE_award-6bdc664042e69ad3/meta.json"
   },
   {
-   "name": "02 🇹🇭 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "name": "03 🇹🇭 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@th",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "th",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1217_NewJeans-Haerin_comeback-2adcd28134ccc348/meta.json"
   },
   {
-   "name": "03 🇵🇹 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "name": "04 🇵🇹 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@pt",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "pt",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1217_NewJeans-Haerin_comeback-bcf7c5a58885d139/meta.json"
   },
   {
-   "name": "04 🇮🇩 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "name": "05 🇮🇩 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@id",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "id",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1217_NewJeans-Haerin_comeback-c14a1ef076eaab27/meta.json"
   },
   {
-   "name": "05 🇪🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "name": "06 🇪🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@es",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "es",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1217_NewJeans-Haerin_comeback-59d5965b9473cb6d/meta.json"
   },
   {
-   "name": "06 🇺🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "name": "07 🇺🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@en",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1217_NewJeans-Haerin_comeback-953331d2465fb928/meta.json"
   },
   {
-   "name": "07 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+   "name": "08 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
    "key": "1218_JENNIE_award@th",
    "job": "1218_JENNIE_award",
    "lang": "th",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/meta.json"
   },
   {
-   "name": "08 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+   "name": "09 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
    "key": "1218_JENNIE_award@en",
    "job": "1218_JENNIE_award",
    "lang": "en",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1218_JENNIE_award-b0c1c34fb90cc5c7/meta.json"
   },
   {
-   "name": "09 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
+   "name": "10 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
    "key": "1216_BTS-Jung-Kook_chart@th",
    "job": "1216_BTS-Jung-Kook_chart",
    "lang": "th",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1216_BTS-Jung-Kook_chart-c191d6977a6bf093/meta.json"
   },
   {
-   "name": "10 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "11 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@th",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "th",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/meta.json"
   },
   {
-   "name": "11 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "12 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@pt",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "pt",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/meta.json"
   },
   {
-   "name": "12 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "13 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@id",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "id",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/meta.json"
   },
   {
-   "name": "13 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "14 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@es",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "es",
@@ -237,7 +255,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/meta.json"
   },
   {
-   "name": "14 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "15 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@ja",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "ja",
@@ -255,7 +273,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/meta.json"
   },
   {
-   "name": "15 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+   "name": "16 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@en",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "en",
@@ -273,7 +291,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/meta.json"
   },
   {
-   "name": "16 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+   "name": "17 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@pt",
    "job": "1215_BABYMONSTER_tour",
    "lang": "pt",
@@ -292,8 +310,26 @@
   }
  ],
  "by_name": {
-  "01 🇯🇵 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
-   "name": "01 🇯🇵 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+  "01 🇯🇵 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
+   "name": "01 🇯🇵 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "key": "1217_NewJeans-Haerin_comeback@ja",
+   "job": "1217_NewJeans-Haerin_comeback",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "NewJeans — 2인조 컴백..뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+   "account": "amberbeat.japan",
+   "music": "NewJeans Supernatural",
+   "audio_start": "1:56 되돌아가긴 싫어, もう知っている (추정)",
+   "scheduled_at": "",
+   "caption": "投票は12月10日午後3時1分から12月17日午後3時まで行われ、NewJeansのミンジが1位、NewJeansのハニが3位になりました。\n\nNewJeansのヘリンは、スターランキング・スターアイドル女性ランキング投票で2位になりました。\n\nStar News報道。\n\n———\n\nSource: Star News\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #NewJeans #ヘリン #KPOP好きな人と繋がりたい #Kポップ",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1217_NewJeans-Haerin_comeback-d96440cdf3b46e28/meta.json"
+  },
+  "02 🇯🇵 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
+   "name": "02 🇯🇵 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
    "key": "1218_JENNIE_award@ja",
    "job": "1218_JENNIE_award",
    "lang": "ja",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1218_JENNIE_award-6bdc664042e69ad3/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1218_JENNIE_award-6bdc664042e69ad3/meta.json"
   },
-  "02 🇹🇭 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
-   "name": "02 🇹🇭 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+  "03 🇹🇭 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
+   "name": "03 🇹🇭 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@th",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "th",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1217_NewJeans-Haerin_comeback-2adcd28134ccc348/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1217_NewJeans-Haerin_comeback-2adcd28134ccc348/meta.json"
   },
-  "03 🇵🇹 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
-   "name": "03 🇵🇹 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+  "04 🇵🇹 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
+   "name": "04 🇵🇹 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@pt",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "pt",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1217_NewJeans-Haerin_comeback-bcf7c5a58885d139/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1217_NewJeans-Haerin_comeback-bcf7c5a58885d139/meta.json"
   },
-  "04 🇮🇩 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
-   "name": "04 🇮🇩 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+  "05 🇮🇩 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
+   "name": "05 🇮🇩 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@id",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "id",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1217_NewJeans-Haerin_comeback-c14a1ef076eaab27/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1217_NewJeans-Haerin_comeback-c14a1ef076eaab27/meta.json"
   },
-  "05 🇪🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
-   "name": "05 🇪🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+  "06 🇪🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
+   "name": "06 🇪🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@es",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "es",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1217_NewJeans-Haerin_comeback-59d5965b9473cb6d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1217_NewJeans-Haerin_comeback-59d5965b9473cb6d/meta.json"
   },
-  "06 🇺🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
-   "name": "06 🇺🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
+  "07 🇺🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'": {
+   "name": "07 🇺🇸 NewJeans — 2인조 컴백․․뉴진스 해린, 스타랭킹 여자아이돌 '2위'",
    "key": "1217_NewJeans-Haerin_comeback@en",
    "job": "1217_NewJeans-Haerin_comeback",
    "lang": "en",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1217_NewJeans-Haerin_comeback-953331d2465fb928/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1217_NewJeans-Haerin_comeback-953331d2465fb928/meta.json"
   },
-  "07 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
-   "name": "07 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+  "08 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
+   "name": "08 🇹🇭 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
    "key": "1218_JENNIE_award@th",
    "job": "1218_JENNIE_award",
    "lang": "th",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1218_JENNIE_award-7d9937517330c845/meta.json"
   },
-  "08 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
-   "name": "08 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
+  "09 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까": {
+   "name": "09 🇺🇸 JENNIE — 블랙핑크 제니, 로제도 놓친 그래미 트로피 품을까",
    "key": "1218_JENNIE_award@en",
    "job": "1218_JENNIE_award",
    "lang": "en",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1218_JENNIE_award-b0c1c34fb90cc5c7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1218_JENNIE_award-b0c1c34fb90cc5c7/meta.json"
   },
-  "09 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진": {
-   "name": "09 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
+  "10 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진": {
+   "name": "10 🇹🇭 BTS — 방탄소년단 정국, 멜론 주간 인기차트 1위․․'Love is Blind' 히트 행진",
    "key": "1216_BTS-Jung-Kook_chart@th",
    "job": "1216_BTS-Jung-Kook_chart",
    "lang": "th",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1216_BTS-Jung-Kook_chart-c191d6977a6bf093/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1216_BTS-Jung-Kook_chart-c191d6977a6bf093/meta.json"
   },
-  "10 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "10 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "11 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "11 🇹🇭 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@th",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "th",
@@ -472,8 +508,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1215_NewJeans_milestone_-3bbc4ef201fdabae/meta.json"
   },
-  "11 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "11 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "12 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "12 🇵🇹 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@pt",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "pt",
@@ -490,8 +526,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1215_NewJeans_milestone_-8afef3e0927faf5e/meta.json"
   },
-  "12 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "12 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "13 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "13 🇮🇩 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@id",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "id",
@@ -508,8 +544,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1215_NewJeans_milestone_-c4d988dcf68cc0d7/meta.json"
   },
-  "13 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "13 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "14 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "14 🇪🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@es",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "es",
@@ -526,8 +562,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1215_NewJeans_milestone_-c5e2ae77251a28dd/meta.json"
   },
-  "14 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "14 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "15 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "15 🇯🇵 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@ja",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "ja",
@@ -544,8 +580,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1215_NewJeans_milestone_-51cc63d56675e6ce/meta.json"
   },
-  "15 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
-   "name": "15 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
+  "16 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'": {
+   "name": "16 🇺🇸 NewJeans — 뉴진스 '디토', 스포티파이 10억 스트리밍․․․팀 통산 2번째 '빌리언스 클럽'",
    "key": "1215_NewJeans_milestone_디토@en",
    "job": "1215_NewJeans_milestone_디토",
    "lang": "en",
@@ -562,8 +598,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1215_NewJeans_milestone_-81d162f358d12a69/meta.json"
   },
-  "16 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
-   "name": "16 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
+  "17 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정": {
+   "name": "17 🇵🇹 BABYMONSTER — 베이비몬스터, 브라질 첫 공연 '전석 매진'․․․상파울루 추가 공연 확정",
    "key": "1215_BABYMONSTER_tour@pt",
    "job": "1215_BABYMONSTER_tour",
    "lang": "pt",
