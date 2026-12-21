@@ -1,8 +1,44 @@
 {
- "updated_at": "2026-12-21T09:01:40+09:00",
- "count": 0,
- "items": [],
+ "updated_at": "2026-12-21T10:19:48+09:00",
+ "count": 1,
+ "items": [
+  {
+   "name": "01 🇺🇸 BABY DONT CRY 'DAYBREAK'",
+   "key": "1218_BABY-DONT-CRY_MV_DAYBREAK",
+   "job": "1218_BABY-DONT-CRY_MV_DAYBREAK",
+   "lang": "",
+   "flag": "🇺🇸",
+   "title": "BABY DONT CRY 'DAYBREAK'",
+   "account": "amberbeat.official",
+   "music": "BABY DONT CRY DAYBREAK",
+   "audio_start": "0:27 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "BABY DONT CRY released the music video for \"DAYBREAK\" on Dec 18, 2026. The video reached 1K views within 15 minutes on the group's channel.\n\n———\n\nSource: Baby DONT Cry official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#BABYDONTCRY #DAYBREAK #KPOP #KpopNews #NewMV",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/meta.json"
+  }
+ ],
  "by_name": {
-  "📭 올릴 릴스 없음": {}
+  "01 🇺🇸 BABY DONT CRY 'DAYBREAK'": {
+   "name": "01 🇺🇸 BABY DONT CRY 'DAYBREAK'",
+   "key": "1218_BABY-DONT-CRY_MV_DAYBREAK",
+   "job": "1218_BABY-DONT-CRY_MV_DAYBREAK",
+   "lang": "",
+   "flag": "🇺🇸",
+   "title": "BABY DONT CRY 'DAYBREAK'",
+   "account": "amberbeat.official",
+   "music": "BABY DONT CRY DAYBREAK",
+   "audio_start": "0:27 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "BABY DONT CRY released the music video for \"DAYBREAK\" on Dec 18, 2026. The video reached 1K views within 15 minutes on the group's channel.\n\n———\n\nSource: Baby DONT Cry official YouTube\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#BABYDONTCRY #DAYBREAK #KPOP #KpopNews #NewMV",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/base/1218_BABY-DONT-CRY_MV_DAYBREAK-d95d6b55ef6e1546/meta.json"
+  }
  }
 }
