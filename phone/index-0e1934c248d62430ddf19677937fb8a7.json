@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-21T14:51:47+09:00",
- "count": 7,
+ "updated_at": "2026-12-21T14:53:09+09:00",
+ "count": 8,
  "items": [
   {
-   "name": "01 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "01 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "key": "1220_ILLIT_chart_체포하겠어@ja",
+   "job": "1220_ILLIT_chart_체포하겠어",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주...’홍백가합전’도 K팝 유일 초청",
+   "account": "amberbeat.japan",
+   "music": "ILLIT 체포하겠어 (You’re Under Arrest)",
+   "audio_start": "0:12 · 'Saekki songarak geon yaksogeun an haetjiman' 줄 시작을 맨 앞에 맞추세요 (추정)",
+   "scheduled_at": "",
+   "caption": "この曲で音楽番組8冠も達成しました。\n\nILLITはBillboard 200に5週連続でランクインしました。\nILLITは12月31日、NHK紅白歌合戦に出演します。\n\nK-POPアーティストとして今年唯一の出演となります。\nILLITの「You're Under Arrest」が年末チャートで1位を獲得しました。\n\nILLITは2024年3月にグループとしてデビューしました。\n今回のチャート記録の元となった「You're Under Arrest」は2026年10月にリリースされました。\n\n———\n\nSource: enewko.com\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #ILLIT #アイリット #Kポップ #紅白歌合戦",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@en",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "en",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/meta.json"
   },
   {
-   "name": "02 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "03 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@en",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "en",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/meta.json"
   },
   {
-   "name": "03 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "04 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@pt",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "pt",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/meta.json"
   },
   {
-   "name": "04 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "05 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@id",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "id",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/meta.json"
   },
   {
-   "name": "05 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "06 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@es",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "es",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
   },
   {
-   "name": "06 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "07 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@th",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "th",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/meta.json"
   },
   {
-   "name": "07 🇺🇸 BABY DONT CRY 'DAYBREAK'",
+   "name": "08 🇺🇸 BABY DONT CRY 'DAYBREAK'",
    "key": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "job": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "lang": "",
@@ -130,8 +148,26 @@
   }
  ],
  "by_name": {
-  "01 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "01 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "01 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "01 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "key": "1220_ILLIT_chart_체포하겠어@ja",
+   "job": "1220_ILLIT_chart_체포하겠어",
+   "lang": "ja",
+   "flag": "🇯🇵",
+   "title": "ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주...’홍백가합전’도 K팝 유일 초청",
+   "account": "amberbeat.japan",
+   "music": "ILLIT 체포하겠어 (You’re Under Arrest)",
+   "audio_start": "0:12 · 'Saekki songarak geon yaksogeun an haetjiman' 줄 시작을 맨 앞에 맞추세요 (추정)",
+   "scheduled_at": "",
+   "caption": "この曲で音楽番組8冠も達成しました。\n\nILLITはBillboard 200に5週連続でランクインしました。\nILLITは12月31日、NHK紅白歌合戦に出演します。\n\nK-POPアーティストとして今年唯一の出演となります。\nILLITの「You're Under Arrest」が年末チャートで1位を獲得しました。\n\nILLITは2024年3月にグループとしてデビューしました。\n今回のチャート記録の元となった「You're Under Arrest」は2026年10月にリリースされました。\n\n———\n\nSource: enewko.com\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · 毎日のK-POPニュースを出典つきでお届けします。\nフォローはこちら @amberbeat.japan\n\n#KPOP #ILLIT #アイリット #Kポップ #紅白歌合戦",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/meta.json"
+  },
+  "02 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "02 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@en",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "en",
@@ -148,8 +184,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/meta.json"
   },
-  "02 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "02 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "03 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "03 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@en",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "en",
@@ -166,8 +202,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/meta.json"
   },
-  "03 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "03 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "04 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "04 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@pt",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "pt",
@@ -184,8 +220,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/meta.json"
   },
-  "04 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "04 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "05 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "05 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@id",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "id",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/meta.json"
   },
-  "05 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "05 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "06 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "06 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@es",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "es",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
   },
-  "06 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "06 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "07 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "07 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@th",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "th",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/meta.json"
   },
-  "07 🇺🇸 BABY DONT CRY 'DAYBREAK'": {
-   "name": "07 🇺🇸 BABY DONT CRY 'DAYBREAK'",
+  "08 🇺🇸 BABY DONT CRY 'DAYBREAK'": {
+   "name": "08 🇺🇸 BABY DONT CRY 'DAYBREAK'",
    "key": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "job": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "lang": "",
