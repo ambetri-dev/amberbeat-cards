@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-21T14:49:18+09:00",
- "count": 4,
+ "updated_at": "2026-12-21T14:49:55+09:00",
+ "count": 5,
  "items": [
   {
-   "name": "01 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "01 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "key": "1220_ILLIT_chart_체포하겠어@pt",
+   "job": "1220_ILLIT_chart_체포하겠어",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주...’홍백가합전’도 K팝 유일 초청",
+   "account": "amberbeat.portugal",
+   "music": "ILLIT It′s Me (MAMA Ver.) + D.B : SECRET AGENT + 체포하겠어 | Mnet 261120 방송",
+   "audio_start": "0:52 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "A faixa também deu ao grupo 8 vitórias em programas musicais.\n\nOs ILLIT entraram na Billboard 200 durante 5 semanas consecutivas.\nOs ILLIT vão atuar no Kohaku Uta Gassen da NHK a 31 de dezembro.\n\nO grupo é o único ato K-pop convidado para o programa este ano.\nO tema dos ILLIT, ‘You're Under Arrest’, manteve-se no topo das tabelas de fim de ano.\n\nOs ILLIT estrearam-se como grupo em março de 2024.\nO grupo lançou ‘You're Under Arrest’, o tema por trás desta corrida nas tabelas, em outubro de 2026.\n\n———\n\nSource: enewko.com\n\n#KPOP #NoticiasKpop #KpopPortugal #ILLIT",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/meta.json"
+  },
+  {
+   "name": "02 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@id",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "id",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/meta.json"
   },
   {
-   "name": "02 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "03 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@es",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "es",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
   },
   {
-   "name": "03 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "04 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@th",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "th",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/meta.json"
   },
   {
-   "name": "04 🇺🇸 BABY DONT CRY 'DAYBREAK'",
+   "name": "05 🇺🇸 BABY DONT CRY 'DAYBREAK'",
    "key": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "job": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "lang": "",
@@ -76,8 +94,26 @@
   }
  ],
  "by_name": {
-  "01 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "01 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "01 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "01 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "key": "1220_ILLIT_chart_체포하겠어@pt",
+   "job": "1220_ILLIT_chart_체포하겠어",
+   "lang": "pt",
+   "flag": "🇵🇹",
+   "title": "ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주...’홍백가합전’도 K팝 유일 초청",
+   "account": "amberbeat.portugal",
+   "music": "ILLIT It′s Me (MAMA Ver.) + D.B : SECRET AGENT + 체포하겠어 | Mnet 261120 방송",
+   "audio_start": "0:52 부근 (MV 시각 · 음원 인트로가 다르면 앞뒤로 맞추기)",
+   "scheduled_at": "",
+   "caption": "A faixa também deu ao grupo 8 vitórias em programas musicais.\n\nOs ILLIT entraram na Billboard 200 durante 5 semanas consecutivas.\nOs ILLIT vão atuar no Kohaku Uta Gassen da NHK a 31 de dezembro.\n\nO grupo é o único ato K-pop convidado para o programa este ano.\nO tema dos ILLIT, ‘You're Under Arrest’, manteve-se no topo das tabelas de fim de ano.\n\nOs ILLIT estrearam-se como grupo em março de 2024.\nO grupo lançou ‘You're Under Arrest’, o tema por trás desta corrida nas tabelas, em outubro de 2026.\n\n———\n\nSource: enewko.com\n\n#KPOP #NoticiasKpop #KpopPortugal #ILLIT",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/meta.json"
+  },
+  "02 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "02 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@id",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "id",
@@ -94,8 +130,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/meta.json"
   },
-  "02 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "02 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "03 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "03 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@es",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "es",
@@ -112,8 +148,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
   },
-  "03 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "03 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "04 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "04 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@th",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "th",
@@ -130,8 +166,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/meta.json"
   },
-  "04 🇺🇸 BABY DONT CRY 'DAYBREAK'": {
-   "name": "04 🇺🇸 BABY DONT CRY 'DAYBREAK'",
+  "05 🇺🇸 BABY DONT CRY 'DAYBREAK'": {
+   "name": "05 🇺🇸 BABY DONT CRY 'DAYBREAK'",
    "key": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "job": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "lang": "",
