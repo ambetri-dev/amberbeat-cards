@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-23T10:32:55+09:00",
- "count": 19,
+ "updated_at": "2026-12-23T10:33:46+09:00",
+ "count": 20,
  "items": [
   {
-   "name": "01 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+   "name": "01 🇮🇩 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+   "key": "1222_NewJeans_agency_statement@id",
+   "job": "1222_NewJeans_agency_statement",
+   "lang": "id",
+   "flag": "🇮🇩",
+   "title": "NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+   "account": "amberbeat.indonesia",
+   "music": "NewJeans Supernatural",
+   "audio_start": "1:56 되돌아가긴 싫어, もう知っている (추정)",
+   "scheduled_at": "",
+   "caption": "ADOR menyebut Haerin dan Hyein akan comeback lewat album NewJeans baru tahun depan, sementara Hanni akan berkarier solo.\n\nADOR menyatakan bahwa Minji akan mempercayakan urusan terkait akting ke agensi manajemen khusus. Minji tetap menjadi artis ADOR, dan pengaturan ini hanya berlaku untuk kegiatan aktingnya.\n\nMinji akan menjalani akting sebagai tantangan baru yang terpisah dari promosi grup. ADOR menyebut ada beberapa tawaran akting untuk Minji, tapi belum ada proyek yang resmi dikonfirmasi.\n\n———\n\nSource: OSEN\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Berita K-pop setiap hari, selalu dengan sumbernya.\nIkuti @amberbeat.indonesia\n\n#KPOP #BeritaKpop #KpopIndonesia #NewJeans #Minji",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@en",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "en",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_TWICE-JEONGYEON_acting-22998f6cd44bfaa9/meta.json"
   },
   {
-   "name": "02 🇹🇭 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+   "name": "03 🇹🇭 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
    "key": "1222_NewJeans_agency_statement@th",
    "job": "1222_NewJeans_agency_statement",
    "lang": "th",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1222_NewJeans_agency_statement-591c1821d50d6ce5/meta.json"
   },
   {
-   "name": "03 🇯🇵 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+   "name": "04 🇯🇵 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
    "key": "1222_NewJeans_agency_statement@ja",
    "job": "1222_NewJeans_agency_statement",
    "lang": "ja",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1222_NewJeans_agency_statement-f7894ea30767e8d0/meta.json"
   },
   {
-   "name": "04 🇺🇸 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+   "name": "05 🇺🇸 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
    "key": "1222_NewJeans_agency_statement@en",
    "job": "1222_NewJeans_agency_statement",
    "lang": "en",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_NewJeans_agency_statement-ba492ffbff656c4a/meta.json"
   },
   {
-   "name": "05 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+   "name": "06 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@en",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "en",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1223_TOMORROW-X-TOGETHER_chart-b89a017713c22124/meta.json"
   },
   {
-   "name": "06 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+   "name": "07 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@id",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "id",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_TWICE-JEONGYEON_acting-ec0398501f741f94/meta.json"
   },
   {
-   "name": "07 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+   "name": "08 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@pt",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "pt",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1223_TOMORROW-X-TOGETHER_chart-0988c92ed0704c52/meta.json"
   },
   {
-   "name": "08 🇺🇸 밈",
+   "name": "09 🇺🇸 밈",
    "key": "1110_밈_idol-nicknames-m-en@en",
    "job": "1110_밈_idol-nicknames-m-en",
    "lang": "en",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/meta.json"
   },
   {
-   "name": "09 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "10 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@ja",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "ja",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1219_BTS_comeback_-520bcac02fbe3d28/meta.json"
   },
   {
-   "name": "10 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "11 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@th",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "th",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1219_BTS_comeback_-a536a5374e03c85a/meta.json"
   },
   {
-   "name": "11 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "12 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@pt",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "pt",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1219_BTS_comeback_-9ad863c8c2a51767/meta.json"
   },
   {
-   "name": "12 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "13 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@id",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "id",
@@ -219,7 +237,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1219_BTS_comeback_-fe19d11d6f135a61/meta.json"
   },
   {
-   "name": "13 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "14 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@ja",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "ja",
@@ -237,7 +255,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/meta.json"
   },
   {
-   "name": "14 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "15 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@en",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "en",
@@ -255,7 +273,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/meta.json"
   },
   {
-   "name": "15 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "16 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@en",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "en",
@@ -273,7 +291,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/meta.json"
   },
   {
-   "name": "16 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "17 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@pt",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "pt",
@@ -291,7 +309,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/meta.json"
   },
   {
-   "name": "17 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "18 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@id",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "id",
@@ -309,7 +327,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/meta.json"
   },
   {
-   "name": "18 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "19 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@es",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "es",
@@ -327,7 +345,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
   },
   {
-   "name": "19 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "20 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@th",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "th",
@@ -346,8 +364,26 @@
   }
  ],
  "by_name": {
-  "01 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
-   "name": "01 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+  "01 🇮🇩 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]": {
+   "name": "01 🇮🇩 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+   "key": "1222_NewJeans_agency_statement@id",
+   "job": "1222_NewJeans_agency_statement",
+   "lang": "id",
+   "flag": "🇮🇩",
+   "title": "NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+   "account": "amberbeat.indonesia",
+   "music": "NewJeans Supernatural",
+   "audio_start": "1:56 되돌아가긴 싫어, もう知っている (추정)",
+   "scheduled_at": "",
+   "caption": "ADOR menyebut Haerin dan Hyein akan comeback lewat album NewJeans baru tahun depan, sementara Hanni akan berkarier solo.\n\nADOR menyatakan bahwa Minji akan mempercayakan urusan terkait akting ke agensi manajemen khusus. Minji tetap menjadi artis ADOR, dan pengaturan ini hanya berlaku untuk kegiatan aktingnya.\n\nMinji akan menjalani akting sebagai tantangan baru yang terpisah dari promosi grup. ADOR menyebut ada beberapa tawaran akting untuk Minji, tapi belum ada proyek yang resmi dikonfirmasi.\n\n———\n\nSource: OSEN\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · Berita K-pop setiap hari, selalu dengan sumbernya.\nIkuti @amberbeat.indonesia\n\n#KPOP #BeritaKpop #KpopIndonesia #NewJeans #Minji",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_NewJeans_agency_statement-4ad84cc5a6037fea/meta.json"
+  },
+  "02 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
+   "name": "02 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@en",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "en",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_TWICE-JEONGYEON_acting-22998f6cd44bfaa9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_TWICE-JEONGYEON_acting-22998f6cd44bfaa9/meta.json"
   },
-  "02 🇹🇭 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]": {
-   "name": "02 🇹🇭 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+  "03 🇹🇭 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]": {
+   "name": "03 🇹🇭 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
    "key": "1222_NewJeans_agency_statement@th",
    "job": "1222_NewJeans_agency_statement",
    "lang": "th",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1222_NewJeans_agency_statement-591c1821d50d6ce5/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1222_NewJeans_agency_statement-591c1821d50d6ce5/meta.json"
   },
-  "03 🇯🇵 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]": {
-   "name": "03 🇯🇵 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+  "04 🇯🇵 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]": {
+   "name": "04 🇯🇵 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
    "key": "1222_NewJeans_agency_statement@ja",
    "job": "1222_NewJeans_agency_statement",
    "lang": "ja",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1222_NewJeans_agency_statement-f7894ea30767e8d0/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1222_NewJeans_agency_statement-f7894ea30767e8d0/meta.json"
   },
-  "04 🇺🇸 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]": {
-   "name": "04 🇺🇸 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
+  "05 🇺🇸 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]": {
+   "name": "05 🇺🇸 NewJeans — 어도어 측 \"뉴진스 민지 연기 활동, 전문 매니지먼트사 관련 업무 위탁 예정\" [공식입장]",
    "key": "1222_NewJeans_agency_statement@en",
    "job": "1222_NewJeans_agency_statement",
    "lang": "en",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_NewJeans_agency_statement-ba492ffbff656c4a/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_NewJeans_agency_statement-ba492ffbff656c4a/meta.json"
   },
-  "05 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
-   "name": "05 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+  "06 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
+   "name": "06 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@en",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "en",
@@ -436,8 +472,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1223_TOMORROW-X-TOGETHER_chart-b89a017713c22124/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1223_TOMORROW-X-TOGETHER_chart-b89a017713c22124/meta.json"
   },
-  "06 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
-   "name": "06 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+  "07 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
+   "name": "07 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@id",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "id",
@@ -454,8 +490,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_TWICE-JEONGYEON_acting-ec0398501f741f94/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_TWICE-JEONGYEON_acting-ec0398501f741f94/meta.json"
   },
-  "07 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
-   "name": "07 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+  "08 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
+   "name": "08 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@pt",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "pt",
@@ -472,8 +508,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1223_TOMORROW-X-TOGETHER_chart-0988c92ed0704c52/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1223_TOMORROW-X-TOGETHER_chart-0988c92ed0704c52/meta.json"
   },
-  "08 🇺🇸 밈": {
-   "name": "08 🇺🇸 밈",
+  "09 🇺🇸 밈": {
+   "name": "09 🇺🇸 밈",
    "key": "1110_밈_idol-nicknames-m-en@en",
    "job": "1110_밈_idol-nicknames-m-en",
    "lang": "en",
@@ -490,8 +526,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/meta.json"
   },
-  "09 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "09 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "10 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "10 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@ja",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "ja",
@@ -508,8 +544,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1219_BTS_comeback_-520bcac02fbe3d28/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1219_BTS_comeback_-520bcac02fbe3d28/meta.json"
   },
-  "10 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "10 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "11 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "11 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@th",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "th",
@@ -526,8 +562,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1219_BTS_comeback_-a536a5374e03c85a/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1219_BTS_comeback_-a536a5374e03c85a/meta.json"
   },
-  "11 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "11 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "12 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "12 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@pt",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "pt",
@@ -544,8 +580,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1219_BTS_comeback_-9ad863c8c2a51767/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1219_BTS_comeback_-9ad863c8c2a51767/meta.json"
   },
-  "12 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "12 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "13 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "13 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@id",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "id",
@@ -562,8 +598,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1219_BTS_comeback_-fe19d11d6f135a61/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1219_BTS_comeback_-fe19d11d6f135a61/meta.json"
   },
-  "13 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "13 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "14 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "14 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@ja",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "ja",
@@ -580,8 +616,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/meta.json"
   },
-  "14 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "14 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "15 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "15 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@en",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "en",
@@ -598,8 +634,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/meta.json"
   },
-  "15 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "15 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "16 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "16 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@en",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "en",
@@ -616,8 +652,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/meta.json"
   },
-  "16 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "16 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "17 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "17 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@pt",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "pt",
@@ -634,8 +670,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/meta.json"
   },
-  "17 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "17 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "18 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "18 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@id",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "id",
@@ -652,8 +688,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/meta.json"
   },
-  "18 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "18 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "19 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "19 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@es",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "es",
@@ -670,8 +706,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
   },
-  "19 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "19 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "20 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "20 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@th",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "th",
