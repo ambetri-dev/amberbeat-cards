@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-23T11:21:38+09:00",
- "count": 28,
+ "updated_at": "2026-12-23T14:44:56+09:00",
+ "count": 27,
  "items": [
   {
    "name": "01 🇯🇵 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
@@ -487,24 +487,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
-  },
-  {
-   "name": "28 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
-   "key": "1220_ILLIT_chart_체포하겠어@th",
-   "job": "1220_ILLIT_chart_체포하겠어",
-   "lang": "th",
-   "flag": "🇹🇭",
-   "title": "ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주...’홍백가합전’도 K팝 유일 초청",
-   "account": "amberbeat.thailand",
-   "music": "ILLIT 체포하겠어 (You’re Under Arrest)",
-   "audio_start": "0:12 · 'Saekki songarak geon yaksogeun an haetjiman' 줄 시작을 맨 앞에 맞추세요 (추정)",
-   "scheduled_at": "",
-   "caption": "เพลงนี้ยังพาวงคว้าชัยชนะในรายการเพลงไปแล้ว 8 ครั้ง\n\nILLIT ขึ้นชาร์ต Billboard 200 ติดต่อกันนาน 5 สัปดาห์\nILLIT จะร่วมออกรายการ Kohaku Uta Gassen ทางช่อง NHK ในวันที่ 31 ธ.ค.\n\nวงเป็นศิลปินเคป๊อปเพียงวงเดียวที่ได้รับเชิญให้ร่วมรายการนี้ในปีนี้\nเพลง ‘You're Under Arrest’ ของ ILLIT ครองอันดับ 1 บนชาร์ตส่งท้ายปี\n\nILLIT เดบิวต์ในฐานะวงเมื่อเดือน มี.ค. 2024\nวงปล่อยเพลง ‘You're Under Arrest’ ซึ่งเป็นเพลงที่ทำให้ครองชาร์ตในครั้งนี้ ออกมาเมื่อเดือน ต.ค. 2026\n\n———\n\nSource: enewko.com\n\n#KPOP #ข่าวเคป๊อป #ติ่งเกาหลี #ILLIT",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/meta.json"
   }
  ],
  "by_name": {
@@ -993,24 +975,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
-  },
-  "28 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "28 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
-   "key": "1220_ILLIT_chart_체포하겠어@th",
-   "job": "1220_ILLIT_chart_체포하겠어",
-   "lang": "th",
-   "flag": "🇹🇭",
-   "title": "ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주...’홍백가합전’도 K팝 유일 초청",
-   "account": "amberbeat.thailand",
-   "music": "ILLIT 체포하겠어 (You’re Under Arrest)",
-   "audio_start": "0:12 · 'Saekki songarak geon yaksogeun an haetjiman' 줄 시작을 맨 앞에 맞추세요 (추정)",
-   "scheduled_at": "",
-   "caption": "เพลงนี้ยังพาวงคว้าชัยชนะในรายการเพลงไปแล้ว 8 ครั้ง\n\nILLIT ขึ้นชาร์ต Billboard 200 ติดต่อกันนาน 5 สัปดาห์\nILLIT จะร่วมออกรายการ Kohaku Uta Gassen ทางช่อง NHK ในวันที่ 31 ธ.ค.\n\nวงเป็นศิลปินเคป๊อปเพียงวงเดียวที่ได้รับเชิญให้ร่วมรายการนี้ในปีนี้\nเพลง ‘You're Under Arrest’ ของ ILLIT ครองอันดับ 1 บนชาร์ตส่งท้ายปี\n\nILLIT เดบิวต์ในฐานะวงเมื่อเดือน มี.ค. 2024\nวงปล่อยเพลง ‘You're Under Arrest’ ซึ่งเป็นเพลงที่ทำให้ครองชาร์ตในครั้งนี้ ออกมาเมื่อเดือน ต.ค. 2026\n\n———\n\nSource: enewko.com\n\n#KPOP #ข่าวเคป๊อป #ติ่งเกาหลี #ILLIT",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/meta.json"
   }
  }
 }
