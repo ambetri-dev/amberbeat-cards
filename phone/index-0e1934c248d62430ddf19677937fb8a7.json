@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-21T15:09:25+09:00",
- "count": 12,
+ "updated_at": "2026-12-23T10:01:05+09:00",
+ "count": 13,
  "items": [
   {
-   "name": "01 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "01 🇺🇸 밈",
+   "key": "1110_밈_idol-nicknames-m-en@en",
+   "job": "1110_밈_idol-nicknames-m-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 Idols & Their Famous Nicknames",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Which nickname fits best? 🏷️\n\n1. JAEHYUN (NCT) – Valentine Boy (발렌타인 보이)\n2. JIN (BTS) – Worldwide Handsome (월드와이드 핸섬)\n3. HOSHI (SEVENTEEN) – Horanghae (호랑해)\n4. YEONJUN (TXT) – 4th-Gen It Boy (4세대 잇보이)\n5. CHA EUNWOO (ASTRO) – Face Genius (얼굴천재)\n\nTag a friend who knows all of these 👇\n\n———\n\nClips: official music show fancams\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopNicknames #NCT #BTS #SEVENTEEN #TXT",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/meta.json"
+  },
+  {
+   "name": "02 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@ja",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "ja",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1219_BTS_comeback_-520bcac02fbe3d28/meta.json"
   },
   {
-   "name": "02 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "03 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@th",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "th",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1219_BTS_comeback_-a536a5374e03c85a/meta.json"
   },
   {
-   "name": "03 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "04 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@pt",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "pt",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1219_BTS_comeback_-9ad863c8c2a51767/meta.json"
   },
   {
-   "name": "04 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "05 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@id",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "id",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1219_BTS_comeback_-fe19d11d6f135a61/meta.json"
   },
   {
-   "name": "05 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "06 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@ja",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "ja",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/meta.json"
   },
   {
-   "name": "06 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+   "name": "07 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@en",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "en",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/meta.json"
   },
   {
-   "name": "07 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "08 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@en",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "en",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/meta.json"
   },
   {
-   "name": "08 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "09 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@pt",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "pt",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/meta.json"
   },
   {
-   "name": "09 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "10 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@id",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "id",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/meta.json"
   },
   {
-   "name": "10 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "11 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@es",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "es",
@@ -183,7 +201,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
   },
   {
-   "name": "11 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+   "name": "12 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@th",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "th",
@@ -201,7 +219,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/meta.json"
   },
   {
-   "name": "12 🇺🇸 BABY DONT CRY 'DAYBREAK'",
+   "name": "13 🇺🇸 BABY DONT CRY 'DAYBREAK'",
    "key": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "job": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "lang": "",
@@ -220,8 +238,26 @@
   }
  ],
  "by_name": {
-  "01 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "01 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "01 🇺🇸 밈": {
+   "name": "01 🇺🇸 밈",
+   "key": "1110_밈_idol-nicknames-m-en@en",
+   "job": "1110_밈_idol-nicknames-m-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 Idols & Their Famous Nicknames",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Which nickname fits best? 🏷️\n\n1. JAEHYUN (NCT) – Valentine Boy (발렌타인 보이)\n2. JIN (BTS) – Worldwide Handsome (월드와이드 핸섬)\n3. HOSHI (SEVENTEEN) – Horanghae (호랑해)\n4. YEONJUN (TXT) – 4th-Gen It Boy (4세대 잇보이)\n5. CHA EUNWOO (ASTRO) – Face Genius (얼굴천재)\n\nTag a friend who knows all of these 👇\n\n———\n\nClips: official music show fancams\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopNicknames #NCT #BTS #SEVENTEEN #TXT",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-m-en-f7384339925cad8b/meta.json"
+  },
+  "02 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "02 🇯🇵 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@ja",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "ja",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1219_BTS_comeback_-520bcac02fbe3d28/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1219_BTS_comeback_-520bcac02fbe3d28/meta.json"
   },
-  "02 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "02 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "03 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "03 🇹🇭 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@th",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "th",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1219_BTS_comeback_-a536a5374e03c85a/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1219_BTS_comeback_-a536a5374e03c85a/meta.json"
   },
-  "03 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "03 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "04 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "04 🇵🇹 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@pt",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "pt",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1219_BTS_comeback_-9ad863c8c2a51767/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1219_BTS_comeback_-9ad863c8c2a51767/meta.json"
   },
-  "04 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "04 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "05 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "05 🇮🇩 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@id",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "id",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1219_BTS_comeback_-fe19d11d6f135a61/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1219_BTS_comeback_-fe19d11d6f135a61/meta.json"
   },
-  "05 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "05 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "06 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "06 🇯🇵 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@ja",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "ja",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1220_ILLIT_chart_-c1f9ae742e8d6ae4/meta.json"
   },
-  "06 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
-   "name": "06 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
+  "07 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴": {
+   "name": "07 🇺🇸 BTS — 방탄소년단 ‘아리랑’, NME 선정 ‘2026년 최고의 앨범’ 34위․․․구글도 올해의 컴",
    "key": "1219_BTS_comeback_아리랑@en",
    "job": "1219_BTS_comeback_아리랑",
    "lang": "en",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1219_BTS_comeback_-ee8ebc729c6b7486/meta.json"
   },
-  "07 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "07 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "08 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "08 🇺🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@en",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "en",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1220_ILLIT_chart_-79650f11e9f97c76/meta.json"
   },
-  "08 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "08 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "09 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "09 🇵🇹 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@pt",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "pt",
@@ -364,8 +400,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/pt/1220_ILLIT_chart_-b3ea83aae20e4e02/meta.json"
   },
-  "09 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "09 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "10 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "10 🇮🇩 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@id",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "id",
@@ -382,8 +418,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1220_ILLIT_chart_-3aed5538a245fdbb/meta.json"
   },
-  "10 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "10 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "11 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "11 🇪🇸 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@es",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "es",
@@ -400,8 +436,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1220_ILLIT_chart_-4a5ba44f93129994/meta.json"
   },
-  "11 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
-   "name": "11 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
+  "12 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청": {
+   "name": "12 🇹🇭 ILLIT — 아일릿 ‘체포하겠어’ 연말 차트 1위 질주․․․’홍백가합전’도 K팝 유일 초청",
    "key": "1220_ILLIT_chart_체포하겠어@th",
    "job": "1220_ILLIT_chart_체포하겠어",
    "lang": "th",
@@ -418,8 +454,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1220_ILLIT_chart_-7cdd17abcc99f778/meta.json"
   },
-  "12 🇺🇸 BABY DONT CRY 'DAYBREAK'": {
-   "name": "12 🇺🇸 BABY DONT CRY 'DAYBREAK'",
+  "13 🇺🇸 BABY DONT CRY 'DAYBREAK'": {
+   "name": "13 🇺🇸 BABY DONT CRY 'DAYBREAK'",
    "key": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "job": "1218_BABY-DONT-CRY_MV_DAYBREAK",
    "lang": "",
