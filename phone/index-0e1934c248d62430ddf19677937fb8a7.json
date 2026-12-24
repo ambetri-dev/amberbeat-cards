@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-23T19:31:58+09:00",
- "count": 10,
+ "updated_at": "2026-12-24T10:01:04+09:00",
+ "count": 11,
  "items": [
   {
-   "name": "01 🇯🇵 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+   "name": "01 🇺🇸 밈",
+   "key": "1110_밈_late-night-songs-m-en@en",
+   "job": "1110_밈_late-night-songs-m-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 K-pop Songs for Late Nights",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Your late-night song? 🌙\n\n1. TXT – Over The Moon\n2. NCT DOJAEJUNG – Perfume\n3. BIGBANG – Still Life\n4. NCT 127 – Favorite (Vampire)\n5. SEVENTEEN – Home\n\nTag your late-night playlist buddy 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #LateNightSongs #TXT #NCT #BIGBANG",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/meta.json"
+  },
+  {
+   "name": "02 🇯🇵 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@ja",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "ja",
@@ -21,7 +39,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1223_TOMORROW-X-TOGETHER_chart-c0f5a4c00d67407d/meta.json"
   },
   {
-   "name": "02 🇮🇩 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+   "name": "03 🇮🇩 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@id",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "id",
@@ -39,7 +57,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1223_TOMORROW-X-TOGETHER_chart-ab1bb37934f11cc3/meta.json"
   },
   {
-   "name": "03 🇪🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+   "name": "04 🇪🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@es",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "es",
@@ -57,7 +75,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1223_TOMORROW-X-TOGETHER_chart-79d461911c6b52d5/meta.json"
   },
   {
-   "name": "04 🇪🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+   "name": "05 🇪🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@es",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "es",
@@ -75,7 +93,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1222_TWICE-JEONGYEON_acting-0e16db6c7e55e07b/meta.json"
   },
   {
-   "name": "05 🇹🇭 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+   "name": "06 🇹🇭 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@th",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "th",
@@ -93,7 +111,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1222_TWICE-JEONGYEON_acting-dc8156a2b5134646/meta.json"
   },
   {
-   "name": "06 🇯🇵 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+   "name": "07 🇯🇵 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@ja",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "ja",
@@ -111,7 +129,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1222_TWICE-JEONGYEON_acting-6ff737ea43171d4b/meta.json"
   },
   {
-   "name": "07 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+   "name": "08 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@en",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "en",
@@ -129,7 +147,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_TWICE-JEONGYEON_acting-22998f6cd44bfaa9/meta.json"
   },
   {
-   "name": "08 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+   "name": "09 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@en",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "en",
@@ -147,7 +165,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1223_TOMORROW-X-TOGETHER_chart-b89a017713c22124/meta.json"
   },
   {
-   "name": "09 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+   "name": "10 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@id",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "id",
@@ -165,7 +183,7 @@
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_TWICE-JEONGYEON_acting-ec0398501f741f94/meta.json"
   },
   {
-   "name": "10 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+   "name": "11 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@pt",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "pt",
@@ -184,8 +202,26 @@
   }
  ],
  "by_name": {
-  "01 🇯🇵 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
-   "name": "01 🇯🇵 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+  "01 🇺🇸 밈": {
+   "name": "01 🇺🇸 밈",
+   "key": "1110_밈_late-night-songs-m-en@en",
+   "job": "1110_밈_late-night-songs-m-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 K-pop Songs for Late Nights",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Your late-night song? 🌙\n\n1. TXT – Over The Moon\n2. NCT DOJAEJUNG – Perfume\n3. BIGBANG – Still Life\n4. NCT 127 – Favorite (Vampire)\n5. SEVENTEEN – Home\n\nTag your late-night playlist buddy 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #LateNightSongs #TXT #NCT #BIGBANG",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/meta.json"
+  },
+  "02 🇯🇵 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
+   "name": "02 🇯🇵 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@ja",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "ja",
@@ -202,8 +238,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1223_TOMORROW-X-TOGETHER_chart-c0f5a4c00d67407d/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1223_TOMORROW-X-TOGETHER_chart-c0f5a4c00d67407d/meta.json"
   },
-  "02 🇮🇩 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
-   "name": "02 🇮🇩 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+  "03 🇮🇩 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
+   "name": "03 🇮🇩 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@id",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "id",
@@ -220,8 +256,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1223_TOMORROW-X-TOGETHER_chart-ab1bb37934f11cc3/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1223_TOMORROW-X-TOGETHER_chart-ab1bb37934f11cc3/meta.json"
   },
-  "03 🇪🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
-   "name": "03 🇪🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+  "04 🇪🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
+   "name": "04 🇪🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@es",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "es",
@@ -238,8 +274,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1223_TOMORROW-X-TOGETHER_chart-79d461911c6b52d5/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1223_TOMORROW-X-TOGETHER_chart-79d461911c6b52d5/meta.json"
   },
-  "04 🇪🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
-   "name": "04 🇪🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+  "05 🇪🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
+   "name": "05 🇪🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@es",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "es",
@@ -256,8 +292,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1222_TWICE-JEONGYEON_acting-0e16db6c7e55e07b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/es/1222_TWICE-JEONGYEON_acting-0e16db6c7e55e07b/meta.json"
   },
-  "05 🇹🇭 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
-   "name": "05 🇹🇭 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+  "06 🇹🇭 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
+   "name": "06 🇹🇭 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@th",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "th",
@@ -274,8 +310,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1222_TWICE-JEONGYEON_acting-dc8156a2b5134646/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/th/1222_TWICE-JEONGYEON_acting-dc8156a2b5134646/meta.json"
   },
-  "06 🇯🇵 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
-   "name": "06 🇯🇵 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+  "07 🇯🇵 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
+   "name": "07 🇯🇵 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@ja",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "ja",
@@ -292,8 +328,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1222_TWICE-JEONGYEON_acting-6ff737ea43171d4b/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/ja/1222_TWICE-JEONGYEON_acting-6ff737ea43171d4b/meta.json"
   },
-  "07 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
-   "name": "07 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+  "08 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
+   "name": "08 🇺🇸 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@en",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "en",
@@ -310,8 +346,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_TWICE-JEONGYEON_acting-22998f6cd44bfaa9/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1222_TWICE-JEONGYEON_acting-22998f6cd44bfaa9/meta.json"
   },
-  "08 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
-   "name": "08 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+  "09 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
+   "name": "09 🇺🇸 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@en",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "en",
@@ -328,8 +364,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1223_TOMORROW-X-TOGETHER_chart-b89a017713c22124/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1223_TOMORROW-X-TOGETHER_chart-b89a017713c22124/meta.json"
   },
-  "09 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
-   "name": "09 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
+  "10 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉": {
+   "name": "10 🇮🇩 TWICE — 트와이스 정연 첫 연기 도전․․․군대 괴담 영화 ‘신병’ 30일 개봉",
    "key": "1222_TWICE-JEONGYEON_acting@id",
    "job": "1222_TWICE-JEONGYEON_acting",
    "lang": "id",
@@ -346,8 +382,8 @@
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_TWICE-JEONGYEON_acting-ec0398501f741f94/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/id/1222_TWICE-JEONGYEON_acting-ec0398501f741f94/meta.json"
   },
-  "10 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
-   "name": "10 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
+  "11 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입": {
+   "name": "11 🇵🇹 TOMORROW X TOGETHER — 투모로우바이투게더, 빌보드 200 4주 연속 진입",
    "key": "1223_TOMORROW-X-TOGETHER_chart@pt",
    "job": "1223_TOMORROW-X-TOGETHER_chart",
    "lang": "pt",
