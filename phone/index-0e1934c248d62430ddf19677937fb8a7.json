@@ -1,9 +1,27 @@
 {
- "updated_at": "2026-12-25T11:21:50+09:00",
- "count": 1,
+ "updated_at": "2026-12-25T19:15:42+09:00",
+ "count": 2,
  "items": [
   {
    "name": "01 🇺🇸 밈",
+   "key": "1110_밈_idol-nicknames-f-en@en",
+   "job": "1110_밈_idol-nicknames-f-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 Idols & Their Famous Nicknames",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Which nickname fits best? 🏷️\n\n1. JANG WONYOUNG (IVE) – Lucky Vicky (럭키비키)\n2. DAHYUN (TWICE) – Dubu (Tofu) (두부)\n3. SAKURA (LE SSERAFIM) – Kkura (꾸라)\n4. TAEYEON (Girls' Generation) – Taenggu (탱구)\n5. JENNIE (BLACKPINK) – Human Chanel (인간 샤넬)\n\nTag a friend who knows all of these 👇\n\n———\n\nClips: official music show fancams and MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopNicknames #IVE #TWICE #LESSERAFIM #GirlsGeneration",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/meta.json"
+  },
+  {
+   "name": "02 🇺🇸 밈",
    "key": "1110_밈_late-night-songs-m-en@en",
    "job": "1110_밈_late-night-songs-m-en",
    "lang": "en",
@@ -24,6 +42,24 @@
  "by_name": {
   "01 🇺🇸 밈": {
    "name": "01 🇺🇸 밈",
+   "key": "1110_밈_idol-nicknames-f-en@en",
+   "job": "1110_밈_idol-nicknames-f-en",
+   "lang": "en",
+   "flag": "🇺🇸",
+   "title": "밈",
+   "account": "amberbeat.official",
+   "music": "밈 5 Idols & Their Famous Nicknames",
+   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
+   "scheduled_at": "",
+   "caption": "Which nickname fits best? 🏷️\n\n1. JANG WONYOUNG (IVE) – Lucky Vicky (럭키비키)\n2. DAHYUN (TWICE) – Dubu (Tofu) (두부)\n3. SAKURA (LE SSERAFIM) – Kkura (꾸라)\n4. TAEYEON (Girls' Generation) – Taenggu (탱구)\n5. JENNIE (BLACKPINK) – Human Chanel (인간 샤넬)\n\nTag a friend who knows all of these 👇\n\n———\n\nClips: official music show fancams and MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopNicknames #IVE #TWICE #LESSERAFIM #GirlsGeneration",
+   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/reel.mp4",
+   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/cover.jpg",
+   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/caption.txt",
+   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/comment.txt",
+   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/meta.json"
+  },
+  "02 🇺🇸 밈": {
+   "name": "02 🇺🇸 밈",
    "key": "1110_밈_late-night-songs-m-en@en",
    "job": "1110_밈_late-night-songs-m-en",
    "lang": "en",
