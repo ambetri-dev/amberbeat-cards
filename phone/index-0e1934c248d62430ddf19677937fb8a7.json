@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-25T19:15:42+09:00",
- "count": 2,
+ "updated_at": "2026-12-26T10:00:56+09:00",
+ "count": 1,
  "items": [
   {
    "name": "01 🇺🇸 밈",
@@ -19,24 +19,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/meta.json"
-  },
-  {
-   "name": "02 🇺🇸 밈",
-   "key": "1110_밈_late-night-songs-m-en@en",
-   "job": "1110_밈_late-night-songs-m-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 K-pop Songs for Late Nights",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Your late-night song? 🌙\n\n1. TXT – Over The Moon\n2. NCT DOJAEJUNG – Perfume\n3. BIGBANG – Still Life\n4. NCT 127 – Favorite (Vampire)\n5. SEVENTEEN – Home\n\nTag your late-night playlist buddy 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #LateNightSongs #TXT #NCT #BIGBANG",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/meta.json"
   }
  ],
  "by_name": {
@@ -57,24 +39,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_idol-nicknames-f-en-b818dbda3fa7c295/meta.json"
-  },
-  "02 🇺🇸 밈": {
-   "name": "02 🇺🇸 밈",
-   "key": "1110_밈_late-night-songs-m-en@en",
-   "job": "1110_밈_late-night-songs-m-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 K-pop Songs for Late Nights",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Your late-night song? 🌙\n\n1. TXT – Over The Moon\n2. NCT DOJAEJUNG – Perfume\n3. BIGBANG – Still Life\n4. NCT 127 – Favorite (Vampire)\n5. SEVENTEEN – Home\n\nTag your late-night playlist buddy 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #LateNightSongs #TXT #NCT #BIGBANG",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_late-night-songs-m-en-e3321cf19dd825cb/meta.json"
   }
  }
 }
