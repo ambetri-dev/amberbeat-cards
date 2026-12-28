@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-27T19:05:18+09:00",
- "count": 2,
+ "updated_at": "2026-12-28T10:01:02+09:00",
+ "count": 1,
  "items": [
   {
    "name": "01 🇺🇸 밈",
@@ -19,24 +19,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_summer-night-drive-f-en-a290d6307f5979bf/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_summer-night-drive-f-en-a290d6307f5979bf/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_summer-night-drive-f-en-a290d6307f5979bf/meta.json"
-  },
-  {
-   "name": "02 🇺🇸 밈",
-   "key": "1110_밈_hooked-in-3-seconds-m-en@en",
-   "job": "1110_밈_hooked-in-3-seconds-m-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 K-pop Songs Hooked in 3 Seconds",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Which song hooked you? 🎧\n\n1. TXT – Sugar Rush Ride\n2. SEVENTEEN – Super\n3. NCT 127 – Kick It\n4. RIIZE – Get A Guitar\n5. ATEEZ – WORK\n\nTag a friend who knows every intro 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #KpopIntro #TXT #SEVENTEEN #NCT127",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/meta.json"
   }
  ],
  "by_name": {
@@ -57,24 +39,6 @@
    "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_summer-night-drive-f-en-a290d6307f5979bf/caption.txt",
    "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_summer-night-drive-f-en-a290d6307f5979bf/comment.txt",
    "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_summer-night-drive-f-en-a290d6307f5979bf/meta.json"
-  },
-  "02 🇺🇸 밈": {
-   "name": "02 🇺🇸 밈",
-   "key": "1110_밈_hooked-in-3-seconds-m-en@en",
-   "job": "1110_밈_hooked-in-3-seconds-m-en",
-   "lang": "en",
-   "flag": "🇺🇸",
-   "title": "밈",
-   "account": "amberbeat.official",
-   "music": "밈 5 K-pop Songs Hooked in 3 Seconds",
-   "audio_start": "- (음악 고르지 않기 · 영상 소리 그대로 올리기)",
-   "scheduled_at": "",
-   "caption": "Which song hooked you? 🎧\n\n1. TXT – Sugar Rush Ride\n2. SEVENTEEN – Super\n3. NCT 127 – Kick It\n4. RIIZE – Get A Guitar\n5. ATEEZ – WORK\n\nTag a friend who knows every intro 👇\n\n———\n\nClips: official MVs\n\n———\n\n𝗔𝗺𝗯𝗲𝗿𝗕𝗲𝗮𝘁 · K-pop news every day, always with the source.\nFollow @amberbeat.official\n\n#KpopPlaylist #KpopIntro #TXT #SEVENTEEN #NCT127",
-   "reel_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/reel.mp4",
-   "cover_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/cover.jpg",
-   "caption_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/caption.txt",
-   "comment_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/comment.txt",
-   "meta_url": "https://raw.githubusercontent.com/ambetri-dev/amberbeat-cards/main/phone/en/1110_-_hooked-in-3-seconds-m-en-72cdad9a0068c1eb/meta.json"
   }
  }
 }
